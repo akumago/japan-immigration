@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T17:00:57.240Z",
+  "updatedAt": "2026-11-28T22:52:50.908Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -7662,6 +7662,102 @@
       },
       "reason": "event-dedupe一致 (国籍+場所+罪種: コンビニ駐車場で自転車にぶつかり発覚 オーストラリア人の大学生の男を無免許運転容疑で逮捕 静岡・沼津市)",
       "recordedAt": "2026-11-28T17:00:57.240Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "金密輸の疑いで外国籍の男を再逮捕 群馬県警",
+        "date": "2026-11-28",
+        "url": "https://www.msn.com/ja-jp/news/news/%E9%87%91%E5%AF%86%E8%BC%B8%E3%81%AE%E7%96%91%E3%81%84%E3%81%A7%E5%A4%96%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B7%E3%82%92%E5%86%8D%E9%80%AE%E6%8D%95-%E7%BE%A4%E9%A6%AC%E7%9C%8C%E8%AD%A6/ar-AA2iqby2"
+      },
+      "reason": "URL完全一致 (https://www.msn.com/ja-jp/news/news/%E9%87%91%E5%AF%86%E8%BC%B8%E3%81%AE%E7%96%91%E3%81%84%E3%81%A7%E5%A4%96%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B7%E3%82%92%E5%86%8D%E9%80%AE%E6%8D%95-%E7%BE%A4%E9%A6%AC%E7%9C%8C%E8%AD%A6/ar-AA2iqby2)",
+      "recordedAt": "2026-11-28T22:52:50.908Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "警察官のコスプレをした男がLINE通話に...1000万円だまし取られる 台湾籍の男を逮捕 札幌市",
+        "date": "2026-11-27",
+        "url": "https://www.msn.com/ja-jp/news/other/%E8%AD%A6%E5%AF%9F%E5%AE%98%E3%81%AE%E3%82%B3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%92%E3%81%97%E3%81%9F%E7%94%B7%E3%81%8Cline%E9%80%9A%E8%A9%B1%E3%81%AB-1000%E4%B8%87%E5%86%86%E3%81%A0%E3%81%BE%E3%81%97%E5%8F%96%E3%82%89%E3%82%8C%E3%82%8B-%E5%8F%B0%E6%B9%BE%E7%B1%8D%E3%81%AE%E7%94%B7%E3%82%92%E9%80%AE%E6%8D%95-%E6%9C%AD%E5%B9%8C%E5%B8%82/ar-AA2idIlT"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 1000万円詐取の「受け子」疑い 台湾籍の32歳男逮捕 札幌南署)",
+      "recordedAt": "2026-11-28T22:52:50.908Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "高級ブランドの偽物を販売か インド国籍の男3人を逮捕 – Quebee キュエビー",
+        "date": "2026-11-27",
+        "url": "https://news.yahoo.co.jp/articles/cb325ff015c049fdebb721500062a2a3e1e020cf"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 【偽物のルイ ヴィトンやロレックスを販売した疑い】「偽物ではないか」と情報提供 インド国籍の会社役員など男3人を逮捕 山梨)",
+      "recordedAt": "2026-11-28T22:52:50.908Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "無許可で廃材積み替え保管か トルコ国籍の男ら逮捕(ABEMA TIMES)",
+        "date": "2026-11-26",
+        "url": "https://times.abema.tv/articles/-/10292025"
+      },
+      "reason": "タイトル高類似 (81%: 無許可で廃材積み替え保管か トルコ国籍の男ら逮捕)",
+      "recordedAt": "2026-11-28T22:52:50.908Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "盗品と知りながら計16万円相当の指輪など2点買い取りか ベトナム人窃盗グループの一員とみられる男逮捕",
+        "date": "2026-11-26",
+        "url": "https://news.yahoo.co.jp/articles/0b906ac6b18b294715418e057e3f68db341e9910"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [三重県 / ベトナム国籍 / 一般窃盗・スリ・車上荒らし]",
+      "recordedAt": "2026-11-28T22:52:50.908Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ボイスフィッシング詐欺 不正送金先の口座開設でベトナム国籍の男を起訴 山形県内企業の被害はおよそ9億円",
+        "date": "2026-11-26",
+        "url": "https://news.yahoo.co.jp/articles/cf859a86d3364e2ffb581768caaab10634a39d55"
+      },
+      "reason": "タイトル高類似 (100%: ボイスフィッシング詐欺 不正送金先の口座開設でベトナム国籍の男を起訴 山形県内企業の被害はおよそ9億円)",
+      "recordedAt": "2026-11-28T22:52:50.908Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "執拗な客引きか ナイジェリア国籍の男逮捕(ABEMA TIMES)",
+        "date": "2026-11-26",
+        "url": "https://www.msn.com/ja-jp/news/other/%E5%9F%B7%E6%8B%97%E3%81%AA%E5%AE%A2%E5%BC%95%E3%81%8D%E3%81%8B-%E3%83%8A%E3%82%A4%E3%82%B8%E3%82%A7%E3%83%AA%E3%82%A2%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B7%E9%80%AE%E6%8D%95/ar-AA2ih32p"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / ナイジェリア国籍 / 風営法・売春防止法・違法カジノ]",
+      "recordedAt": "2026-11-28T22:52:50.908Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "特殊詐欺グループとみられる男2人再逮捕 岡山県の女性から現金650万円だまし取った疑い 青森県警察本部",
+        "date": "2026-11-26",
+        "url": "https://news.yahoo.co.jp/articles/362af3cc52db48e218c55c70c4a6085e9f9d80e1"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 「受け子」ら2人再逮捕 八戸署、特殊詐欺疑い)",
+      "recordedAt": "2026-11-28T22:52:50.908Z"
     }
   ]
 }
