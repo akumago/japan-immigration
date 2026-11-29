@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T03:51:02.332Z",
+  "updatedAt": "2026-11-29T13:34:27.306Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -7806,6 +7806,42 @@
       },
       "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/aa59458079575770954bb2b99b2646a10836e7c7)",
       "recordedAt": "2026-11-29T03:51:02.332Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「私はぼったくりじゃない」と客引きか ナイジェリア国籍の男逮捕 警視庁が巡回強化の歌舞伎町",
+        "date": "2026-11-26",
+        "url": "https://news.yahoo.co.jp/articles/7b2c93aa8982c44539b2911ad324d6ea42163a44"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 東京・歌舞伎町でぼったくり店に客引きした疑いの男性を釈放 警視庁)",
+      "recordedAt": "2026-11-29T13:34:27.306Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "レンタカーを運転し衝突事故 信号無視か 過失運転致傷の疑いで外国人の男逮捕 札幌市白石区",
+        "date": "2026-11-26",
+        "url": "https://news.ntv.co.jp/n/stv/category/society/st6cf57d2a93f04fdd89796630176506a1"
+      },
+      "reason": "タイトル高類似 (100%: レンタカーを運転し衝突事故 信号無視か 過失運転致傷の疑いで外国人の男逮捕 札幌市白石区)",
+      "recordedAt": "2026-11-29T13:34:27.306Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "1000万円詐取の「受け子」疑い 台湾籍の32歳男逮捕 札幌南署",
+        "date": "2026-11-25",
+        "url": "https://www.hokkaido-np.co.jp/article/1414966/"
+      },
+      "reason": "URL完全一致 (https://www.hokkaido-np.co.jp/article/1414966/)",
+      "recordedAt": "2026-11-29T13:34:27.306Z"
     }
   ]
 }
