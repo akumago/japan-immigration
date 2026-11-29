@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T22:52:50.908Z",
+  "updatedAt": "2026-11-29T03:51:02.332Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -7758,6 +7758,54 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 「受け子」ら2人再逮捕 八戸署、特殊詐欺疑い)",
       "recordedAt": "2026-11-28T22:52:50.908Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ルイ・ヴィトンなど偽物販売か インド国籍の男3人逮捕",
+        "date": "2026-11-27",
+        "url": "https://news.yahoo.co.jp/articles/8b6f5e28de1b7766e1bfac1c69923a2634289403"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 【偽物のルイ ヴィトンやロレックスを販売した疑い】「偽物ではないか」と情報提供 インド国籍の会社役員など男3人を逮捕 山梨)",
+      "recordedAt": "2026-11-29T03:51:02.332Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ルイ・ヴィトンの偽物を販売か インド国籍の男3人逮捕 偽カルティエや偽ロレックスなど15点押収 山梨",
+        "date": "2026-11-26",
+        "url": "https://www.msn.com/ja-jp/money/%E5%85%A8%E8%88%AC/%E3%83%AB%E3%82%A4-%E3%83%B4%E3%82%A3%E3%83%88%E3%83%B3%E3%81%AE%E5%81%BD%E7%89%A9%E3%82%92%E8%B2%A9%E5%A3%B2%E3%81%8B-%E3%82%A4%E3%83%B3%E3%83%89%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B73%E4%BA%BA%E9%80%AE%E6%8D%95-%E5%81%BD%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%A8%E3%82%84%E5%81%BD%E3%83%AD%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%81%AA%E3%81%A915%E7%82%B9%E6%8A%BC%E5%8F%8E-%E5%B1%B1%E6%A2%A8/ar-AA2igDiZ"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 【偽物のルイ ヴィトンやロレックスを販売した疑い】「偽物ではないか」と情報提供 インド国籍の会社役員など男3人を逮捕 山梨)",
+      "recordedAt": "2026-11-29T03:51:02.332Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "歌舞伎町で違法な客引きか ナイジェリア国籍の男逮捕",
+        "date": "2026-11-26",
+        "url": "https://news.yahoo.co.jp/articles/4b24911b3990cf7d1715e82638bfc79758875faa"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 東京・歌舞伎町でぼったくり店に客引きした疑いの男性を釈放 警視庁)",
+      "recordedAt": "2026-11-29T03:51:02.332Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "スリランカ人の男を逮捕 スーパーでウインナー1袋を万引きしたか 静岡・富士市",
+        "date": "2026-11-26",
+        "url": "https://news.yahoo.co.jp/articles/aa59458079575770954bb2b99b2646a10836e7c7"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/aa59458079575770954bb2b99b2646a10836e7c7)",
+      "recordedAt": "2026-11-29T03:51:02.332Z"
     }
   ]
 }
