@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:34:27.306Z",
+  "updatedAt": "2026-11-29T21:51:35.404Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -7842,6 +7842,30 @@
       },
       "reason": "URL完全一致 (https://www.hokkaido-np.co.jp/article/1414966/)",
       "recordedAt": "2026-11-29T13:34:27.306Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "台湾籍の男女2人を逮捕...投資運用資金名目で会社役員の男性から現金500万円をだまし取った疑い【岡山県警】",
+        "date": "2026-11-26",
+        "url": "https://news.yahoo.co.jp/articles/7501141f9bfacb46cc5085ebdd7a0f763ceaeafa"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/7501141f9bfacb46cc5085ebdd7a0f763ceaeafa)",
+      "recordedAt": "2026-11-29T21:51:35.404Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "愛知・小牧市強盗殺人未遂事件 仙台市の男子中高生らを再逮捕",
+        "date": "2026-11-25",
+        "url": "https://news.yahoo.co.jp/articles/c596f0b440cd4ebc7f021e14db3da33d7e2ffd55"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 少年4人は現場で指示受けたか...住宅で高齢女性が襲われた殺人未遂事件 指示役からスマホに犯行に関する連絡)",
+      "recordedAt": "2026-11-29T21:51:35.404Z"
     }
   ]
 }
