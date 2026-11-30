@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T21:51:35.404Z",
+  "updatedAt": "2026-11-30T03:34:08.435Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -7866,6 +7866,114 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 少年4人は現場で指示受けたか...住宅で高齢女性が襲われた殺人未遂事件 指示役からスマホに犯行に関する連絡)",
       "recordedAt": "2026-11-29T21:51:35.404Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "過去にも違法電波を発信か 銀座で1月にも“スマホ乗っ取り”疑いで中国籍・31歳男を再逮捕",
+        "date": "2026-11-30",
+        "url": "https://www.fnn.jp/articles/-/1161863"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 1月にも銀座で「偽基地局」容疑 中国籍の男再逮捕 「詐欺」メッセージ自動送信か)",
+      "recordedAt": "2026-11-30T03:34:08.435Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "いわゆる“ニセ基地局”を運用していたとみられる中国籍の男(31)を再逮捕 今年1月にも東京・銀座の路上でスマートフォンの通信妨害か 警視庁",
+        "date": "2026-11-30",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3120820"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 1月にも銀座で「偽基地局」容疑 中国籍の男再逮捕 「詐欺」メッセージ自動送信か)",
+      "recordedAt": "2026-11-30T03:34:08.435Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "銀座に「ニセ基地局」“通信妨害”で再逮捕 別日にも同様行為で個人情報入手か",
+        "date": "2026-11-30",
+        "url": "https://news.ntv.co.jp/category/society/500396f4d431496bb02d92d7ece1ae9c"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 1月にも銀座で「偽基地局」容疑 中国籍の男再逮捕 「詐欺」メッセージ自動送信か)",
+      "recordedAt": "2026-11-30T03:34:08.435Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「偽基地局」通信妨害疑いで中国籍の男再逮捕 1月にも東京・銀座で実行、詐欺誘導か",
+        "date": "2026-11-30",
+        "url": "https://www.sankei.com/article/20261130-SGZCW63MSBODXJHH37HCLGWVSA/"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 1月にも銀座で「偽基地局」容疑 中国籍の男再逮捕 「詐欺」メッセージ自動送信か)",
+      "recordedAt": "2026-11-30T03:34:08.435Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "1月も「偽基地局」通信妨害疑い 中国籍の男再逮捕、アプリで作動",
+        "date": "2026-11-30",
+        "url": "https://news.yahoo.co.jp/articles/b2e08fb5488f1036a1571bcda825a13cf91c5d39"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 1月にも銀座で「偽基地局」容疑 中国籍の男再逮捕 「詐欺」メッセージ自動送信か)",
+      "recordedAt": "2026-11-30T03:34:08.435Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「偽基地局」で携帯通信妨害疑い、男再逮捕",
+        "date": "2026-11-30",
+        "url": "https://news.yahoo.co.jp/articles/8f0916ecf500f1e833d38ea4fc42013290a2db04"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 1月にも銀座で「偽基地局」容疑 中国籍の男再逮捕 「詐欺」メッセージ自動送信か)",
+      "recordedAt": "2026-11-30T03:34:08.435Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "会社社長装い現金詐取疑い ベトナム人4人を逮捕、警視庁",
+        "date": "2026-11-29",
+        "url": "https://www.sankei.com/article/20261119-7X3X5JWZ2VL4LNHYDI4VZJAXJQ/"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / ベトナム国籍 / 一般詐欺・無銭飲食]",
+      "recordedAt": "2026-11-30T03:34:08.435Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "東京・歌舞伎町でぼったくり店に客引きした疑いの男性を釈放 警視庁",
+        "date": "2026-11-27",
+        "url": "https://www.msn.com/ja-jp/news/other/%E6%9D%B1%E4%BA%AC-%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E3%81%A7%E3%81%BC%E3%81%A3%E3%81%9F%E3%81%8F%E3%82%8A%E5%BA%97%E3%81%AB%E5%AE%A2%E5%BC%95%E3%81%8D%E3%81%97%E3%81%9F%E7%96%91%E3%81%84%E3%81%AE%E7%94%B7%E6%80%A7%E3%82%92%E9%87%88%E6%94%BE-%E8%AD%A6%E8%A6%96%E5%BA%81/ar-AA2im0Ec"
+      },
+      "reason": "タイトル高類似 (100%: 東京・歌舞伎町でぼったくり店に客引きした疑いの男性を釈放 警視庁)",
+      "recordedAt": "2026-11-30T03:34:08.435Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "コンビニ駐車場で自転車にぶつかり発覚 オーストラリア人の大学生の男を無免許運転容疑で逮捕 静岡・沼津市",
+        "date": "2026-11-27",
+        "url": "https://topics.smt.docomo.ne.jp/article/look/region/look-104086"
+      },
+      "reason": "タイトル高類似 (100%: コンビニ駐車場で自転車にぶつかり発覚 オーストラリア人の大学生の男を無免許運転容疑で逮捕 静岡・沼津市)",
+      "recordedAt": "2026-11-30T03:34:08.435Z"
     }
   ]
 }
