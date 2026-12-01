@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T15:44:15.936Z",
+  "updatedAt": "2026-12-01T07:03:40.706Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8082,6 +8082,138 @@
       },
       "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 違法薬物の密売人をナイフで刺したとされる男3人 初公判で起訴内容認める 検察は指示役に従い密売人の情報を調べていたと指摘 山梨)",
       "recordedAt": "2026-11-30T15:44:15.936Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「ホームドアない駅選んだ」 逮捕の男、無言でいきなり両肩押す―JR馬喰町駅突き落とし・警視庁",
+        "date": "2026-12-01",
+        "url": "https://www.jiji.com/jc/article?k=2026120100103&g=soc"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
+      "recordedAt": "2026-12-01T07:03:40.706Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "スマホに他人のクレカ情報など登録し...商品を不正購入か 中国籍の男3人を逮捕",
+        "date": "2026-12-01",
+        "url": "https://news.ntv.co.jp/category/society/6b982f685add4efbb7fe232dc1ec83f5"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 140店超で不正スマホ決済か 他人名義で商品詐取疑い―中国籍3人逮捕・警視庁など (12/01 11:49))",
+      "recordedAt": "2026-12-01T07:03:40.706Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "馬喰町駅で死亡女性は19歳大学1年生 逮捕された中国籍の男、ホームドアのない駅を選んだか",
+        "date": "2026-12-01",
+        "url": "https://www.nikkansports.com/m/general/news/202612010000762_m.html"
+      },
+      "reason": "同一5W1H＋年齢一致 [東京都 / 中国籍 / 殺人・殺人未遂 / 19歳]",
+      "recordedAt": "2026-12-01T07:03:40.706Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「死刑になれば母親に会える」馬喰町駅で逮捕の中国籍男 「抵抗されない」と女性狙う",
+        "date": "2026-12-01",
+        "url": "https://news.yahoo.co.jp/articles/8fea48855e719b747e4649c9f567929012a4fed4"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
+      "recordedAt": "2026-12-01T07:03:40.706Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "他人のQRコード決済アカウントなど使い商品をだまし取る犯行を約150件繰り返した疑い 中国籍の男3人逮捕 警視庁",
+        "date": "2026-12-01",
+        "url": "https://news.livedoor.com/article/detail/32946727/"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 140店超で不正スマホ決済か 他人名義で商品詐取疑い―中国籍3人逮捕・警視庁など (12/01 11:49))",
+      "recordedAt": "2026-12-01T07:03:40.706Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "他人クレカ情報をスマホ登録、商品を不正購入疑い 中国籍の男ら逮捕",
+        "date": "2026-12-01",
+        "url": "https://news.infoseek.co.jp/article/ntv_2026120101142199/"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [千葉県 / 中国籍 / クレジットカード・電子計算機詐欺]",
+      "recordedAt": "2026-12-01T07:03:40.706Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "19歳女性を突き落としたか 「ホームドアのない駅を狙った」 JR馬喰町駅",
+        "date": "2026-12-01",
+        "url": "https://news.yahoo.co.jp/articles/fdf8bbe15423ec55cc985a92f295334314a04a9b"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
+      "recordedAt": "2026-12-01T07:03:40.706Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【JR馬喰町駅】逮捕の中国籍男「ホームドア設置がない路線を選んだ」「女性であれば誰でも良かった」 面識ない女性をホームから突き落とし殺害しようとした疑い",
+        "date": "2026-12-01",
+        "url": "https://news.livedoor.com/article/detail/32946401/"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
+      "recordedAt": "2026-12-01T07:03:40.706Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "馬喰町駅の突き落とし、死亡は千葉の19歳大学生 逮捕の中国籍男は20歳の日本語学校生",
+        "date": "2026-12-01",
+        "url": "https://news.yahoo.co.jp/articles/fc4ec14fb0132fab5bfc49262f5524fd6eea9685"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
+      "recordedAt": "2026-12-01T07:03:40.706Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "警視庁が突き落とし容疑の男の名前公表",
+        "date": "2026-12-01",
+        "url": "https://news.livedoor.com/article/detail/32946074/"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
+      "recordedAt": "2026-12-01T07:03:40.706Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「知らない女性押した」男を逮捕 馬喰町駅ホームから転落し死亡 被害は19歳大学生か",
+        "date": "2026-12-01",
+        "url": "https://www.msn.com/ja-jp/news/other/%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E5%A5%B3%E6%80%A7%E6%8A%BC%E3%81%97%E3%81%9F-%E7%94%B7%E3%82%92%E9%80%AE%E6%8D%95-%E9%A6%AC%E5%96%B0%E7%94%BA%E9%A7%85%E3%83%9B%E3%83%BC%E3%83%A0%E3%81%8B%E3%82%89%E8%BB%A2%E8%90%BD%E3%81%97%E6%AD%BB%E4%BA%A1-%E8%A2%AB%E5%AE%B3%E3%81%AF19%E6%AD%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E3%81%8B/ar-AA2iA9yn"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
+      "recordedAt": "2026-12-01T07:03:40.706Z"
     }
   ]
 }
