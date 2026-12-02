@@ -450,12 +450,21 @@ export const SHARED_TOC_ITEMS = [
 
 export const CRAWLER_NAV_LINKS = [
     { title: 'ホーム', path: '/' },
+    { title: '外国人逮捕記事・事件データベース（毎日更新）', path: '/analysis/crime-news/' },
+    { title: '外国人犯罪率・検挙件数と割合の統計分析', path: '/analysis/crime-statistics/' },
+    { title: '外国人不起訴一覧と理由・検察統計の検証', path: '/analysis/non-prosecution/' },
+    { title: '「外国人犯罪率は低い」説の統計検証（1.72倍の根拠）', path: '/analysis/crime-rate-factcheck/' },
+    { title: '中国籍の逮捕記事・犯罪ニュース一覧', path: '/analysis/crime-news/nationality/china/' },
+    { title: 'ベトナム国籍の逮捕記事・犯罪ニュース一覧', path: '/analysis/crime-news/nationality/vietnam/' },
+    { title: '韓国籍の逮捕記事・犯罪ニュース一覧', path: '/analysis/crime-news/nationality/south-korea/' },
+    { title: 'ブラジル国籍の逮捕記事・犯罪ニュース一覧', path: '/analysis/crime-news/nationality/brazil/' },
+    { title: 'トルコ国籍（クルド系含む）の逮捕記事一覧', path: '/analysis/crime-news/nationality/turkey/' },
+    { title: '不法滞在・入管法違反の摘発ニュース一覧', path: '/analysis/crime-news/category/immigration-violation/' },
     { title: '分析アーカイブ一覧', path: '/analysis-archive/' },
     { title: '最新の数理予測モデルと多角的な検証', path: '/analysis/simulation-model/' },
     { title: '解説動画', path: '/analysis/video-guide/' },
     { title: '視覚的証拠：移民と経済成長の無関係性', path: '/analysis/statistical-evidence/' },
     { title: '経済への長期的影響と課題', path: '/analysis/economic-impact/' },
-    { title: '法務省の犯罪統計に基づく、来日外国人の犯罪傾向の分析', path: '/analysis/crime-statistics/' },
     { title: '国家安全保障への直接的脅威', path: '/analysis/national-security/' },
     { title: '国土・重要インフラへの影響と安全保障上の課題', path: '/analysis/land-acquisition/' },
     { title: '実証データ：欧州の「福祉国家と移民」に関する衝撃の調査結果', path: '/analysis/borderless-welfare-state/' },
@@ -480,9 +489,5 @@ export const CRAWLER_NAV_LINKS = [
     { title: 'プライバシーポリシー', path: '/privacy-policy/' },
     { title: '免責事項', path: '/disclaimer/' },
     { title: '参考文献・出典', path: '/references/' },
-    { title: 'お問い合わせ', path: '/contact/' },
-    ...Array.from({ length: 15 }, (_, i) => ({ 
-        title: `証拠資料画像 ${i + 1}`, 
-        path: `/analysis/image/${i + 1}/` 
-    }))
+    { title: 'お問い合わせ', path: '/contact/' }
 ];

@@ -368,32 +368,37 @@ async function prerender() {
   // 全48ルート＋地域・国籍別集計ページの高検索需要キーワード＆高CTRタイトル定義
   const SEO_ROUTE_CONFIG = {
     '/': {
-      title: `外国人犯罪率の統計と逮捕ニュースDB（全${totalNewsCount}件）| 日本の岐路`,
-      desc: `【毎時自動更新】警察庁統計で日本人比1.72倍に達する外国人犯罪率・不起訴問題、生活保護や国保負担、実質賃金低下の仕組みを公的データで徹底検証。全国地方紙・警察発表の外国人逮捕ニュース全${totalNewsCount}件を国籍別・都道府県別に公開。`,
-      keywords: '外国人犯罪,外国人 犯罪率,外国人 犯罪 統計,外国人 不起訴 なぜ,外国人 生活保護 なぜ,外国人 国保 問題,特定技能2号 移民 違い,技能実習生 失踪,外国人 土地買収,クルド人 ベトナム人 中国人 犯罪',
+      title: `日本の岐路｜外国人犯罪データベース（全${totalNewsCount}件）と治安・経済統計検証`,
+      desc: `【毎時自動更新】全国地方紙・警察発表の外国人逮捕記事データベース（全${totalNewsCount}件）と、警察庁・厚労省・法務省の一次統計に基づく治安・不起訴・国保生活保護・実質賃金低下の総合検証ポータルサイト。`,
+      keywords: '日本の岐路,外国人犯罪 データベース,外国人問題 統計,外国人 生活保護 なぜ,外国人 国保 問題,特定技能2号 移民 違い,技能実習生 失踪,外国人 土地買収',
       priority: '1.0', changefreq: 'hourly',
       faqs: [
-        { q: '日本の外国人犯罪率は日本人と比べて高いのですか？', a: '警察庁の犯罪統計および2025年参議院内閣委員会での政府答弁データに基づくと、人口当たりの検挙人員比率は日本人の0.188%に対し来日外国人は0.323%であり、約1.72倍の高さとなっています。' },
-        { q: '外国人犯罪のニュースや国籍別・都道府県別の事件一覧はどこで見られますか？', a: `当サイトの「外国人犯罪報道 日次データベース（/analysis/crime-news/）」にて、全国の地方紙・テレビ局・警察発表から毎時自動収集した全${totalNewsCount}件以上の事件を国籍別（ベトナム・中国・韓国・ブラジル・トルコ等）および47都道府県別に検索・閲覧できます。` },
+        { q: '「日本の岐路」ではどのようなデータやニュースを公開していますか？', a: `警察庁・法務省・厚労省の公式統計や国会答弁に基づく30本以上の専門検証レポートと、全国の地方紙・テレビ局から毎時自動収集する外国人逮捕記事・事件データベース（現在全${totalNewsCount}件）を国籍別・都道府県別に無料公開しています。` },
+        { q: '外国人犯罪のニュースや国籍別・都道府県別の事件一覧はどこで見られますか？', a: `「外国人犯罪報道 日次データベース（/analysis/crime-news/）」にて、全${totalNewsCount}件の報道記録を中国籍・ベトナム国籍・韓国籍・ブラジル国籍・トルコ国籍などの国籍別および47都道府県別にリアルタイム検索できます。` },
         { q: '外国人労働者が増えるとなぜ日本人の給料（実質賃金）が上がらないのですか？', a: '人手不足の現場に安価な外国人労働力を供給し続けることで、本来起きるはずの「賃上げ」や「省力化・AI・ロボット投資」が先送りされ、低賃金構造と増税・社会保障費増大の悪循環が固定化するためです。' }
       ]
     },
     '/analysis/crime-news/': {
-      title: `外国人逮捕ニュース一覧【毎日更新】国籍別・都道府県別DB（全${totalNewsCount}件）| 日本の岐路`,
-      desc: `【${latestNewsDate}最新・全${totalNewsCount}件収録】全国の地方紙・ローカル局・警察発表から外国籍被疑者の逮捕・起訴・不起訴報道を毎時自動収集。ベトナム・中国・韓国・クルド（トルコ）・ブラジル等の国籍別や47都道府県別にリアルタイム検索できる外国人事件データベース。`,
-      keywords: '外国人犯罪 ニュース,外国人犯罪 一覧,外国人 逮捕 速報,ベトナム人 逮捕,中国人 逮捕,クルド人 事件,外国人 不起訴 ニュース,不法滞在 摘発,技能実習生 逮捕,都道府県別 外国人犯罪',
+      title: `外国人逮捕記事・事件データベース【毎日更新】全${totalNewsCount}件一覧 | 日本の岐路`,
+      desc: `【${latestNewsDate}最新・全${totalNewsCount}件】全国地方紙・警察発表の外国人逮捕記事・事件報道を毎時自動収集する検索データベース。中国籍・ベトナム国籍・韓国籍等の国籍別、47都道府県別、罪種・不起訴別に過去の逮捕記事を一覧検索できます。`,
+      keywords: '逮捕記事 データベース,外国人 逮捕記事 一覧,外国人犯罪 データベース,外国人犯罪 ニュース,中国籍 逮捕,ベトナム人 逮捕,クルド人 事件,外国人 不起訴 ニュース,不法滞在 摘発',
       priority: '0.95', changefreq: 'hourly',
       faqs: [
-        { q: '外国人犯罪ニュース一覧ではどの国籍の事件が多く報道されていますか？', a: `現在収録されている全${totalNewsCount}件の報道データベースでは、ベトナム国籍（窃盗・不法残留・薬物等）、中国籍（特殊詐欺・窃盗・組織犯罪等）、韓国籍、台湾籍、ブラジル国籍、フィリピン国籍、ネパール国籍、トルコ国籍などの事件が多く集計されています。` },
-        { q: '都道府県別に外国人犯罪ニュースを絞り込むことはできますか？', a: 'はい。東京都、千葉県、静岡県、愛知県、大阪府、埼玉県、福岡県、茨城県など都道府県別の専用集計ページやフィルターボタンと国籍別フィルターを組み合わせて、地域ごとの最新の逮捕・事件報道を即座に確認できます。' }
+        { q: '外国人逮捕記事・事件データベースではどの国籍の報道が多く収録されていますか？', a: `現在収録されている全${totalNewsCount}件の一次報道データベースでは、ベトナム国籍（窃盗・不法残留・薬物等）、中国籍（特殊詐欺・窃盗・組織犯罪等）、韓国籍、台湾籍、ブラジル国籍、フィリピン国籍、ネパール国籍、トルコ国籍などの逮捕・送検・起訴・不起訴記事が集計されています。` },
+        { q: '都道府県別や罪種別に逮捕記事を検索・絞り込みできますか？', a: 'はい。東京都、千葉県、静岡県、愛知県、大阪府、埼玉県、福岡県など都道府県別の専用一覧ページや国籍別フィルターを組み合わせて、地域ごとの最新の逮捕記事・事件報道を即座に確認できます。' }
       ]
     },
     '/analysis/crime-statistics/': {
-      title: '【2026国会質疑】外国人犯罪率1.72倍と国籍別構成比（ベトナム32.6%・中国16.1%）検証 | 日本の岐路',
-      desc: '警察庁答弁の定住外国人検挙率0.323%（日本人0.188%・約1.72倍）に加え、2026年10月参院法務委質疑で取り上げられたベトナム人検挙構成比32.6%（在留比18.2%）・中国人16.1%や罪種別倍率試算、不起訴問題を徹底検証。',
-      keywords: '外国人 犯罪 国籍別 割合,ベトナム人 犯罪 割合 32.6%,外国人 犯罪率 1.72倍,外国人 不起訴 なぜ,来日外国人 犯罪白書,警察庁 外国人犯罪',
-      priority: '0.92', changefreq: 'weekly',
-      faqs: notionAddendumFaqs['crime-statistics'] || []
+      title: '外国人犯罪率・件数の統計【警察庁】日本人比1.72倍と割合 | 日本の岐路',
+      desc: '警察庁統計と国会答弁から外国人犯罪率・検挙件数・犯罪に占める外国人割合を検証。日本人0.188%に対し定住外国人0.323%（約1.72倍）、国籍別割合（ベトナム32.6%・中国16.1%）、移民・不法滞在（不法移民）別の実態を一覧表で解説。',
+      keywords: '外国人 犯罪率,外国人犯罪率,犯罪 外国人 割合,外国人犯罪件数,移民 犯罪率,不法移民 犯罪率,外国人 犯罪 国籍別 割合,警察庁 外国人犯罪',
+      priority: '0.95', changefreq: 'weekly',
+      faqs: [
+        { q: '日本の外国人犯罪率は日本人と比べて何倍ですか？', a: '2025年11月の参議院内閣委員会における警察庁答弁によると、短期滞在者を除いた定住外国人の刑法犯検挙率は0.323%であり、日本人の0.188%と比較して約1.72倍です。' },
+        { q: '外国人犯罪件数や検挙人員に占める外国人の国籍別割合は？', a: '参議院法務委員会（2026年10月）で示された令和7年警察庁資料に基づく比較では、外国人検挙人員に占める国籍別割合はベトナム32.6%（在留構成比18.2%）、中国16.1%となっており、上位2か国で約半数を占めています。' },
+        { q: '移民や不法移民（不法滞在・仮放免者）の犯罪率はどう集計されていますか？', a: '警察庁統計では永住者等を含む外国人全体・来日外国人・不法滞在者などの区分別に検挙件数・人員が集計されており、観光客（短期滞在）で分母を薄めない定住層比較（1.72倍）や入管法違反・仮放免中の再犯リスクを分けて確認することが重要です。' },
+        ...(notionAddendumFaqs['crime-statistics'] || [])
+      ]
     },
     '/analysis/social-security/': {
       title: '【厚労省データ】外国人国保の収納率63%(未納5.29倍)と生活保護支給の実態 | 日本の岐路',
@@ -631,20 +636,37 @@ async function prerender() {
   }
   for (const [norm, meta] of Object.entries(segmentRouteMeta)) {
     const cnt = meta.items.length;
+    const catMap = new Map();
+    const subMap = new Map();
+    for (const item of meta.items) {
+      const cat = item.crimeCategory || 'その他刑事事件';
+      const sub = meta.mode === 'pref' ? (item.nationality || '外国籍') : (item.location || '国内');
+      catMap.set(cat, (catMap.get(cat) || 0) + 1);
+      subMap.set(sub, (subMap.get(sub) || 0) + 1);
+    }
+    const topCats = Array.from(catMap.entries()).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, v]) => `${k}(${v}件)`).join('・');
+    const topSubs = Array.from(subMap.entries()).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, v]) => `${k}(${v}件)`).join('・');
+
     SEO_ROUTE_CONFIG[norm] = meta.mode === 'pref'
       ? {
-          title: `${meta.label}の外国人犯罪・逮捕ニュース一覧（全${cnt}件）| 日本の岐路`,
-          desc: `${meta.label}内で報道された外国籍被疑者の逮捕・起訴・判決ニュース全${cnt}件（最新日: ${meta.latestDate}）。罪種別の内訳と国籍別の発生件数を一覧で確認できます。`,
-          keywords: `${meta.label} 外国人犯罪,${meta.label} 外国人 逮捕,外国人 逮捕 ニュース,${meta.label} 治安`,
-          priority: '0.82',
-          changefreq: 'daily'
+          title: `${meta.label}の外国人逮捕記事・犯罪一覧【最新${cnt}件】国籍・罪種別 | 日本の岐路`,
+          desc: `【${meta.latestDate}最新】${meta.label}内で報道された外国籍被疑者の逮捕記事・起訴・不起訴ニュース全${cnt}件。主な国籍内訳（${topSubs}）と罪種傾向（${topCats}）を一覧で確認できます。`,
+          keywords: `${meta.label} 外国人 逮捕,${meta.label} 外国人犯罪,${meta.label} 逮捕記事,外国人 逮捕 ニュース,${meta.label} 治安`,
+          priority: '0.84',
+          changefreq: 'daily',
+          faqs: [
+            { q: `${meta.label}の外国人犯罪・逮捕報道は何件記録されていますか？`, a: `現在、${meta.label}に関連する外国人事件・逮捕記事は全${cnt}件（最新収録日：${meta.latestDate}）記録されています。上位の国籍は${topSubs}、主な罪種は${topCats}です。` }
+          ]
         }
       : {
-          title: `${meta.label}の犯罪・逮捕ニュース一覧（全${cnt}件）| 日本の岐路`,
-          desc: `${meta.label}の被疑者による日本国内での事件・逮捕報道全${cnt}件（最新日: ${meta.latestDate}）。都道府県別の発生傾向と主な罪種内訳を集計・掲載しています。`,
-          keywords: `${meta.label} 犯罪,${meta.label} 逮捕,外国人 逮捕 ニュース,${meta.label} 事件 一覧`,
-          priority: '0.82',
-          changefreq: 'daily'
+          title: `${meta.label}の逮捕記事・犯罪ニュース一覧【最新${cnt}件】罪種・地域別 | 日本の岐路`,
+          desc: `【${meta.latestDate}最新】日本国内で報道された${meta.label}被疑者の逮捕記事・事件ニュース全${cnt}件。発生地域の上位（${topSubs}）と主な罪種内訳（${topCats}）をリアルタイム集計・公開。`,
+          keywords: `${meta.label} 逮捕,${meta.label.replace('籍', '人')} 逮捕,${meta.label} 犯罪,${meta.label} 事件 一覧,外国人 逮捕記事`,
+          priority: '0.85',
+          changefreq: 'daily',
+          faqs: [
+            { q: `${meta.label}の逮捕記事・犯罪ニュースは日本で何件記録されていますか？`, a: `当サイトの国内一次報道データベースでは、${meta.label}に関する逮捕・送検・起訴・不起訴報道が現在全${cnt}件（最新収録日：${meta.latestDate}）収録されています。主な罪種は${topCats}、発生地域の上位は${topSubs}です。` }
+          ]
         };
   }
 
@@ -652,10 +674,10 @@ async function prerender() {
   const nonProsShareSeo = totalNewsCount > 0 ? ((nonProsItemsForSeo.length / totalNewsCount) * 100).toFixed(1) : '0.0';
   const nonProsLatestSeo = nonProsItemsForSeo[0]?.date || latestNewsDate;
   SEO_ROUTE_CONFIG['/analysis/non-prosecution/'] = {
-    title: `【一覧・構造解説】外国人犯罪の「不起訴」はなぜ？(${nonProsItemsForSeo.length}件実録)と起訴便宜主義・司法実務 | 日本の岐路`,
-    desc: `ニュースで外国籍被疑者の「不起訴処分」が相次ぐ背景を日本の刑事訴訟法・起訴便宜主義・通訳コスト・強制送還手続から客観解説。国内報道から抽出した最新の不起訴${nonProsItemsForSeo.length}件一覧も同時収録。`,
-    keywords: '外国人 不起訴 なぜ,外国人犯罪 不起訴 一覧,外国人 逮捕 不起訴 理由,起訴猶予,嫌疑不十分,検察審査会',
-    priority: '0.92',
+    title: `外国人不起訴一覧【最新${nonProsItemsForSeo.length}件】なぜ不起訴？理由と検察統計 | 日本の岐路`,
+    desc: `【${nonProsLatestSeo}更新】国内報道の外国人不起訴一覧（実録${nonProsItemsForSeo.length}件）を国籍・罪種・地域別に公開。なぜ外国人の逮捕後に不起訴（起訴猶予・嫌疑不十分・処分保留）が相次ぐのか、刑事訴訟法248条・通訳壁・強制送還との関係を徹底解説。`,
+    keywords: '外国人 不起訴 一覧,外国人 不起訴 なぜ,外国人犯罪 不起訴 一覧,外国人 逮捕 不起訴 理由,起訴猶予,嫌疑不十分,検察審査会',
+    priority: '0.94',
     changefreq: 'daily',
     faqs: [
       {
@@ -690,10 +712,10 @@ async function prerender() {
     .join('、');
 
   SEO_ROUTE_CONFIG['/analysis/crime-rate-factcheck/'] = {
-    title: '【統計検証】「外国人犯罪率は日本人より低い」は本当かデマか？警察庁答弁1.72倍の計算根拠と3つの落とし穴 | 日本の岐路',
-    desc: `SNS等で議論が割れる「外国人犯罪率」について、2025年11月参議院内閣委員会の警察庁答弁（定住外国人0.323% vs 日本人0.188%＝約1.72倍）と、なぜ反対の結論が出るのかを計算式から検証します。`,
-    keywords: '外国人 犯罪率 デマ,外国人 犯罪率 本当,外国人 犯罪率 日本人 比較,外国人 犯罪率 警察庁,1.72倍,来日外国人 統計',
-    priority: '0.92',
+    title: '「外国人犯罪率は低い」は本当かデマか？1.72倍の計算式と3つの盲点 | 日本の岐路',
+    desc: `「外国人の犯罪率は日本人より低い」という言説は本当かデマか？短期滞在（観光客）で分母を薄める計算トリックと、警察庁答弁（定住外国人0.323% vs 日本人0.188%＝約1.72倍）・年齢構成の論点を数式で検証します。`,
+    keywords: '外国人 犯罪率 低い デマ,外国人 犯罪率 本当,外国人 犯罪率 計算トリック,外国人 犯罪率 1.72倍 根拠',
+    priority: '0.90',
     changefreq: 'daily',
     faqs: [
       {
@@ -746,25 +768,35 @@ async function prerender() {
     const sectionParts = [];
     let secIdx = 1;
     const seenHeadings = new Set();
-    const enrichedAppHtml = appHtml.replace(/<(h2|h3)([^>]*)>([\s\S]*?)<\/\1>/gi, (full, tag, attrs, inner) => {
-      if (sectionParts.length >= 25) return full;
-      const text = stripHtmlTags(inner);
-      if (text && text.length >= 4 && text.length <= 90 && !seenHeadings.has(text) && !/^(ナビゲーション|メニュー|目次|Crawler)/i.test(text)) {
-        seenHeadings.add(text);
-        const currentIdx = secIdx++;
-        const secId = `section-${currentIdx}`;
-        sectionParts.push({
-          '@type': 'WebPageElement',
-          'position': currentIdx,
-          'name': text,
-          'url': `${canonicalUrl}#${secId}`
-        });
-        if (!/\bid\s*=/i.test(attrs)) {
-          return `<${tag}${attrs} id="${secId}">${inner}</${tag}>`;
+    const enrichedAppHtml = appHtml
+      .replace(/<(h2|h3)([^>]*)>([\s\S]*?)<\/\1>/gi, (full, tag, attrs, inner) => {
+        if (sectionParts.length >= 25) return full;
+        const text = stripHtmlTags(inner);
+        if (text && text.length >= 4 && text.length <= 90 && !seenHeadings.has(text) && !/^(ナビゲーション|メニュー|目次|Crawler)/i.test(text)) {
+          seenHeadings.add(text);
+          const currentIdx = secIdx++;
+          const secId = `section-${currentIdx}`;
+          sectionParts.push({
+            '@type': 'WebPageElement',
+            'position': currentIdx,
+            'name': text,
+            'url': `${canonicalUrl}#${secId}`
+          });
+          if (!/\bid\s*=/i.test(attrs)) {
+            return `<${tag}${attrs} id="${secId}">${inner}</${tag}>`;
+          }
         }
-      }
-      return full;
-    });
+        return full;
+      })
+      // SSR初期HTMLの framer-motion opacity:0 を可視状態に正規化（Googlebotのh1非表示判定回避＆LCP高速化）
+      .replace(/\bstyle="([^"]*opacity:\s*0(?![.\d])[^"]*)"/gi, (_m, styleBody) => {
+        const normalized = styleBody
+          .replace(/opacity:\s*0(?![.\d])/gi, 'opacity:1')
+          .replace(/transform:\s*[^;"]+/gi, 'transform:none');
+        return `style="${normalized}"`;
+      })
+      // サイト内リンクの末尾スラッシュ欠落による 301 リダイレクトをプリレンダリング段階でゼロ化
+      .replace(/\bhref="(\/(?:analysis|analysis-archive|about|faq|glossary|references|operator-info|privacy-policy|disclaimer|contact)(?:\/[a-z0-9-]+)*)"/gi, 'href="$1/"');
 
     const segMeta = segmentRouteMeta[normalizedUrl] || null;
     const hubMeta = hubRouteMeta[normalizedUrl] || null;
@@ -775,8 +807,8 @@ async function prerender() {
       {
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
-        'name': '日本の岐路：外国人問題・治安・経済・社会保障の統計検証データベース',
-        'alternateName': ['日本の岐路', '外国人犯罪報道日次データベース', '日本社会構造分析リサーチ'],
+        'name': '日本の岐路',
+        'alternateName': ['日本の岐路：外国人問題・統計検証データベース', '外国人犯罪報道日次データベース', '日本社会構造分析リサーチ'],
         'url': `${SITE_URL}/`,
         'inLanguage': 'ja'
       },
@@ -811,8 +843,8 @@ async function prerender() {
         },
         'publisher': {
           '@type': 'Organization',
-          'name': '日本社会構造分析リサーチ',
-          'logo': { '@type': 'ImageObject', 'url': `${SITE_URL}/ogp-image-2.jpg` }
+          'name': '日本の岐路（日本社会構造分析リサーチ）',
+          'logo': { '@type': 'ImageObject', 'url': `${SITE_URL}/favicon-96x96.png`, 'width': 96, 'height': 96 }
         },
         'datePublished': '2026-07-01T08:00:00+09:00',
         'dateModified': pageModifiedIso,
@@ -941,18 +973,8 @@ async function prerender() {
       `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graphNodes })}</script>`
     ].join('\n    ');
 
-    const needsNewsPreload =
-      normalizedUrl === '/' ||
-      normalizedUrl.startsWith('/analysis/crime-news') ||
-      normalizedUrl === '/analysis/non-prosecution/' ||
-      normalizedUrl === '/analysis/crime-rate-factcheck/';
-
-    let routeTemplate = baseInlinedTemplate;
-    if (!needsNewsPreload) {
-      routeTemplate = routeTemplate.replace(/<link rel="modulepreload"[^>]*data-news[^>]*>\s*/gi, '');
-    }
-
-    const finalHtml = routeTemplate
+    // エントリJSが静的importするチャンクのmodulepreloadを維持し、2段階直列通信（ウォーターフォール遅延）を防ぐ
+    const finalHtml = baseInlinedTemplate
       .replace('<!--app-html-->', enrichedAppHtml)
       .replace(/<title>[\s\S]*?<meta property="twitter:image"[^>]*>/, cleanHeadTags);
 

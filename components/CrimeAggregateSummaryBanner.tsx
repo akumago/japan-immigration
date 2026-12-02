@@ -92,6 +92,9 @@ export const CrimeAggregateSummaryBanner: React.FC = () => {
           </div>
         </div>
       </div>
+      <p className="mt-3 pt-3 border-t border-white/10 text-xs text-gray-400 text-center md:text-left">
+        ※ 全国地方紙・テレビ局・警察発表の外国人逮捕記事・起訴／不起訴報道を国籍別・都道府県別・罪種別に検索できる一次報道アーカイブです。
+      </p>
     </div>
   );
 };

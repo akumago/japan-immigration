@@ -27,17 +27,21 @@ const initialPrerenderTitle =
     ? document.querySelector('meta[name="prerender-title"]')?.getAttribute('content') || ''
     : '';
 
+const lockInitialHeadSeo = () => {
+  if (typeof document === 'undefined' || !initialPrerenderTitle) return;
+  if (window.location.pathname !== initialPath) return;
+  if (document.title !== initialPrerenderTitle) {
+    document.title = initialPrerenderTitle;
+  }
+  document
+    .querySelectorAll('head meta[data-rh="true"], head link[rel="canonical"][data-rh="true"], head script[type="application/ld+json"][data-rh="true"]')
+    .forEach((el) => el.remove());
+};
+
 const enforceCanonicalSeoAndAnchors = () => {
   if (typeof document === 'undefined') return;
   // 1. 初回ロードURLでは prerender.js が生成した正規メタ・JSON-LD・タイトルを優先保護
-  if (initialPrerenderTitle && window.location.pathname === initialPath) {
-    if (document.title !== initialPrerenderTitle) {
-      document.title = initialPrerenderTitle;
-    }
-    document
-      .querySelectorAll('head meta[data-rh="true"], head link[rel="canonical"][data-rh="true"], head script[type="application/ld+json"][data-rh="true"]')
-      .forEach((el) => el.remove());
-  }
+  lockInitialHeadSeo();
   // 2. 本文内の h2 / h3 に #section-N アンカーIDを付与（JSON-LD の hasPart と完全一致させる）
   let secIdx = 1;
   const seen = new Set<string>();
@@ -57,6 +61,18 @@ const enforceCanonicalSeoAndAnchors = () => {
 // プリレンダリング済みコンテンツの有無に関わらず、常に createRoot による新規レンダリングを行います。
 const rootElement = document.getElementById('root');
 if (rootElement) {
+  // Helmet が 1,000ms 以降に遅延発火しても即座に古い title / JSON-LD 注入を遮断する常時監視ロック
+  if (typeof MutationObserver !== 'undefined' && document.head && initialPrerenderTitle) {
+    const headObserver = new MutationObserver(() => {
+      if (window.location.pathname !== initialPath) {
+        headObserver.disconnect();
+        return;
+      }
+      lockInitialHeadSeo();
+    });
+    headObserver.observe(document.head, { childList: true, subtree: true, characterData: true });
+  }
+
   const root = ReactDOM.createRoot(rootElement);
   root.render(
     <React.StrictMode>
@@ -68,11 +84,12 @@ if (rootElement) {
     </React.StrictMode>
   );
 
-  // マウント直後およびHelmet非同期反映後にSEO保護とクリーンアップを実行
+  // マウント直後および遅延描画後にアンカーID付与とクリーンアップを実行
   setTimeout(enforceCanonicalSeoAndAnchors, 50);
   setTimeout(enforceCanonicalSeoAndAnchors, 400);
   setTimeout(() => {
     enforceCanonicalSeoAndAnchors();
     cleanupExternalUI();
   }, 1000);
+  setTimeout(enforceCanonicalSeoAndAnchors, 2500);
 }

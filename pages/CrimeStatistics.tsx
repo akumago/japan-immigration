@@ -6,6 +6,7 @@ import ContentBlockRenderer from "../components/ContentBlockRenderer";
 import { SocialShare } from "../components/SocialShare";
 import { RelatedArticles } from "../components/RelatedArticles";
 import { NotionSeoAddendum } from "../components/NotionSeoAddendum";
+import { CrimeStatsQuickSummary } from "../components/CrimeStatsQuickSummary";
 import { EmbeddedImage } from "../components/EmbeddedImage";
 
 import { MainLayout } from "../components/MainLayout";
@@ -61,6 +62,7 @@ export const CrimeStatistics: React.FC = () => {
             <Header title="【公式データ検証】外国人犯罪率と検挙率1.72倍の真実：公的統計が暴く治安リスク" description="感情論を排し、警察庁公式統計データのみに基づいた治安リスクの客観的検証" />
 
             <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                    <CrimeStatsQuickSummary />
                     <Section title="警察庁公式答弁データ：定住外国人の検挙率は日本人の約1.72倍（0.323% vs 0.188%）" id="committee-data">
                         <ContentBlockRenderer
                             blocks={[
