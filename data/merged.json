@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T07:03:40.706Z",
+  "updatedAt": "2026-12-02T04:41:58.577Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8214,6 +8214,126 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
       "recordedAt": "2026-12-01T07:03:40.706Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "馬喰町駅ホームで15分間、突き落とす人物色か 逮捕の男、防犯カメラに姿―警視庁 (12/02 05:13)",
+        "date": "2026-12-02",
+        "url": "https://www.jiji.com/jc/article?k=2026120200126&g=soc"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
+      "recordedAt": "2026-12-02T04:41:58.577Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "“大麻リキッド”譲り受けか 早大学生3人逮捕 学生寮から見つかる",
+        "date": "2026-12-02",
+        "url": "https://news.yahoo.co.jp/articles/6fc4deddd4f03ae7e17eebb6b2327f57e3400137"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 早大生、液体大麻30本を10万円で譲り受けた疑い 19~21歳の3人逮捕 警視庁)",
+      "recordedAt": "2026-12-02T04:41:58.577Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "早稲田大国際寮に大麻リキッド 購入疑い、台湾籍学生ら3人逮捕",
+        "date": "2026-12-02",
+        "url": "https://news.yahoo.co.jp/articles/7e8b2de9fac99ffcef0baa538d8a81ffedaa5195"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 早大生、液体大麻30本を10万円で譲り受けた疑い 19~21歳の3人逮捕 警視庁)",
+      "recordedAt": "2026-12-02T04:41:58.577Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "岡山市の路上で女性にわいせつ行為の疑い ネパール人の専門学校生の男(26)再逮捕 同種容疑で3度目",
+        "date": "2026-12-02",
+        "url": "https://news.yahoo.co.jp/articles/f4160a75a1a6e66e14c53446b88a7cc84a1daf40"
+      },
+      "reason": "タイトル高類似 (68%: ネパール人専門学校生の男を同種容疑で再逮捕 岡山市の路上で女性にわいせつ行為をしけがさせた疑い 男は容疑否認)",
+      "recordedAt": "2026-12-02T04:41:58.577Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "線路突き落とし前にゴミ箱破壊か 中国籍の容疑者と同じ寮の住人が目撃 「最初は怖くて...」供述も JR馬喰町駅",
+        "date": "2026-12-02",
+        "url": "https://www.fnn.jp/articles/-/1163430"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
+      "recordedAt": "2026-12-02T04:41:58.577Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "逮捕の中国籍の男「男性だったら押していなかった」 JR馬喰町駅でホームから突き落とされ女性死亡",
+        "date": "2026-12-02",
+        "url": "https://news.ntv.co.jp/category/society/51449d2e0380496babacb01c10b6073e"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
+      "recordedAt": "2026-12-02T04:41:58.577Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【ゲームアカウント売買を悪用】糸魚川市の男性から詐取の疑い ベトナム国籍の女を逮捕",
+        "date": "2026-12-02",
+        "url": "https://www.niikei.jp/2086120/"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: きっかけは「強いゲームキャラクターをウェブサイトで売買しようと・・・」糸魚川市の男性から現金や電子マネーを騙し取った疑いでベトナム人の女を逮捕)",
+      "recordedAt": "2026-12-02T04:41:58.577Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【速報】大麻リキッドを譲り受けた疑いで早稲田大学2年生3人を逮捕 職務質問をきっかけに発覚 売人からテレグラム通じ共同購入か 警視庁",
+        "date": "2026-12-02",
+        "url": "https://news.livedoor.com/article/detail/32956001/"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 早大生、液体大麻30本を10万円で譲り受けた疑い 19~21歳の3人逮捕 警視庁)",
+      "recordedAt": "2026-12-02T04:41:58.577Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "早稲田大の寮から違法な「大麻リキッド」発見 留学生の男ら3人逮捕",
+        "date": "2026-12-02",
+        "url": "https://news.livedoor.com/article/detail/32955950/"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 早大生、液体大麻30本を10万円で譲り受けた疑い 19~21歳の3人逮捕 警視庁)",
+      "recordedAt": "2026-12-02T04:41:58.577Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【速報】早稲田大学の寮から違法な“大麻リキッド”見つかる 30本を共同で購入したなどとして留学生の男ら3人逮捕ー警視庁",
+        "date": "2026-12-02",
+        "url": "https://news.ntv.co.jp/category/society/7eaaba9c211646c19e798afc91bf5b75"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 早大生、液体大麻30本を10万円で譲り受けた疑い 19~21歳の3人逮捕 警視庁)",
+      "recordedAt": "2026-12-02T04:41:58.577Z"
     }
   ]
 }
