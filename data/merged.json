@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T04:41:58.577Z",
+  "updatedAt": "2026-12-03T05:16:15.745Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8334,6 +8334,30 @@
       },
       "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 早大生、液体大麻30本を10万円で譲り受けた疑い 19~21歳の3人逮捕 警視庁)",
       "recordedAt": "2026-12-02T04:41:58.577Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "群馬・太田市の空き家に侵入し金色の盃など盗んだ疑いで男3人逮捕 事件の約1か月前空き家所有者のもとには検察官かたる電話があり資産状況など話してしまう 警視庁",
+        "date": "2026-12-03",
+        "url": "https://news.livedoor.com/article/detail/32966967/"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 検察官名乗った「アポ電」で資産把握? トクリュウ侵入し窃盗か、中国籍の少年ら逮捕)",
+      "recordedAt": "2026-12-03T05:16:15.745Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "報ステ大越健介氏、馬喰町突き落とし事件容疑者と同居の留学生から番組に届いたメール伝える(日刊スポーツ)",
+        "date": "2026-12-03",
+        "url": "https://www.nikkansports.com/entertainment/news/202612030000501.html"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
+      "recordedAt": "2026-12-03T05:16:15.745Z"
     }
   ]
 }
