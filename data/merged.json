@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T15:04:20.711Z",
+  "updatedAt": "2026-12-04T22:38:28.352Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8394,6 +8394,30 @@
       },
       "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [愛知県 / ベトナム国籍 / 医師法・薬機法・無資格医療・美容]",
       "recordedAt": "2026-12-04T15:04:20.711Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "玉突き事故を起こし女性2人にケガをさせて逃走か ひき逃げ容疑で31歳のベトナム人の男を逮捕 浜松市",
+        "date": "2026-12-04",
+        "url": "https://news.yahoo.co.jp/articles/d1dae07f52a2fc0af347957b891c215ded4acd21"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/d1dae07f52a2fc0af347957b891c215ded4acd21)",
+      "recordedAt": "2026-12-04T22:38:28.352Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "銀座SIXスプレー事件 中国籍男性を嫌疑不十分で不起訴処分「立証できるだけの証拠が集められなかった」 東京地検",
+        "date": "2026-12-04",
+        "url": "https://www.fnn.jp/articles/-/1165474"
+      },
+      "reason": "タイトル高類似 (100%: 銀座SIXスプレー事件 中国籍男性を嫌疑不十分で不起訴処分「立証できるだけの証拠が集められなかった」 東京地検)",
+      "recordedAt": "2026-12-04T22:38:28.352Z"
     }
   ]
 }
