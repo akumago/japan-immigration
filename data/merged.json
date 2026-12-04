@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T06:07:32.359Z",
+  "updatedAt": "2026-12-04T15:04:20.711Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8370,6 +8370,30 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: なぜそこに?酒の臭いさせたスキーインストラクターでイギリス人の男(22)が家畜保健衛生所に侵入か ガラス割れ発見され現行犯逮捕 北海道倶知安町)",
       "recordedAt": "2026-12-04T06:07:32.359Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「目が閉じられない」 名古屋の無免許“闇美容クリニック”代表ら逮捕 潜入取材で見えた実態と専門家が警鐘を鳴らすリスクとは?",
+        "date": "2026-12-04",
+        "url": "https://news.yahoo.co.jp/articles/8fb008bb3f4bec2562d3f40931543ded9af80e1a"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [愛知県 / ベトナム国籍 / 医師法・薬機法・無資格医療・美容]",
+      "recordedAt": "2026-12-04T15:04:20.711Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "名古屋の無免許闇クリニック 代表ら逮捕 医師が語る危険",
+        "date": "2026-12-04",
+        "url": "https://news.livedoor.com/article/detail/32981847/"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [愛知県 / ベトナム国籍 / 医師法・薬機法・無資格医療・美容]",
+      "recordedAt": "2026-12-04T15:04:20.711Z"
     }
   ]
 }
