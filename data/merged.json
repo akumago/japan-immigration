@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T14:31:44.813Z",
+  "updatedAt": "2026-12-05T22:31:09.866Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8538,6 +8538,66 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
       "recordedAt": "2026-12-05T14:31:44.813Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【空き家専門】”温水便座”窃盗のベトナム人・技能実習生の38歳男_今度は”金の延べ棒や腕時計”など盗んだ疑いで逮捕_逮捕はこれで3回目_ガスメーターや庭などの様子を窺い犯行前に入念に下見か<北海道>",
+        "date": "2026-12-06",
+        "url": "https://www.fnn.jp/articles/-/1165919"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: トイレ便座など窃盗容疑で逮捕されていたベトナム国籍の男...別の空き家で金の延べ棒など”窃盗”か)",
+      "recordedAt": "2026-12-05T22:31:09.866Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "空き家に侵入...金の延べ棒など盗む ベトナム国籍の男3回目の逮捕 「100件ぐらいやった」 北海道",
+        "date": "2026-12-05",
+        "url": "https://news.yahoo.co.jp/articles/ef2fc2041e1c9866a56db13d377ed7081191adc7"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: トイレ便座など窃盗容疑で逮捕されていたベトナム国籍の男...別の空き家で金の延べ棒など”窃盗”か)",
+      "recordedAt": "2026-12-05T22:31:09.866Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "中国籍の40歳男を3度目の逮捕 だましとったキャッシュカードでカネ引き出す 「出し子」をATMまで送迎か...トクリュウ関与の可能性(山形)",
+        "date": "2026-12-03",
+        "url": "https://news.yahoo.co.jp/articles/d438a45c13402051ba04b0522bca45c795984489"
+      },
+      "reason": "同一5W1H＋年齢一致 [山形県 / 中国籍 / 一般詐欺・無銭飲食 / 40歳]",
+      "recordedAt": "2026-12-05T22:31:09.866Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "与論島で300万円詐取、容疑者は外国籍の26歳男――「離島でも注意を」と警察",
+        "date": "2026-12-03",
+        "url": "https://news.yahoo.co.jp/articles/b1a070e81baabd344bd5da314424882a458aaa46"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 詐欺疑いで逮捕のマレーシア国籍20代男性を不起訴 鹿児島)",
+      "recordedAt": "2026-12-05T22:31:09.866Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "在留期間過ぎたベトナム国籍の男性を不法に働かせた疑い 自営業の男(29)を逮捕 「ベトナム人と一緒に働いていたが雇っていたわけではない」と容疑を否認 愛知県警",
+        "date": "2026-12-03",
+        "url": "https://news.yahoo.co.jp/articles/4bd94c55ce3416bb66a46b948f0e360063a20695"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 愛知・西尾市 不法残留のベトナム人を雇用か 男を逮捕)",
+      "recordedAt": "2026-12-05T22:31:09.866Z"
     }
   ]
 }
