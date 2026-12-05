@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T22:38:28.352Z",
+  "updatedAt": "2026-12-05T04:30:34.118Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8418,6 +8418,66 @@
       },
       "reason": "タイトル高類似 (100%: 銀座SIXスプレー事件 中国籍男性を嫌疑不十分で不起訴処分「立証できるだけの証拠が集められなかった」 東京地検)",
       "recordedAt": "2026-12-04T22:38:28.352Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "共謀して82歳の女性から400万円詐取か マレーシア国籍の男を詐欺容疑で逮捕 熊本",
+        "date": "2026-12-05",
+        "url": "https://news.yahoo.co.jp/articles/1f22e11d596fe65b099c0fb130ed6e830676bdb7"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 詐欺疑いで逮捕のマレーシア国籍20代男性を不起訴 鹿児島)",
+      "recordedAt": "2026-12-05T04:30:34.118Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "米軍佐世保基地の2等兵曹を酒気帯び運転容疑で逮捕",
+        "date": "2026-12-05",
+        "url": "https://news.yahoo.co.jp/articles/27c4f64409f8e5ad1af639d052d948a66b0f7b58"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 酒気帯び運転で米兵逮捕 佐世保基地所属、容疑を否認―長崎県警 (12/04 10:30))",
+      "recordedAt": "2026-12-05T04:30:34.118Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「酒は飲んでいない」 酒気帯び運転疑いで米兵を現行犯逮捕 長崎県佐世保署",
+        "date": "2026-12-05",
+        "url": "https://news.yahoo.co.jp/articles/139499fe4721951f36abbb3bdae6d0b7433cc9bb"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 酒気帯び運転で米兵逮捕 佐世保基地所属、容疑を否認―長崎県警 (12/04 10:30))",
+      "recordedAt": "2026-12-05T04:30:34.118Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "早稲田大国際寮に大麻リキッド 購入疑い、台湾籍学生ら3人逮捕",
+        "date": "2026-12-04",
+        "url": "https://www.47news.jp/15318891.html"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 早大生、液体大麻30本を10万円で譲り受けた疑い 19~21歳の3人逮捕 警視庁)",
+      "recordedAt": "2026-12-05T04:30:34.118Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "酒気帯び運転容疑で米海軍2曹を現行犯逮捕 長崎県警",
+        "date": "2026-12-04",
+        "url": "https://mainichi.jp/articles/20261204/k00/00m/310/069000c"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 酒気帯び運転で米兵逮捕 佐世保基地所属、容疑を否認―長崎県警 (12/04 10:30))",
+      "recordedAt": "2026-12-05T04:30:34.118Z"
     }
   ]
 }
