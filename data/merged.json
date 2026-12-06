@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T04:03:37.182Z",
+  "updatedAt": "2026-12-06T13:42:41.837Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8682,6 +8682,66 @@
       },
       "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 銀座SIXスプレー事件 中国籍男性を嫌疑不十分で不起訴処分「立証できるだけの証拠が集められなかった」 東京地検)",
       "recordedAt": "2026-12-06T04:03:37.182Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "酒気帯び運転で海兵隊員逮捕 規制厳格化前に",
+        "date": "2026-12-06",
+        "url": "https://news.yahoo.co.jp/articles/b1e3482130cc88afed907a1ee904c613612eaa03"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 米海兵隊員を酒気帯び容疑で逮捕 7日から制限措置拡大も)",
+      "recordedAt": "2026-12-06T13:42:41.837Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "米兵、酒気帯び運転疑いで逮捕 北谷町の道路、沖縄署が現行犯で",
+        "date": "2026-12-06",
+        "url": "https://www.msn.com/ja-jp/news/other/%E7%B1%B3%E5%85%B5-%E9%85%92%E6%B0%97%E5%B8%AF%E3%81%B3%E9%81%8B%E8%BB%A2%E7%96%91%E3%81%84%E3%81%A7%E9%80%AE%E6%8D%95-%E5%8C%97%E8%B0%B7%E7%94%BA%E3%81%AE%E9%81%93%E8%B7%AF-%E6%B2%96%E7%B8%84%E7%BD%B2%E3%81%8C%E7%8F%BE%E8%A1%8C%E7%8A%AF%E3%81%A7/ar-AA2iWEyG"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 米海兵隊員を酒気帯び容疑で逮捕 7日から制限措置拡大も)",
+      "recordedAt": "2026-12-06T13:42:41.837Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ひろゆき氏、中国籍男性の不起訴報道に反応「なんで罪に問えないのだろう?」",
+        "date": "2026-12-06",
+        "url": "https://www.msn.com/ja-jp/news/other/%C3%A3%C2%81%C2%B2%C3%A3%E2%80%9A%C2%8D%C3%A3%E2%80%9A%E2%80%A0%C3%A3%C2%81%C2%8D%C3%A6%C2%B0%C2%8F-%C3%A4%C2%B8%C2%AD%C3%A5%E2%80%BA%C2%BD%C3%A7%C2%B1%C2%8D%C3%A7%E2%80%9D%C2%B7%C3%A6%E2%82%AC%C2%A7%C3%A3%C2%81%C2%AE%C3%A4%C2%B8%C2%8D%C3%A8%C2%B5%C2%B7%C3%A8%C2%A8%C2%B4%C3%A5%C2%A0%C2%B1%C3%A9%C2%81%E2%80%9C%C3%A3%C2%81%C2%AB%C3%A5%C2%8F%C2%8D%C3%A5%C2%BF%C5%93-%C3%A3%C2%81%C2%AA%C3%A3%E2%80%9A%E2%80%9C%C3%A3%C2%81%C2%A7%C3%A7%C2%BD%C2%AA%C3%A3%C2%81%C2%AB%C3%A5%E2%80%A2%C2%8F%C3%A3%C2%81%CB%86%C3%A3%C2%81%C2%AA%C3%A3%C2%81%E2%80%9E%C3%A3%C2%81%C2%AE%C3%A3%C2%81%C2%A0%C3%A3%E2%80%9A%C2%8D%C3%A3%C2%81%E2%80%A0/ar-AA2iWPWD"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 銀座SIXスプレー事件 中国籍男性を嫌疑不十分で不起訴処分「立証できるだけの証拠が集められなかった」 東京地検)",
+      "recordedAt": "2026-12-06T13:42:41.837Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "空き家に侵入...金の延べ棒など盗む ベトナム国籍の男3回目の逮捕 「100件ぐらいやった」 北海道",
+        "date": "2026-12-05",
+        "url": "https://news.livedoor.com/article/detail/32986674/"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: トイレ便座など窃盗容疑で逮捕されていたベトナム国籍の男...別の空き家で金の延べ棒など”窃盗”か)",
+      "recordedAt": "2026-12-06T13:42:41.837Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "控訴審で逆転有罪判決...窃盗で一審は無罪判決も ベトナム国籍の男に懲役3年執行猶予5年 山形",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBSlhaVzFJaVhFeFNFWUp3SldrNEZ2b0xZbGNpc1pJU3cza1BKRmMyWkN1QlNsZTdGMzR5QTJWQ3dGY21OQW1tUXNJQzBEdw"
+      },
+      "reason": "タイトル高類似 (100%: 控訴審で逆転有罪判決...窃盗で一審は無罪判決も ベトナム国籍の男に懲役3年執行猶予5年 山形)",
+      "recordedAt": "2026-12-06T13:42:41.837Z"
     }
   ]
 }
