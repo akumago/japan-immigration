@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:31:09.866Z",
+  "updatedAt": "2026-12-06T04:03:37.182Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8598,6 +8598,90 @@
       },
       "reason": "event-dedupe一致 (国籍+場所+罪種: 愛知・西尾市 不法残留のベトナム人を雇用か 男を逮捕)",
       "recordedAt": "2026-12-05T22:31:09.866Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ひろゆき氏、中国籍男性の不起訴報道に反応「なんで罪に問えないのだろう?」",
+        "date": "2026-12-06",
+        "url": "https://www.msn.com/ja-jp/news/news/%E3%81%B2%E3%82%8D%E3%82%86%E3%81%8D%E6%B0%8F-%E4%B8%AD%E5%9B%BD%E7%B1%8D%E7%94%B7%E6%80%A7%E3%81%AE%E4%B8%8D%E8%B5%B7%E8%A8%B4%E5%A0%B1%E9%81%93%E3%81%AB%E5%8F%8D%E5%BF%9C-%E3%81%AA%E3%82%93%E3%81%A7%E7%BD%AA%E3%81%AB%E5%95%8F%E3%81%88%E3%81%AA%E3%81%84%E3%81%AE%E3%81%A0%E3%82%8D%E3%81%86/ar-AA2iWPWD"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 銀座SIXスプレー事件 中国籍男性を嫌疑不十分で不起訴処分「立証できるだけの証拠が集められなかった」 東京地検)",
+      "recordedAt": "2026-12-06T04:03:37.182Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "銀座で妨害電波を発したか中国籍の男を再逮捕",
+        "date": "2026-12-05",
+        "url": "https://www.msn.com/ja-jp/news/news/%E9%8A%80%E5%BA%A7%E3%81%A7%E5%A6%A8%E5%AE%B3%E9%9B%BB%E6%B3%A2%E3%82%92%E7%99%BA%E3%81%97%E3%81%9F%E3%81%8B-%E4%B8%AD%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B7%E3%82%92%E5%86%8D%E9%80%AE%E6%8D%95/ar-AA2ivZ4w"
+      },
+      "reason": "タイトル高類似 (100%: 銀座で妨害電波を発したか 中国籍の男を再逮捕)",
+      "recordedAt": "2026-12-06T04:03:37.182Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "トイレ便座など窃盗容疑で逮捕されていたベトナム国籍の男...別の空き家で金の延べ棒など”窃盗”か",
+        "date": "2026-12-05",
+        "url": "https://www.msn.com/ja-jp/news/other/%E3%83%88%E3%82%A4%E3%83%AC%E4%BE%BF%E5%BA%A7%E3%81%AA%E3%81%A9%E7%AA%83%E7%9B%97%E5%AE%B9%E7%96%91%E3%81%A7%E9%80%AE%E6%8D%95%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%9F%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B7-%E5%88%A5%E3%81%AE%E7%A9%BA%E3%81%8D%E5%AE%B6%E3%81%A7%E9%87%91%E3%81%AE%E5%BB%B6%E3%81%B9%E6%A3%92%E3%81%AA%E3%81%A9-%E7%AA%83%E7%9B%97-%E3%81%8B/ar-AA2iV1K5"
+      },
+      "reason": "URL完全一致 (https://www.msn.com/ja-jp/news/other/%E3%83%88%E3%82%A4%E3%83%AC%E4%BE%BF%E5%BA%A7%E3%81%AA%E3%81%A9%E7%AA%83%E7%9B%97%E5%AE%B9%E7%96%91%E3%81%A7%E9%80%AE%E6%8D%95%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%9F%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B7-%E5%88%A5%E3%81%AE%E7%A9%BA%E3%81%8D%E5%AE%B6%E3%81%A7%E9%87%91%E3%81%AE%E5%BB%B6%E3%81%B9%E6%A3%92%E3%81%AA%E3%81%A9-%E7%AA%83%E7%9B%97-%E3%81%8B/ar-AA2iV1K5)",
+      "recordedAt": "2026-12-06T04:03:37.182Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "酒気帯び運転で米兵逮捕 佐世保基地所属、容疑を否認―長崎県警",
+        "date": "2026-12-04",
+        "url": "https://www.jiji.com/jc/article?k=2026120403805&g=soc"
+      },
+      "reason": "URL完全一致 (https://www.jiji.com/jc/article?k=2026120403805&g=soc)",
+      "recordedAt": "2026-12-06T04:03:37.182Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "与論島で300万円詐取、容疑者は外国籍の26歳男――「離島でも注意を」と警察",
+        "date": "2026-12-03",
+        "url": "https://topics.smt.docomo.ne.jp/article/minaminippon/region/minaminippon-20261203201021"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 詐欺疑いで逮捕のマレーシア国籍20代男性を不起訴 鹿児島)",
+      "recordedAt": "2026-12-06T04:03:37.182Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「ミックスバー」 無許可で従業員に接待させ酒など提供した風営法違反疑い ルーマニア国籍の風俗店経営者ら逮捕 「未成年が客として飲酒」と情報受け警察が捜査",
+        "date": "2026-12-03",
+        "url": "https://www.fnn.jp/articles/-/1164690"
+      },
+      "reason": "タイトル高類似 (100%: 「ミックスバー」 無許可で従業員に接待させ酒など提供した風営法違反疑い ルーマニア国籍の風俗店経営者ら逮捕 「未成年が客として飲酒」と情報受け警察が捜査)",
+      "recordedAt": "2026-12-06T04:03:37.182Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「GINZA SIX」銀行ロビーでスプレー噴射...ケガさせたとして逮捕の中国籍男性を不起訴処分 東京地検(2026年12月3日掲載)",
+        "date": "2026-12-03",
+        "url": "https://news.yahoo.co.jp/articles/0cfed2416f454ab84164997ef0676a4d9c128196"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 銀座SIXスプレー事件 中国籍男性を嫌疑不十分で不起訴処分「立証できるだけの証拠が集められなかった」 東京地検)",
+      "recordedAt": "2026-12-06T04:03:37.182Z"
     }
   ]
 }
