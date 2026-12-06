@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T13:42:41.837Z",
+  "updatedAt": "2026-12-06T21:59:21.413Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8742,6 +8742,54 @@
       },
       "reason": "タイトル高類似 (100%: 控訴審で逆転有罪判決...窃盗で一審は無罪判決も ベトナム国籍の男に懲役3年執行猶予5年 山形)",
       "recordedAt": "2026-12-06T13:42:41.837Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "空き家に侵入...金の延べ棒など盗む ベトナム国籍の男3回目の逮捕 「100件ぐらいやった」 北海道",
+        "date": "2026-12-05",
+        "url": "https://news.infoseek.co.jp/article/stv_1501824060807987450/"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: トイレ便座など窃盗容疑で逮捕されていたベトナム国籍の男...別の空き家で金の延べ棒など”窃盗”か)",
+      "recordedAt": "2026-12-06T21:59:21.413Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "馬喰町駅でホームにいた女性が後ろから突き落とされ死亡 中国籍の男(20)逮捕「騒ぎを起こせば母親に会えると思った」趣旨の供述",
+        "date": "2026-12-05",
+        "url": "https://news.yahoo.co.jp/articles/aae9c7406cdf56e947b99b0949177ac66cc9b465"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: JR馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁)",
+      "recordedAt": "2026-12-06T21:59:21.413Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "警察官になりすまし与論町の80代女性から300万円だまし取った疑い 出国直前マレーシア国籍の男(26)逮捕",
+        "date": "2026-12-03",
+        "url": "https://news.yahoo.co.jp/articles/48295ffb7b1523d76a47bb91dda4ce827e74ac73"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 詐欺疑いで逮捕のマレーシア国籍20代男性を不起訴 鹿児島)",
+      "recordedAt": "2026-12-06T21:59:21.413Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "新たに指示役のブラジル人の男を逮捕 静岡・袋井市で発生した強盗致傷事件",
+        "date": "2026-12-03",
+        "url": "https://news.yahoo.co.jp/articles/e8fec681d446683bfe563cbd483f21e5118f93bc"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/e8fec681d446683bfe563cbd483f21e5118f93bc)",
+      "recordedAt": "2026-12-06T21:59:21.413Z"
     }
   ]
 }
