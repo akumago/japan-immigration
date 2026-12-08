@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T05:11:37.066Z",
+  "updatedAt": "2026-12-08T16:54:31.893Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8838,6 +8838,18 @@
       },
       "reason": "event-dedupe一致 (国籍+場所+罪種: 馬喰町駅突き落とし・張雨軒容疑者の〝凶暴な遍歴〟 父親を包丁で脅し、中国の高校でもトラブル)",
       "recordedAt": "2026-12-08T05:11:37.066Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "飲酒運転の車で2台に追突し2人にケガさせた疑い 中国籍の飲食店経営者を逮捕 同乗の家族も飲酒認識し運転頼んだか",
+        "date": "2026-12-08",
+        "url": "https://news.livedoor.com/article/detail/33011476/"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 酒気帯び運転で信号待ちの車2台に衝突...それぞれの運転手に軽いけが 中国籍の男を逮捕 愛知・扶桑町)",
+      "recordedAt": "2026-12-08T16:54:31.893Z"
     }
   ]
 }
