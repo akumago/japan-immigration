@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T03:38:38.186Z",
+  "updatedAt": "2026-12-08T05:11:37.066Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8826,6 +8826,18 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: トイレ便座など窃盗容疑で逮捕されていたベトナム国籍の男...別の空き家で金の延べ棒など”窃盗”か)",
       "recordedAt": "2026-12-07T03:38:38.186Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "馬喰町事件に韓国も関心「外国人排斥」警戒 新大久保で邦人救助の韓国人留学生にも再注目",
+        "date": "2026-12-08",
+        "url": "https://news.yahoo.co.jp/articles/a3c32513a746923412348977db902b48767a9fcb"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 馬喰町駅突き落とし・張雨軒容疑者の〝凶暴な遍歴〟 父親を包丁で脅し、中国の高校でもトラブル)",
+      "recordedAt": "2026-12-08T05:11:37.066Z"
     }
   ]
 }
