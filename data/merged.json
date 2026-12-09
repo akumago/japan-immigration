@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:46:31.769Z",
+  "updatedAt": "2026-12-09T17:01:28.167Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8886,6 +8886,42 @@
       },
       "reason": "タイトル高類似 (100%: 所有する土地にコンクリートのがれきを不法投棄か トルコ国籍の男を逮捕 岐阜)",
       "recordedAt": "2026-12-09T02:46:31.769Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "太陽光発電所で銅線ケーブル盗んだ疑い、男3人逮捕 匿流実行役か、福井",
+        "date": "2026-12-09",
+        "url": "https://www.sankei.com/article/20261209-OHV5Q2XDI5KGHEDGD2LAJLE5U4/"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 銅線ケーブル窃盗容疑でベトナム国籍の3人逮捕 福井 坂井)",
+      "recordedAt": "2026-12-09T17:01:28.167Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【速報】広島市の2人死亡発砲事件 死亡は歯科医院の院長(67)と韓国籍の職業不詳男(85)と判明 男には医院の診察歴あり 院長に発砲後自分も撃ったか 事件当時は診察室に2人だけ 何らかのトラブルの可能性も 県警が捜査",
+        "date": "2026-12-09",
+        "url": "https://news.yahoo.co.jp/articles/371871a2da910edf1336841b90d68b174f616680"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 広島の歯科医院で発砲事件 院長の谷口雅昭さん(67)が死亡 崔正夫容疑者(85)が発砲後に自ら撃って死亡か 過去に患者として歯科医院を訪問)",
+      "recordedAt": "2026-12-09T17:01:28.167Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "銅線ケーブル2140メートル(時価約1719万円相当)を盗んだ疑い ベトナム国籍の男3人を逮捕 坂井市の太陽光発電施設 さらに複数人が関与か トクリュウの犯行とみて捜査",
+        "date": "2026-12-09",
+        "url": "https://news.ntv.co.jp/n/fbc/category/society/fb426a2501f1f6400898161a7c5783d040"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 銅線ケーブル窃盗容疑でベトナム国籍の3人逮捕 福井 坂井)",
+      "recordedAt": "2026-12-09T17:01:28.167Z"
     }
   ]
 }
