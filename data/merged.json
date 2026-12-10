@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T17:01:28.167Z",
+  "updatedAt": "2026-12-10T06:59:35.859Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -8922,6 +8922,54 @@
       },
       "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 銅線ケーブル窃盗容疑でベトナム国籍の3人逮捕 福井 坂井)",
       "recordedAt": "2026-12-09T17:01:28.167Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大学生を刺殺未遂の疑いコロンビア国籍の男逮捕 JR馬橋駅付近の事件、松戸東署",
+        "date": "2026-12-10",
+        "url": "https://news.yahoo.co.jp/articles/50b010f072302ecc4263816c9879936b97ecd821"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 千葉・松戸の路上で10代男性を刃物で切りつけか コロンビア国籍の男を再逮捕(チバテレ))",
+      "recordedAt": "2026-12-10T06:59:35.859Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「包丁を向けられた」 広島市職員の胸を包丁で刺そうとした疑い 韓国籍の男(80)殺人未遂容疑で現行犯逮捕 「殺すつもりなかった」と殺意否認",
+        "date": "2026-12-10",
+        "url": "https://news.yahoo.co.jp/articles/44946220932050bd871e4d28a1765f226624ed33"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 自宅アパート訪問中の広島市職員を包丁で殺人未遂疑い 韓国籍の80歳男逮捕 容疑を否認)",
+      "recordedAt": "2026-12-10T06:59:35.859Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "市職員を包丁で突き刺し殺そうとしたか 韓国籍で無職の男(80)を現行犯逮捕 市職員は包丁をカバンで防ぐ 「殺すつもりはなかった」殺意は否認 広島",
+        "date": "2026-12-10",
+        "url": "https://news.yahoo.co.jp/articles/80114eda6b3fd87bd8805f746d24e2546d1ced35"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 自宅アパート訪問中の広島市職員を包丁で殺人未遂疑い 韓国籍の80歳男逮捕 容疑を否認)",
+      "recordedAt": "2026-12-10T06:59:35.859Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "室内を物色した男「部屋を間違えた」と申し立て免許証を見せるも逮捕 北海道・苫小牧警察署",
+        "date": "2026-12-10",
+        "url": "https://news.yahoo.co.jp/articles/c9381581ab6ef1f5fba80a78d1c98f5955fb6830"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 帰宅してきた20代の男性と鉢合わせし「部屋を間違えた」住居侵入と窃盗未遂の疑いで37歳の配送業の男を逮捕_金品盗もうとしたか?免許証示して立ち去る〈北海道苫小牧市〉)",
+      "recordedAt": "2026-12-10T06:59:35.859Z"
     }
   ]
 }
