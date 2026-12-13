@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T08:51:55.821Z",
+  "updatedAt": "2026-12-13T01:20:20.372Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9150,6 +9150,78 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 技能実習生同士が口論か...包丁でケガさせたベトナム国籍の男(39)を逮捕 社員寮の共有スペースでの犯行(山形))",
       "recordedAt": "2026-12-12T08:51:55.821Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "偽基地局から電波送りスマホに詐欺メール 日本初摘発「SMSブラスター」、組織的犯行か",
+        "date": "2026-12-13",
+        "url": "https://news.yahoo.co.jp/articles/1d59ddc4d111e924cd26a71294c5d30e82def35a"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / 一般詐欺・無銭飲食]",
+      "recordedAt": "2026-12-13T01:20:20.372Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「IDをつくりに入った」嘉手納基地に侵入 刑特法違反の容疑で男逮捕 沖縄",
+        "date": "2026-12-12",
+        "url": "https://news.yahoo.co.jp/articles/290a9899f51c6560dadcf9bcfc68498586af5ff7"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/290a9899f51c6560dadcf9bcfc68498586af5ff7)",
+      "recordedAt": "2026-12-13T01:20:20.372Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "アメリカ国籍の28歳男 学校内の女性トイレで\"女性7人\"盗撮した疑いで再逮捕 1日で相次ぎ撮影か 北海道",
+        "date": "2026-12-12",
+        "url": "https://topics.smt.docomo.ne.jp/article/htb/region/htb-40435"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 学校の女子トイレに侵入し少女ら7人を盗撮した疑い...アメリカ人”会計年度任用職員”28歳男を再逮捕_別の日には”自らが勤務する中学校”の女子トイレに侵入した疑いでも逮捕済み_証拠品見つかり発覚)",
+      "recordedAt": "2026-12-13T01:20:20.372Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "イギリスから麻薬のケタミン約15キロを密輸か ベトナム国籍の男(22)逮捕 愛知県内では過去最大の押収量",
+        "date": "2026-12-12",
+        "url": "https://news.yahoo.co.jp/articles/be5a5970817ccf53a4e274a6468dfac0fa420711"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 違法薬物「ケタミン」3億7000万円相当を緩衝材に隠し密輸入か ベトナム国籍の男女3人を逮捕)",
+      "recordedAt": "2026-12-13T01:20:20.372Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "技能実習生同士が口論か...包丁でケガさせたベトナム国籍の男(39)を逮捕 社員寮の共有スペースでの犯行(山形)",
+        "date": "2026-12-11",
+        "url": "https://topics.smt.docomo.ne.jp/article/tuy/region/tuy-3152031"
+      },
+      "reason": "タイトル高類似 (100%: 技能実習生同士が口論か...包丁でケガさせたベトナム国籍の男(39)を逮捕 社員寮の共有スペースでの犯行(山形))",
+      "recordedAt": "2026-12-13T01:20:20.372Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「かわいそう、なんで先生なん」現場では花を手向ける人が 韓国籍の男は治療に不満が...ポケットに凶器を隠し来院か 広島市・歯科医院発砲事件",
+        "date": "2026-12-11",
+        "url": "https://news.yahoo.co.jp/articles/8ed8a156fba6ddf19c60a5ba0b4b8539537bf353"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 広島の歯科医院で発砲事件 院長の谷口雅昭さん(67)が死亡 崔正夫容疑者(85)が発砲後に自ら撃って死亡か 過去に患者として歯科医院を訪問)",
+      "recordedAt": "2026-12-13T01:20:20.372Z"
     }
   ]
 }
