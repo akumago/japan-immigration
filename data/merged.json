@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T01:20:20.372Z",
+  "updatedAt": "2026-12-13T16:13:40.551Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9222,6 +9222,90 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 広島の歯科医院で発砲事件 院長の谷口雅昭さん(67)が死亡 崔正夫容疑者(85)が発砲後に自ら撃って死亡か 過去に患者として歯科医院を訪問)",
       "recordedAt": "2026-12-13T01:20:20.372Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【野田市】市内の金融機関で1万円の偽造貨幣を使って両替を申し込んだとして、中国国籍の37歳の男が12/8(火)逮捕",
+        "date": "2026-12-13",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3dXBUQ2IwTDRfNTczR2kweTloc29lTnJmVGItZ3E5azY2MTRmT2U0WXRWSnRaWkM2dFgzZHFnc01URnZ6anRYTmhMUVBTNmM"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: ニセの昭和天皇在位60年記念硬貨を両替か 中国籍の男逮捕)",
+      "recordedAt": "2026-12-13T16:13:40.551Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "オートバイを無免許運転し乗用車に衝突か...24歳のフィリピン人の男を逮捕 調べに「悪いことをした」 静岡・御前崎市",
+        "date": "2026-12-12",
+        "url": "https://news.yahoo.co.jp/articles/00f637e83cb36076638174d48e027821f619d594"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/00f637e83cb36076638174d48e027821f619d594)",
+      "recordedAt": "2026-12-13T16:13:40.551Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "イギリスから麻薬のケタミン約15キロを密輸か ベトナム国籍の男(22)逮捕 愛知県内では過去最大の押収量",
+        "date": "2026-12-12",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yWVdTRW41cXlxMm5qdmp1QXhQVXRWNHFPVUZqMmI5a2tzTmQyUF9RMWpWOXVHWWt1OENhWkRzWVRtYnM0b09LWnZIZw"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 違法薬物「ケタミン」3億7000万円相当を緩衝材に隠し密輸入か ベトナム国籍の男女3人を逮捕)",
+      "recordedAt": "2026-12-13T16:13:40.551Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "口論になり同僚を包丁で切りつける ベトナム国籍の技能実習生を逮捕(山形)",
+        "date": "2026-12-11",
+        "url": "https://news.yahoo.co.jp/articles/fc010f17abc3e1db0870511747e419e88814d057"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 技能実習生同士が口論か...包丁でケガさせたベトナム国籍の男(39)を逮捕 社員寮の共有スペースでの犯行(山形))",
+      "recordedAt": "2026-12-13T16:13:40.551Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "東根市の会社の社員寮で20代男性に包丁でけがをさせた疑い 技能実習生の男(39)を逮捕",
+        "date": "2026-12-11",
+        "url": "https://news.yahoo.co.jp/articles/315152e3a76ff029f3ec0b338fc146801b74a35d"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 技能実習生同士が口論か...包丁でケガさせたベトナム国籍の男(39)を逮捕 社員寮の共有スペースでの犯行(山形))",
+      "recordedAt": "2026-12-13T16:13:40.551Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "盗難「ランクル」を千葉のヤードで保管疑い、アフガニスタン国籍の男2人逮捕 警視庁",
+        "date": "2026-12-11",
+        "url": "https://www.msn.com/ja-jp/news/other/%E7%9B%97%E9%9B%A3-%E3%83%A9%E3%83%B3%E3%82%AF%E3%83%AB-%E3%82%92%E5%8D%83%E8%91%89%E3%81%AE%E3%83%A4%E3%83%BC%E3%83%89%E3%81%A7%E4%BF%9D%E7%AE%A1%E7%96%91%E3%81%84-%E3%82%A2%E3%83%95%E3%82%AC%E3%83%8B%E3%82%B9%E3%82%BF%E3%83%B3%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B72%E4%BA%BA%E9%80%AE%E6%8D%95-%E8%AD%A6%E8%A6%96%E5%BA%81/ar-AA2jjSuo"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 盗難車“ランクル”をヤードに保管か 男2人逮捕)",
+      "recordedAt": "2026-12-13T16:13:40.551Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "コカイン32.8キロ密輸疑い 男逮捕",
+        "date": "2026-12-11",
+        "url": "https://www.sankei.com/article/20261211-KZ6KPDKVKBM23D44AOHKLXV67Y/"
+      },
+      "reason": "URL完全一致 (https://www.sankei.com/article/20261211-KZ6KPDKVKBM23D44AOHKLXV67Y/)",
+      "recordedAt": "2026-12-13T16:13:40.551Z"
     }
   ]
 }
