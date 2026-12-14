@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T16:13:40.551Z",
+  "updatedAt": "2026-12-14T06:33:56.421Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9306,6 +9306,42 @@
       },
       "reason": "URL完全一致 (https://www.sankei.com/article/20261211-KZ6KPDKVKBM23D44AOHKLXV67Y/)",
       "recordedAt": "2026-12-13T16:13:40.551Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【鎌ケ谷市】市内の集合住宅で、ベトナム国籍の男5人を不法残留などで12/4(金)摘発、東京出入国在留管理局と鎌ケ谷警察署の合同摘発",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kdXdtZlVUUnptaHByREY1dlBwSzFWVDhZRUdWdVJYQUtXY1l2Zk1ubG91cS15RWdlX1I3ZE1OM01OZVYzWjhRZWRhbjYxRjA"
+      },
+      "reason": "同一事件確定(自治体一致) [千葉県鎌ケ谷市 / ベトナム国籍 / 入管法違反・不法残留・不法就労助長]",
+      "recordedAt": "2026-12-14T06:33:56.421Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "イギリスから麻薬のケタミン約15キロを密輸か ベトナム国籍の男(22)逮捕 愛知県内では過去最大の押収量",
+        "date": "2026-12-12",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ndzBuSkRhVG9IRU5laS14bUNydE9fcWw1ZTFrR2xiT2pwZGxxeFJHOVI0MGV0NFRrTVBtZnppc3BLa0oyUllxN0k0RmJlRjQ4djJ6clc5dXVWWndVenFQR2N5emFhMzY3VDRhUVNSVlBZQ0cyOEg1dzhPMkRJdjA"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 違法薬物「ケタミン」3億7000万円相当を緩衝材に隠し密輸入か ベトナム国籍の男女3人を逮捕)",
+      "recordedAt": "2026-12-14T06:33:56.421Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "盗難された\"ランクル\"を千葉県内のヤードに保管か アフガニスタン国籍の男2人逮捕",
+        "date": "2026-12-11",
+        "url": "https://news.yahoo.co.jp/articles/787418d120b5e40f03894d09773c33dfcdf8e169"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 盗難車“ランクル”をヤードに保管か 男2人逮捕)",
+      "recordedAt": "2026-12-14T06:33:56.421Z"
     }
   ]
 }
