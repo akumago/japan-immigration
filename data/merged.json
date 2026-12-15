@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T06:33:56.421Z",
+  "updatedAt": "2026-12-15T03:50:04.604Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9342,6 +9342,102 @@
       },
       "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 盗難車“ランクル”をヤードに保管か 男2人逮捕)",
       "recordedAt": "2026-12-14T06:33:56.421Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "リードの切れた大型犬が女性に嚙みついたか 飼い主の40歳女を逮捕 管理を怠ったか",
+        "date": "2026-12-15",
+        "url": "https://news.yahoo.co.jp/articles/b76ad84de22445bbf88c577c6449992af06bdfd5"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: リード切れ...犬が女性にけがさせたか 飼い主の女逮捕)",
+      "recordedAt": "2026-12-15T03:50:04.604Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "甲佐町に住む78歳の男性から250万円をだまし取った疑い台湾籍の男逮捕【熊本】",
+        "date": "2026-12-15",
+        "url": "https://news.yahoo.co.jp/articles/5dbccdbba64c0ab1b28a10f9a72790c214904f25"
+      },
+      "reason": "タイトル高類似 (70%: 宇土市に住む女性から700万円をだまし取った疑い台湾籍の男逮捕【熊本】)",
+      "recordedAt": "2026-12-15T03:50:04.604Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大型犬「アメリカンブリー」にかまれ女性重傷 飼い主のフィリピン国籍の40歳女を逮捕 リード切れ飛びかかったか 神奈川・大和市",
+        "date": "2026-12-15",
+        "url": "https://www.fnn.jp/articles/-/1171606"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: リード切れ...犬が女性にけがさせたか 飼い主の女逮捕)",
+      "recordedAt": "2026-12-15T03:50:04.604Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "犬が女性の太ももや尻にかみつく 逃走防止措置をとらずけがをさせたとして飼い主の女(40)を逮捕 神奈川・大和市",
+        "date": "2026-12-15",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3157308"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: リード切れ...犬が女性にけがさせたか 飼い主の女逮捕)",
+      "recordedAt": "2026-12-15T03:50:04.604Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "散歩中の女性かまれてケガ...大型犬の飼い主だった女、逮捕される 神奈川",
+        "date": "2026-12-15",
+        "url": "https://news.livedoor.com/article/detail/33061465/"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: リード切れ...犬が女性にけがさせたか 飼い主の女逮捕)",
+      "recordedAt": "2026-12-15T03:50:04.604Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大型犬にかまれ散歩中の女性ケガ “飼い主として管理怠った”40歳女を逮捕 神奈川・大和市",
+        "date": "2026-12-15",
+        "url": "https://news.ntv.co.jp/category/society/50fcf5775c174ee98bbe28b211fbc41c"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: リード切れ...犬が女性にけがさせたか 飼い主の女逮捕)",
+      "recordedAt": "2026-12-15T03:50:04.604Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "無免許で整形手術の罪 ベトナム人の女を起訴 ともに逮捕の2人は不起訴に",
+        "date": "2026-12-15",
+        "url": "https://news.ntv.co.jp/n/ctv/category/society/ct2645c82b11ae4e4e867cb93b2634bac3"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 無免許でまぶた切開などの医療行為か 逮捕されたベトナム国籍の女1人を起訴 男女2人は不起訴)",
+      "recordedAt": "2026-12-15T03:50:04.604Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "犬が通行人にかみついてけがか 飼い主の女を重過失傷害の疑いで逮捕",
+        "date": "2026-12-14",
+        "url": "https://www.msn.com/ja-jp/news/national/%E7%8A%AC%E3%81%8C%E9%80%9A%E8%A1%8C%E4%BA%BA%E3%81%AB%E3%81%8B%E3%81%BF%E3%81%A4%E3%81%84%E3%81%A6%E3%81%91%E3%81%8C%E3%81%8B-%E9%A3%BC%E3%81%84%E4%B8%BB%E3%81%AE%E5%A5%B3%E3%82%92%E9%87%8D%E9%81%8E%E5%A4%B1%E5%82%B7%E5%AE%B3%E3%81%AE%E7%96%91%E3%81%84%E3%81%A7%E9%80%AE%E6%8D%95/ar-AA2jvH2v"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: リード切れ...犬が女性にけがさせたか 飼い主の女逮捕)",
+      "recordedAt": "2026-12-15T03:50:04.604Z"
     }
   ]
 }
