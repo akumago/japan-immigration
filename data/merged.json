@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:50:04.604Z",
+  "updatedAt": "2026-12-16T00:33:01.058Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9438,6 +9438,18 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: リード切れ...犬が女性にけがさせたか 飼い主の女逮捕)",
       "recordedAt": "2026-12-15T03:50:04.604Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "偽サプリ販売などの疑いで逮捕 女性を不起訴処分 東京地検",
+        "date": "2026-12-15",
+        "url": "https://news.livedoor.com/article/detail/33066892/"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+固有語類似0.39: 「雪印メグミルク」の偽サプリ販売容疑で逮捕の中国籍女性が不起訴処分 「収集した証拠の内容を踏まえ判断」東京地検)",
+      "recordedAt": "2026-12-16T00:33:01.058Z"
     }
   ]
 }
