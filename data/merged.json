@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T12:34:00.626Z",
+  "updatedAt": "2026-12-16T21:51:34.756Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9498,6 +9498,78 @@
       },
       "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致)",
       "recordedAt": "2026-12-16T12:34:00.626Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "密売人襲撃で別の密売グループの3人に実刑判決 違法薬物と売上金狙いナイフで胸刺す 山梨",
+        "date": "2026-12-16",
+        "url": "https://news.yahoo.co.jp/articles/e8e790efd12c248d11346defe1733fad0cca1864"
+      },
+      "reason": "タイトル高類似 (100%: 密売人襲撃で別の密売グループの3人に実刑判決 違法薬物と売上金狙いナイフで胸刺す 山梨)",
+      "recordedAt": "2026-12-16T21:51:34.756Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "愛知・小牧市の住宅で高齢女性が襲われた強盗事件 23歳男を起訴し少年4人を家裁送致 名地検",
+        "date": "2026-12-16",
+        "url": "https://news.yahoo.co.jp/articles/482a30f5576018e21ff7d1a231623b9b3eb67649"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致)",
+      "recordedAt": "2026-12-16T21:51:34.756Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "“紙幣の調査”で現金置くよう指示 80代の女性から550万円だまし取る 受け子の男(32)を再逮捕 北海道",
+        "date": "2026-12-16",
+        "url": "https://news.ntv.co.jp/n/stv/category/society/st5b4727c53dcb4c2eb3ce7175264e9b2f"
+      },
+      "reason": "タイトル高類似 (100%: “紙幣の調査”で現金置くよう指示 80代の女性から550万円だまし取る 受け子の男(32)を再逮捕 北海道)",
+      "recordedAt": "2026-12-16T21:51:34.756Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致",
+        "date": "2026-12-16",
+        "url": "https://news.yahoo.co.jp/articles/edef97031e32534011fb3a9e405dee7eac076f09"
+      },
+      "reason": "タイトル高類似 (100%: 【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致)",
+      "recordedAt": "2026-12-16T21:51:34.756Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "少年らが住宅に押し入り女性大ケガ ブラジル国籍の男を起訴 少年4人を家庭裁判所に送致 強盗殺人未遂容疑で逮捕も「殺意認定できず」愛知・小牧市",
+        "date": "2026-12-16",
+        "url": "https://news.yahoo.co.jp/articles/a8ec9c3a493850fcac7aee06cca8e299667d352f"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致)",
+      "recordedAt": "2026-12-16T21:51:34.756Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "愛知強盗、ブラジル国籍の男起訴",
+        "date": "2026-12-16",
+        "url": "https://www.daily.co.jp/society/national/2026/12/16/0021142060.shtml"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致)",
+      "recordedAt": "2026-12-16T21:51:34.756Z"
     }
   ]
 }
