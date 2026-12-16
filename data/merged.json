@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T00:33:01.058Z",
+  "updatedAt": "2026-12-16T12:34:00.626Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9450,6 +9450,54 @@
       },
       "reason": "event-dedupe一致 (国籍+罪種+固有語類似0.39: 「雪印メグミルク」の偽サプリ販売容疑で逮捕の中国籍女性が不起訴処分 「収集した証拠の内容を踏まえ判断」東京地検)",
       "recordedAt": "2026-12-16T00:33:01.058Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "仙台市の少年4人を強盗致傷に切り替え家裁送致 愛知県小牧市で82歳女性をバールで殴り財布奪った事件",
+        "date": "2026-12-16",
+        "url": "https://news.yahoo.co.jp/articles/3acbc93553c2eb1885508fbdf457278722c4854a"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 仙台の中高生ら家裁送致 民家強盗で実行役―名古屋地検 (12/16 18:43))",
+      "recordedAt": "2026-12-16T12:34:00.626Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "仙台市の少年4人が強盗致傷などの非行内容で仙台家庭裁判所に送致 愛知・小牧市の事件",
+        "date": "2026-12-16",
+        "url": "https://news.yahoo.co.jp/articles/21681c726c179dd4299ef8a16db213bcd81029e1"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 仙台の中高生ら家裁送致 民家強盗で実行役―名古屋地検 (12/16 18:43))",
+      "recordedAt": "2026-12-16T12:34:00.626Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "少年らが住宅に押し入り女性大ケガ ブラジル国籍の男を起訴 少年4人を家庭裁判所に送致 強盗殺人未遂容疑で逮捕も「殺意認定できず」愛知・小牧市",
+        "date": "2026-12-16",
+        "url": "https://news.livedoor.com/article/detail/33074804/"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致)",
+      "recordedAt": "2026-12-16T12:34:00.626Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "愛知・小牧市の住宅で高齢女性が襲われた強盗事件 23歳男を起訴し少年4人を家裁送致 名地検",
+        "date": "2026-12-16",
+        "url": "https://news.livedoor.com/article/detail/33075361/"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致)",
+      "recordedAt": "2026-12-16T12:34:00.626Z"
     }
   ]
 }
