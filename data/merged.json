@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T10:05:24.046Z",
+  "updatedAt": "2026-12-17T16:44:25.367Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9630,6 +9630,30 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 同じ社員寮で暮らす男性を包丁で刺し殺害しようとしたか ベトナム国籍の男逮捕)",
       "recordedAt": "2026-12-17T10:05:24.046Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "富山市女性襲撃事件で中国籍技能実習生を再逮捕 別の知人女性への殺人未遂疑い",
+        "date": "2026-12-17",
+        "url": "https://news.yahoo.co.jp/articles/fb3c4278f09c07d2f82013e1dfa60d7deda0c9c5"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 「包丁を一振りしたが、当たったか分からない」と否認...30代女性の頭を切り付けた疑い 39歳の飲食店従業員を再逮捕 被害者は50代女性の親類 富山市)",
+      "recordedAt": "2026-12-17T16:44:25.367Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "富山市の飲食店で女性に切りつけ 39歳の中国籍の男、別の女性への殺人未遂容疑で再逮捕",
+        "date": "2026-12-17",
+        "url": "https://news.yahoo.co.jp/articles/2fe65faa3a2999f35c87293a7cbe3f6e247ad916"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 「包丁を一振りしたが、当たったか分からない」と否認...30代女性の頭を切り付けた疑い 39歳の飲食店従業員を再逮捕 被害者は50代女性の親類 富山市)",
+      "recordedAt": "2026-12-17T16:44:25.367Z"
     }
   ]
 }
