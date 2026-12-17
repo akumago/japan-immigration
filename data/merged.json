@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:51:34.756Z",
+  "updatedAt": "2026-12-17T02:34:12.364Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9570,6 +9570,42 @@
       },
       "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致)",
       "recordedAt": "2026-12-16T21:51:34.756Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【広島市・歯科医院発砲事件から1週間】医院の前では手をあわせる人も「素晴らしい先生...」 「非常に寂しい」 死亡した院長は男との会話の録音を指示",
+        "date": "2026-12-17",
+        "url": "https://news.yahoo.co.jp/articles/e0cbf354f4c11ca5203ee6c1185b9c760bfac10e"
+      },
+      "reason": "タイトル高類似 (98%: 【広島市・歯科医院発砲事件から1週間】死亡した院長は男との会話の録音を指示 医院の前では手をあわせる人も「素晴らしい先生...」 「非常に寂しい」)",
+      "recordedAt": "2026-12-17T02:34:12.364Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "診察室で響いた2発の銃声 殺害された院長は直前に「録音を指示」...「歯がざらざらする」以前から治療をめぐりクレームか 広島・歯科医院発砲事件",
+        "date": "2026-12-17",
+        "url": "https://news.yahoo.co.jp/articles/ea8aa6d63b5ffe148c3f472bbe49dcfb9cce735e"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 【広島市・歯科医院発砲事件から1週間】死亡した院長は男との会話の録音を指示 医院の前では手をあわせる人も「素晴らしい先生...」 「非常に寂しい」)",
+      "recordedAt": "2026-12-17T02:34:12.364Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "“紙幣の調査”で現金置くよう指示 80代の女性から550万円だまし取る 受け子の男(32)を再逮捕 北海道",
+        "date": "2026-12-16",
+        "url": "https://news.yahoo.co.jp/articles/b448f2d88d9cf0345d94f6830a3bf3d473e069cb"
+      },
+      "reason": "タイトル高類似 (100%: “紙幣の調査”で現金置くよう指示 80代の女性から550万円だまし取る 受け子の男(32)を再逮捕 北海道)",
+      "recordedAt": "2026-12-17T02:34:12.364Z"
     }
   ]
 }
