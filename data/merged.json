@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T02:34:12.364Z",
+  "updatedAt": "2026-12-17T10:05:24.046Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9606,6 +9606,30 @@
       },
       "reason": "タイトル高類似 (100%: “紙幣の調査”で現金置くよう指示 80代の女性から550万円だまし取る 受け子の男(32)を再逮捕 北海道)",
       "recordedAt": "2026-12-17T02:34:12.364Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "知人女性を中華包丁で切りつけか、頭や左腕にけが 飲食店で39歳の中国籍の男を殺人未遂容疑で現行犯逮捕 2人の間にトラブルか 富山",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PNV9tcC1rVlQ4WERpOEpQLThnWU95MEFscnotQWNJbmc2UHBQTWRLLVYxWFlDSHEwZ3djdzNUT19HVnpsY3lhd0JUaENLMVFuSmhfZElvNFpqdw"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 「包丁を一振りしたが、当たったか分からない」と否認...30代女性の頭を切り付けた疑い 39歳の飲食店従業員を再逮捕 被害者は50代女性の親類 富山市)",
+      "recordedAt": "2026-12-17T10:05:24.046Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「自己防衛で振り回した」ベトナム国籍男逮捕 口論の同居男性刺した殺人未遂容疑で",
+        "date": "2026-12-17",
+        "url": "https://news.yahoo.co.jp/articles/b6c624c01c78b9cb335db2ec57cc36b03cf1819b"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 同じ社員寮で暮らす男性を包丁で刺し殺害しようとしたか ベトナム国籍の男逮捕)",
+      "recordedAt": "2026-12-17T10:05:24.046Z"
     }
   ]
 }
