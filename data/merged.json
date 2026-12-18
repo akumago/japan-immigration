@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T15:53:25.161Z",
+  "updatedAt": "2026-12-18T20:38:48.637Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9870,6 +9870,54 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 窃盗(ひったくり)事件で男を逮捕(千葉東警察署))",
       "recordedAt": "2026-12-18T15:53:25.161Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "八戸市のコンビニで女子高校生にわいせつな行為をした疑い 72歳の土木作業員の男を逮捕",
+        "date": "2026-12-18",
+        "url": "https://news.yahoo.co.jp/articles/c0fa8dab0fc2135ae43b2f6230b873bf295bfd2d"
+      },
+      "reason": "タイトル高類似 (100%: 八戸市のコンビニで女子高校生にわいせつな行為をした疑い 72歳の土木作業員の男を逮捕)",
+      "recordedAt": "2026-12-18T20:38:48.637Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「偽基地局」運用で中国籍男起訴",
+        "date": "2026-12-18",
+        "url": "https://www.kanaloco.jp/news/social/article-1330206.html"
+      },
+      "reason": "タイトル高類似 (71%: 「偽基地局」運用で中国籍男起訴 電波法違反罪、東京地検)",
+      "recordedAt": "2026-12-18T20:38:48.637Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「地下銀行」を運営か 5200万円...許可を得ずに為替取引を行った疑い カンボジア国籍の男2人を逮捕 鹿児島",
+        "date": "2026-12-17",
+        "url": "https://www.msn.com/ja-jp/news/other/%E5%9C%B0%E4%B8%8B%E9%8A%80%E8%A1%8C-%E3%82%92%E9%81%8B%E5%96%B6%E3%81%8B-%E8%A8%B1%E5%8F%AF%E3%82%92%E5%BE%97%E3%81%9A%E3%81%AB%E7%82%BA%E6%9B%BF%E5%8F%96%E5%BC%95%E3%82%92%E8%A1%8C%E3%81%A3%E3%81%9F%E7%96%91%E3%81%84-%E3%82%AB%E3%83%B3%E3%83%9C%E3%82%B8%E3%82%A2%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B72%E4%BA%BA%E3%82%92%E9%80%AE%E6%8D%95-%E9%B9%BF%E5%85%90%E5%B3%B6/ar-AA2jLSv0"
+      },
+      "reason": "タイトル高類似 (100%: 「地下銀行」を運営か 5200万円...許可を得ずに為替取引を行った疑い カンボジア国籍の男2人を逮捕 鹿児島)",
+      "recordedAt": "2026-12-18T20:38:48.637Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "リュックから錠剤56錠 麻薬隠し福岡空港へ”密輸”タイ国籍の男を逮捕",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wOFBYUnF5VWNaZmt4S1JLM1JldG9ycjIyV0pOYm9oSUQyOHBBM1lfdU1iOS1PSkRTb0RWWE9LRmFTMFBhdzhiVnFBRzhRY20wSlFlbEVlUndCdGlFRTl3eWZWcHRTR2NTczhKOWt3b3hWeTBHLVHSAXZBVV95cUxPMDhQWFJxeVVjWmZreEtSSzNSZXRvcnIyMldKTmJvaElEMjhwQTNZX3VNYjktT0pEU29EVlhPS0ZhUzBQYXc4YlZxQUc4UWNtMEpRZWxFZVJ3QnRpRUU5d3lmVnB0U0djU3M4Sjlrd294VnkwRy1R"
+      },
+      "reason": "タイトル高類似 (100%: リュックから錠剤56錠 麻薬隠し福岡空港へ”密輸”タイ国籍の男を逮捕)",
+      "recordedAt": "2026-12-18T20:38:48.637Z"
     }
   ]
 }
