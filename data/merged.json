@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T08:29:48.797Z",
+  "updatedAt": "2026-12-18T15:53:25.161Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9858,6 +9858,18 @@
       },
       "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/92c4e979d6f6fb210f88a2fb08cda8ea916fc358)",
       "recordedAt": "2026-12-18T08:29:48.797Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "自転車でひったくりの疑い、韓国籍の男逮捕 「生活費のため金が欲しかった」 千葉東署",
+        "date": "2026-12-18",
+        "url": "https://news.yahoo.co.jp/articles/4762cfa9a4ea9a20f6fa266eeb26303d6e1f7ca5"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 窃盗(ひったくり)事件で男を逮捕(千葉東警察署))",
+      "recordedAt": "2026-12-18T15:53:25.161Z"
     }
   ]
 }
