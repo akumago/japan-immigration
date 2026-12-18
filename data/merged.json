@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T01:33:49.535Z",
+  "updatedAt": "2026-12-18T08:29:48.797Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9822,6 +9822,42 @@
       },
       "reason": "タイトル高類似 (100%: 同じ社員寮で暮らす男性を包丁で刺し殺害しようとしたか ベトナム国籍の男逮捕)",
       "recordedAt": "2026-12-18T01:33:49.535Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "地下銀行運営の疑い、カンボジア国籍の男2人を再逮捕 鹿児島、群馬両県警 依頼を受け18万ドル送金か",
+        "date": "2026-12-18",
+        "url": "https://www.jomo-news.co.jp/articles/-/1089566"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 群馬・邑楽町のカンボジア国籍の男ら2人 銀行法違反容疑で再逮捕 カンボジアへ送金か)",
+      "recordedAt": "2026-12-18T08:29:48.797Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "地下銀行を営んだ疑いでカンボジア人2人逮捕...依頼人から2700万円受け取り指定口座に18万ドル送金か",
+        "date": "2026-12-18",
+        "url": "https://news.yahoo.co.jp/articles/8cde5ae785cd5cd8b2061b37a5cf30d74cb2d7b2"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 「地下銀行」東京で現金受け取り、カンボジアへ約35.3万ドル送金 容疑者2人逮捕)",
+      "recordedAt": "2026-12-18T08:29:48.797Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "横断歩道を渡っていた小学1年生の男子児童をひき逃げした疑い ネパール国籍の男を逮捕 児童は右腕に軽いけが 浜松市中央区",
+        "date": "2026-12-18",
+        "url": "https://news.yahoo.co.jp/articles/92c4e979d6f6fb210f88a2fb08cda8ea916fc358"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/92c4e979d6f6fb210f88a2fb08cda8ea916fc358)",
+      "recordedAt": "2026-12-18T08:29:48.797Z"
     }
   ]
 }
