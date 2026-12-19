@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:29:35.434Z",
+  "updatedAt": "2026-12-19T13:24:50.953Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10002,6 +10002,54 @@
       },
       "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/9fb1d9922566fa18d05e1d6631b2fe99b33de2cc)",
       "recordedAt": "2026-12-19T06:29:35.434Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "米兵が酒気帯び運転で逮捕",
+        "date": "2026-12-19",
+        "url": "https://www.fnn.jp/articles/-/1174903"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 制度に違反か 米陸軍の特技兵を酒気帯び運転容疑で逮捕)",
+      "recordedAt": "2026-12-19T13:24:50.953Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "宝飾店強盗殺人で無期懲役判決 中国籍の29歳男、大阪地裁",
+        "date": "2026-12-19",
+        "url": "https://www.daily.co.jp/society/national/2026/12/01/0021093294.shtml"
+      },
+      "reason": "URL完全一致 (https://www.daily.co.jp/society/national/2026/12/01/0021093294.shtml)",
+      "recordedAt": "2026-12-19T13:24:50.953Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "横断歩道を渡っていた小学1年生の男子児童をひき逃げした疑い ネパール国籍の男を逮捕 児童は右腕に軽いけが 浜松市中央区",
+        "date": "2026-12-18",
+        "url": "https://topics.smt.docomo.ne.jp/article/look/region/look-105823"
+      },
+      "reason": "タイトル高類似 (100%: 横断歩道を渡っていた小学1年生の男子児童をひき逃げした疑い ネパール国籍の男を逮捕 児童は右腕に軽いけが 浜松市中央区)",
+      "recordedAt": "2026-12-19T13:24:50.953Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "富山市の飲食店で女性に切りつけ 39歳の中国籍の男、別の女性への殺人未遂容疑で再逮捕",
+        "date": "2026-12-17",
+        "url": "https://www.fnn.jp/articles/-/1173836"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 「包丁を一振りしたが、当たったか分からない」と否認...30代女性の頭を切り付けた疑い 39歳の飲食店従業員を再逮捕 被害者は50代女性の親類 富山市)",
+      "recordedAt": "2026-12-19T13:24:50.953Z"
     }
   ]
 }
