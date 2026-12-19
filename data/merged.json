@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T18:36:02.597Z",
+  "updatedAt": "2026-12-19T22:20:04.762Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10074,6 +10074,30 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 偽の書類提出しインドネシア女性を入国させた疑い 団体役員の男(71)を逮捕 山口・宇部)",
       "recordedAt": "2026-12-19T18:36:02.597Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "風俗店でPC盗み追いかけた店員にけがさせたか 米海兵隊員の男(22)を強盗傷害容疑で緊急逮捕 「蹴ってはいない」と容疑一部否認 広島",
+        "date": "2026-12-20",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3169863"
+      },
+      "reason": "タイトル高類似 (87%: 風俗店でノートPC盗み追いかけた店員に暴行加えたか 米海兵隊員の男(22)を強盗傷害容疑で緊急逮捕 「蹴ってはいない」と容疑一部否認 広島)",
+      "recordedAt": "2026-12-19T22:20:04.762Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "在留期限を過ぎても不法に国内滞在 フィリピン国籍の20代男を逮捕【高知】",
+        "date": "2026-12-15",
+        "url": "https://news.yahoo.co.jp/articles/68fa189a8567b9696b7c2789f538a5b9874d0ea6"
+      },
+      "reason": "タイトル高類似 (100%: 在留期限を過ぎても不法に国内滞在 フィリピン国籍の20代男を逮捕【高知】)",
+      "recordedAt": "2026-12-19T22:20:04.762Z"
     }
   ]
 }
