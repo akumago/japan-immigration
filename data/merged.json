@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T00:42:20.513Z",
+  "updatedAt": "2026-12-19T06:29:35.434Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9990,6 +9990,18 @@
       },
       "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [山形県 / 中国籍 / 一般窃盗・スリ・車上荒らし]",
       "recordedAt": "2026-12-19T00:42:20.513Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "22歳の知人女性の顔を殴りけがをさせたとしてスリランカ国籍の男を現行犯逮捕 静岡・富士市",
+        "date": "2026-12-19",
+        "url": "https://news.yahoo.co.jp/articles/9fb1d9922566fa18d05e1d6631b2fe99b33de2cc"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/9fb1d9922566fa18d05e1d6631b2fe99b33de2cc)",
+      "recordedAt": "2026-12-19T06:29:35.434Z"
     }
   ]
 }
