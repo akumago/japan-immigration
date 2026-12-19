@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T13:24:50.953Z",
+  "updatedAt": "2026-12-19T18:36:02.597Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10050,6 +10050,30 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 「包丁を一振りしたが、当たったか分からない」と否認...30代女性の頭を切り付けた疑い 39歳の飲食店従業員を再逮捕 被害者は50代女性の親類 富山市)",
       "recordedAt": "2026-12-19T13:24:50.953Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "米兵が酒気帯び運転で逮捕",
+        "date": "2026-12-19",
+        "url": "https://news.yahoo.co.jp/articles/a46f43b1b6a2d42abc5e5cb74a029d0f10fc11e6"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 制度に違反か 米陸軍の特技兵を酒気帯び運転容疑で逮捕)",
+      "recordedAt": "2026-12-19T18:36:02.597Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "偽造書類で在留資格取得疑い 宇部市の外国人労働者支援団体役員の男逮捕",
+        "date": "2026-12-16",
+        "url": "https://news.yahoo.co.jp/articles/58b86424c0bd46c96f92fd0a44cd40c0bcfc4b49"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 偽の書類提出しインドネシア女性を入国させた疑い 団体役員の男(71)を逮捕 山口・宇部)",
+      "recordedAt": "2026-12-19T18:36:02.597Z"
     }
   ]
 }
