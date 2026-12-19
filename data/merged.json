@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T20:38:48.637Z",
+  "updatedAt": "2026-12-19T00:42:20.513Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -9918,6 +9918,78 @@
       },
       "reason": "タイトル高類似 (100%: リュックから錠剤56錠 麻薬隠し福岡空港へ”密輸”タイ国籍の男を逮捕)",
       "recordedAt": "2026-12-18T20:38:48.637Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「地下銀行」東京で現金受け取り、カンボジアへ約35.3万ドル送金 容疑者2人逮捕",
+        "date": "2026-12-17",
+        "url": "https://www.msn.com/ja-jp/news/other/%E5%9C%B0%E4%B8%8B%E9%8A%80%E8%A1%8C-%E6%9D%B1%E4%BA%AC%E3%81%A7%E7%8F%BE%E9%87%91%E5%8F%97%E3%81%91%E5%8F%96%E3%82%8A-%E3%82%AB%E3%83%B3%E3%83%9C%E3%82%B8%E3%82%A2%E3%81%B8%E7%B4%8435-3%E4%B8%87%E3%83%89%E3%83%AB%E9%80%81%E9%87%91-%E5%AE%B9%E7%96%91%E8%80%852%E4%BA%BA%E9%80%AE%E6%8D%95/ar-AA2jMF7p"
+      },
+      "reason": "タイトル高類似 (100%: 「地下銀行」東京で現金受け取り、カンボジアへ約35.3万ドル送金 容疑者2人逮捕)",
+      "recordedAt": "2026-12-19T00:42:20.513Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "リュックから錠剤56錠 麻薬隠し福岡空港へ”密輸”タイ国籍の男を逮捕",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1jQ0hZZEYwM0xJNDVqQXp1STNhbHdqSzY1bms0UUNSYzdkeS1PRW1xZlJwckJ3WEFlRjkw"
+      },
+      "reason": "タイトル高類似 (100%: リュックから錠剤56錠 麻薬隠し福岡空港へ”密輸”タイ国籍の男を逮捕)",
+      "recordedAt": "2026-12-19T00:42:20.513Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "無資格美容手術の罪で起訴 ベトナム国籍の女、名古屋",
+        "date": "2026-12-17",
+        "url": "https://www.daily.co.jp/society/national/2026/12/14/0021135591.shtml"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 無免許でまぶた切開などの医療行為か 逮捕されたベトナム国籍の女1人を起訴 男女2人は不起訴)",
+      "recordedAt": "2026-12-19T00:42:20.513Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致(2026年12月16日掲載)",
+        "date": "2026-12-16",
+        "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021142059.shtml"
+      },
+      "reason": "タイトル高類似 (100%: 【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致)",
+      "recordedAt": "2026-12-19T00:42:20.513Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "入管収容女性死亡 判決受け遺族が控訴断念求める申し入れ",
+        "date": "2026-12-16",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261216de92367"
+      },
+      "reason": "タイトル高類似 (69%: 入管収容女性死亡 判決受け遺族が謝罪や再発防止求め申し入れ)",
+      "recordedAt": "2026-12-19T00:42:20.513Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【詐欺】送迎に使われた車両を提供か...「ニセ警察詐欺」で入手したキャッシュカード使いカネ盗む 中国籍の男を再逮捕(山形)",
+        "date": "2026-12-16",
+        "url": "https://news.yahoo.co.jp/articles/0833e7e7cd766c83af658fe8a114513609e4af7f"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [山形県 / 中国籍 / 一般窃盗・スリ・車上荒らし]",
+      "recordedAt": "2026-12-19T00:42:20.513Z"
     }
   ]
 }
