@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T02:01:58.965Z",
+  "updatedAt": "2026-12-20T08:23:56.980Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10110,6 +10110,66 @@
       },
       "reason": "同一事件確定(自治体一致) [福井県あわら市 / フィリピン国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
       "recordedAt": "2026-12-20T02:01:58.965Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "自転車でひったくりの疑い、韓国籍の男逮捕 「生活費のため金が欲しかった」 千葉東署",
+        "date": "2026-12-20",
+        "url": "https://topics.smt.docomo.ne.jp/article/chiba/region/chiba-20261220150647"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 窃盗(ひったくり)事件で男を逮捕(千葉東警察署))",
+      "recordedAt": "2026-12-20T08:23:56.980Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "風俗店で業務用のパソコン盗み店員にケガをさせた疑い 自称アメリカ国籍の男を緊急逮捕・広島市",
+        "date": "2026-12-20",
+        "url": "https://news.livedoor.com/article/detail/33106666/"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 風俗店でノートPC盗み追いかけた店員に暴行加えたか 米海兵隊員の男(22)を強盗傷害容疑で緊急逮捕 「蹴ってはいない」と容疑一部否認 広島)",
+      "recordedAt": "2026-12-20T08:23:56.980Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "沖縄の米兵を酒気帯び運転の疑いで現行犯逮捕、在日米軍が基地外での行動規制を強化した深夜の時間帯に",
+        "date": "2026-12-19",
+        "url": "https://news.yahoo.co.jp/articles/20cba599496b20637ada93b663fd236857ca9cd4"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 制度に違反か 米陸軍の特技兵を酒気帯び運転容疑で逮捕)",
+      "recordedAt": "2026-12-20T08:23:56.980Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "フィリピン国籍の男、不法残留容疑で逮捕 高知署",
+        "date": "2026-12-16",
+        "url": "https://www.kochinews.co.jp/article/detail/1076113"
+      },
+      "reason": "URL完全一致 (https://www.kochinews.co.jp/article/detail/1076113)",
+      "recordedAt": "2026-12-20T08:23:56.980Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大型犬が歩行者にかみつき全治6週間 飼い主の女(40)逮捕",
+        "date": "2026-12-15",
+        "url": "https://news.yahoo.co.jp/articles/0bf79d785dfc2bc3e5f89e1b693b679a99e93570"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: リード切れ...犬が女性にけがさせたか 飼い主の女逮捕)",
+      "recordedAt": "2026-12-20T08:23:56.980Z"
     }
   ]
 }
