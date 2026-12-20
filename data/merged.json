@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T08:23:56.980Z",
+  "updatedAt": "2026-12-20T15:20:44.596Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10170,6 +10170,54 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: リード切れ...犬が女性にけがさせたか 飼い主の女逮捕)",
       "recordedAt": "2026-12-20T08:23:56.980Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "包丁突き刺し逃走のベトナム人技能実習生(24)を殺人未遂で逮捕 神戸三宮駅近くのベトナム料理店で 「身を守るために包丁を振り回した」と容疑を否認",
+        "date": "2026-12-20",
+        "url": "https://www.fnn.jp/articles/-/1175333"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか)",
+      "recordedAt": "2026-12-20T15:20:44.596Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「口論になって腹が立ち...」同居する知人女性の首を絞めて殺害しようとした疑い 31歳男を逮捕 京都",
+        "date": "2026-12-20",
+        "url": "https://news.yahoo.co.jp/articles/e8baf7565110c39f9ba76d55fd21141cc40cd8bc"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/e8baf7565110c39f9ba76d55fd21141cc40cd8bc)",
+      "recordedAt": "2026-12-20T15:20:44.596Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "風俗店で業務用のパソコン盗み店員にケガをさせた疑い 自称アメリカ国籍の男を緊急逮捕・広島市",
+        "date": "2026-12-20",
+        "url": "https://news.ntv.co.jp/n/htv/category/society/hte0021b98959a446983e1ef7fb11a67e1"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 風俗店でノートPC盗み追いかけた店員に暴行加えたか 米海兵隊員の男(22)を強盗傷害容疑で緊急逮捕 「蹴ってはいない」と容疑一部否認 広島)",
+      "recordedAt": "2026-12-20T15:20:44.596Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "富山市女性襲撃事件で中国籍技能実習生を再逮捕 別の知人女性への殺人未遂疑い",
+        "date": "2026-12-17",
+        "url": "https://topics.smt.docomo.ne.jp/article/tvasahinews/nation/tvasahinews-000556062"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 「包丁を一振りしたが、当たったか分からない」と否認...30代女性の頭を切り付けた疑い 39歳の飲食店従業員を再逮捕 被害者は50代女性の親類 富山市)",
+      "recordedAt": "2026-12-20T15:20:44.596Z"
     }
   ]
 }
