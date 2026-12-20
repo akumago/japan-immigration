@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T22:20:04.762Z",
+  "updatedAt": "2026-12-20T02:01:58.965Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10098,6 +10098,18 @@
       },
       "reason": "タイトル高類似 (100%: 在留期限を過ぎても不法に国内滞在 フィリピン国籍の20代男を逮捕【高知】)",
       "recordedAt": "2026-12-19T22:20:04.762Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "自宅に火をつけようと灯油をまいた30代のフィリピン国籍の無職の女を逮捕 警察が動機などを追及",
+        "date": "2026-12-15",
+        "url": "https://news.yahoo.co.jp/articles/23e7429ea4e67c17ad2f4cd54522412cc0e84d97"
+      },
+      "reason": "同一事件確定(自治体一致) [福井県あわら市 / フィリピン国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
+      "recordedAt": "2026-12-20T02:01:58.965Z"
     }
   ]
 }
