@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T15:20:44.596Z",
+  "updatedAt": "2026-12-20T20:11:44.309Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10218,6 +10218,90 @@
       },
       "reason": "event-dedupe一致 (国籍+場所+罪種: 「包丁を一振りしたが、当たったか分からない」と否認...30代女性の頭を切り付けた疑い 39歳の飲食店従業員を再逮捕 被害者は50代女性の親類 富山市)",
       "recordedAt": "2026-12-20T15:20:44.596Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「知らない男が家にいた」と110番通報 酒に酔った状態で台所に侵入か 住居侵入の疑いで自称・ブラジル国籍の男逮捕 新潟・長岡市",
+        "date": "2026-12-20",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3170581"
+      },
+      "reason": "タイトル高類似 (100%: 「知らない男が家にいた」と110番通報 酒に酔った状態で台所に侵入か 住居侵入の疑いで自称・ブラジル国籍の男逮捕 新潟・長岡市)",
+      "recordedAt": "2026-12-20T20:11:44.309Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "包丁突き刺し逃走のベトナム人技能実習生(24)を殺人未遂で逮捕 神戸三宮駅近くのベトナム料理店で 「身を守るために包丁を振り回した」と容疑を否認",
+        "date": "2026-12-20",
+        "url": "https://news.yahoo.co.jp/articles/da0cf38971aaa6046279822cfc073017c322e90d"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか)",
+      "recordedAt": "2026-12-20T20:11:44.309Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか",
+        "date": "2026-12-20",
+        "url": "https://news.yahoo.co.jp/articles/651d57de64fc1e3c5a675b6e8312ccfcd491c919"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/651d57de64fc1e3c5a675b6e8312ccfcd491c919)",
+      "recordedAt": "2026-12-20T20:11:44.309Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「知らない男に追われている」110番通報で職務質問...富山市内の商業施設駐車場で旅券不携帯の疑い、自称・中国籍の男(44)を現行犯逮捕",
+        "date": "2026-12-20",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3170505"
+      },
+      "reason": "タイトル高類似 (100%: 「知らない男に追われている」110番通報で職務質問...富山市内の商業施設駐車場で旅券不携帯の疑い、自称・中国籍の男(44)を現行犯逮捕)",
+      "recordedAt": "2026-12-20T20:11:44.309Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "風俗店で業務用のパソコン盗み店員にケガをさせた疑い 自称アメリカ国籍の男を緊急逮捕・広島市",
+        "date": "2026-12-20",
+        "url": "https://news.yahoo.co.jp/articles/371bc9ca53ee259431d0d4dc11594154acd98395"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 風俗店でノートPC盗み追いかけた店員に暴行加えたか 米海兵隊員の男(22)を強盗傷害容疑で緊急逮捕 「蹴ってはいない」と容疑一部否認 広島)",
+      "recordedAt": "2026-12-20T20:11:44.309Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ドラッグストアで400万円相当の盗み繰り返したか ベトナム国籍の男を追送検 山梨",
+        "date": "2026-12-15",
+        "url": "https://news.yahoo.co.jp/articles/f5f2ec76eb4291b389eafadd87b02880e530b814"
+      },
+      "reason": "タイトル高類似 (100%: ドラッグストアで400万円相当の盗み繰り返したか ベトナム国籍の男を追送検 山梨)",
+      "recordedAt": "2026-12-20T20:11:44.309Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "無免許で整形手術の罪 ベトナム人の女を起訴 ともに逮捕の2人は不起訴に(2026年12月14日掲載)",
+        "date": "2026-12-15",
+        "url": "https://news.yahoo.co.jp/articles/f38b7f76cf4dff5d113dc741c72aa4017c1244e5"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 無免許でまぶた切開などの医療行為か 逮捕されたベトナム国籍の女1人を起訴 男女2人は不起訴)",
+      "recordedAt": "2026-12-20T20:11:44.309Z"
     }
   ]
 }
