@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T15:47:09.811Z",
+  "updatedAt": "2026-12-21T23:08:33.002Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10446,6 +10446,54 @@
       },
       "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか)",
       "recordedAt": "2026-12-21T15:47:09.811Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大麻とみられるリキッドを譲り受けた疑いで逮捕された早稲田大の男子大学生を不起訴 東京地検",
+        "date": "2026-12-21",
+        "url": "https://news.livedoor.com/article/detail/33119146/"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+固有語類似0.50: 大麻リキッド購入疑いで逮捕 早稲田大の男子学生を不起訴)",
+      "recordedAt": "2026-12-21T23:08:33.002Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大麻リキッド購入疑いで逮捕 早稲田大の男子学生を不起訴",
+        "date": "2026-12-21",
+        "url": "https://news.ntv.co.jp/category/society/5b53bc0546834b81b8d7d47388afd018"
+      },
+      "reason": "タイトル高類似 (100%: 大麻リキッド購入疑いで逮捕 早稲田大の男子学生を不起訴)",
+      "recordedAt": "2026-12-21T23:08:33.002Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「君がいるところに絶対現れる」元交際女性に68回メッセージ ストーカー疑い韓国籍男逮捕",
+        "date": "2026-12-21",
+        "url": "https://www.sankei.com/article/20261221-ER6OFT6ZHNPN5JC5SNA2WFBMHE/"
+      },
+      "reason": "タイトル高類似 (100%: 「君がいるところに絶対現れる」元交際女性に68回メッセージ ストーカー疑い韓国籍男逮捕)",
+      "recordedAt": "2026-12-21T23:08:33.002Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "早稲田大国際寮に大麻リキッド 購入疑い、台湾籍学生ら3人逮捕",
+        "date": "2026-12-21",
+        "url": "https://news.ntv.co.jp/category/society/5b53bc0546834b81b8d7d47388afd018"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 大麻リキッド購入疑いで逮捕 早稲田大の男子学生を不起訴)",
+      "recordedAt": "2026-12-21T23:08:33.002Z"
     }
   ]
 }
