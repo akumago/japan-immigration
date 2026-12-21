@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T05:55:00.874Z",
+  "updatedAt": "2026-12-21T15:47:09.811Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10410,6 +10410,42 @@
       },
       "reason": "URL完全一致 (https://www.jomo-news.co.jp/articles/-/1089569)",
       "recordedAt": "2026-12-21T05:55:00.874Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大麻成分の入ったリキッドを譲り受けた疑いで逮捕の男性を不起訴処分 東京地検",
+        "date": "2026-12-21",
+        "url": "https://news.yahoo.co.jp/articles/e47dcdaed1081f36887647048b8acf6f5c0c58f9"
+      },
+      "reason": "event-dedupe一致 (同日+同県+国籍+罪種（矛盾なし転載）: 大麻リキッド購入疑いで逮捕 早稲田大の男子学生を不起訴)",
+      "recordedAt": "2026-12-21T15:47:09.811Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大麻リキッドとみられる液体を購入した疑いで逮捕された、早稲田大学の学生3人のうち1人が不起訴 東京地検",
+        "date": "2026-12-21",
+        "url": "https://news.livedoor.com/article/detail/33118102/"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 大麻リキッド購入疑いで逮捕 早稲田大の男子学生を不起訴)",
+      "recordedAt": "2026-12-21T15:47:09.811Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ベトナム料理店で男性刺される 男「誰にあたったかわからない」 神戸市",
+        "date": "2026-12-21",
+        "url": "https://news.livedoor.com/article/detail/33117534/"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか)",
+      "recordedAt": "2026-12-21T15:47:09.811Z"
     }
   ]
 }
