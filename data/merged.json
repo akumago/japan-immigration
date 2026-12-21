@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T23:42:46.516Z",
+  "updatedAt": "2026-12-21T05:55:00.874Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10338,6 +10338,78 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 学校の女子トイレに侵入し少女ら7人を盗撮した疑い...アメリカ人”会計年度任用職員”28歳男を再逮捕_別の日には”自らが勤務する中学校”の女子トイレに侵入した疑いでも逮捕済み_証拠品見つかり発覚)",
       "recordedAt": "2026-12-20T23:42:46.516Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "神戸・三宮のベトナム料理店で客の男性刺される 「自分の身を守るために包丁を振り回した」ベトナム国籍の男を逮捕",
+        "date": "2026-12-21",
+        "url": "https://news.ntv.co.jp/n/ytv/category/society/yt3b68d8fe06da4d6abfc66097e592424a"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか)",
+      "recordedAt": "2026-12-21T05:55:00.874Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ベトナム料理店で客を刺した疑い ベトナム国籍の技能実習生の男逮捕「ナイフを振り回した記憶あるが刺したつもりはない」神戸・三宮",
+        "date": "2026-12-21",
+        "url": "https://news.yahoo.co.jp/articles/a69913a934cf491216c6176e3e01a1516ab17d11"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか)",
+      "recordedAt": "2026-12-21T05:55:00.874Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか",
+        "date": "2026-12-20",
+        "url": "https://www.msn.com/ja-jp/news/other/%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0%E5%9B%BD%E7%B1%8D%E3%81%AE%E6%8A%80%E8%83%BD%E5%AE%9F%E7%BF%92%E7%94%9F%E3%82%92%E6%AE%BA%E4%BA%BA%E6%9C%AA%E9%81%82%E3%81%A7%E9%80%AE%E6%8D%95-%E5%AE%B9%E7%96%91%E3%81%AF%E5%90%A6%E8%AA%8D-%E7%A5%9E%E6%88%B8-%E4%B8%89%E5%AE%AE%E3%81%A7%E7%94%B7%E6%80%A7%E3%82%92%E5%88%BA%E3%81%97%E3%81%9F%E3%81%8B/ar-AA2jYy9C"
+      },
+      "reason": "タイトル高類似 (100%: ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか)",
+      "recordedAt": "2026-12-21T05:55:00.874Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「知らない男に追われている」110番通報で職務質問...富山市内の商業施設駐車場で旅券不携帯の疑い、自称・中国籍の男(44)を現行犯逮捕",
+        "date": "2026-12-20",
+        "url": "https://news.yahoo.co.jp/articles/91fbed57fee2eb4d0d56ecc9b22a2e553b48c8dc"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/91fbed57fee2eb4d0d56ecc9b22a2e553b48c8dc)",
+      "recordedAt": "2026-12-21T05:55:00.874Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "風俗店で業務用のパソコン盗み店員に暴行を加えた疑い 自称アメリカ国籍の男を緊急逮捕・広島市",
+        "date": "2026-12-20",
+        "url": "https://www.msn.com/ja-jp/news/news/%E9%A2%A8%E4%BF%97%E5%BA%97%E3%81%A7%E6%A5%AD%E5%8B%99%E7%94%A8%E3%81%AE%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E7%9B%97%E3%81%BF%E5%BA%97%E5%93%A1%E3%81%AB%E6%9A%B4%E8%A1%8C%E3%82%92%E5%8A%A0%E3%81%88%E3%81%9F%E7%96%91%E3%81%84-%E8%87%AA%E7%A7%B0%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B7%E3%82%92%E7%B7%8A%E6%80%A5%E9%80%AE%E6%8D%95-%E5%BA%83%E5%B3%B6%E5%B8%82/ar-AA2jXYCB"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 風俗店でノートPC盗み追いかけた店員に暴行加えたか 米海兵隊員の男(22)を強盗傷害容疑で緊急逮捕 「蹴ってはいない」と容疑一部否認 広島)",
+      "recordedAt": "2026-12-21T05:55:00.874Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "群馬・伊勢崎市のインドネシア人複数死傷事件 23歳男に懲役18年を求刑 群馬・前橋地裁公判",
+        "date": "2026-12-18",
+        "url": "https://www.jomo-news.co.jp/articles/-/1089569"
+      },
+      "reason": "URL完全一致 (https://www.jomo-news.co.jp/articles/-/1089569)",
+      "recordedAt": "2026-12-21T05:55:00.874Z"
     }
   ]
 }
