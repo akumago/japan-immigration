@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T11:48:03.095Z",
+  "updatedAt": "2026-12-22T19:30:08.748Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10626,6 +10626,90 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 電気設備を不正改造か リフォーム会社役員 アメリカ国籍の男(35)を逮捕/兵庫県)",
       "recordedAt": "2026-12-22T11:48:03.095Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "電力メーターを不正改造、米国籍の男逮捕 電気使用量を少なく偽装 兵庫県警",
+        "date": "2026-12-22",
+        "url": "https://www.msn.com/ja-jp/news/other/%E9%9B%BB%E5%8A%9B%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%92%E4%B8%8D%E6%AD%A3%E6%94%B9%E9%80%A0-%E7%B1%B3%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B7%E9%80%AE%E6%8D%95-%E9%9B%BB%E6%B0%97%E4%BD%BF%E7%94%A8%E9%87%8F%E3%82%92%E5%B0%91%E3%81%AA%E3%81%8F%E5%81%BD%E8%A3%85-%E5%85%B5%E5%BA%AB%E7%9C%8C%E8%AD%A6/ar-AA2k7cOY"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 電気設備を不正改造か リフォーム会社役員 アメリカ国籍の男(35)を逮捕/兵庫県)",
+      "recordedAt": "2026-12-22T19:30:08.748Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "中国籍の40歳男を4度目の逮捕 だましとったキャッシュカードでカネ引き出す 「出し子」をATMまで送迎か...トクリュウ関与の可能性(山形)",
+        "date": "2026-12-22",
+        "url": "https://news.livedoor.com/article/detail/33127956/"
+      },
+      "reason": "同一5W1H＋年齢一致 [山形県 / 中国籍 / 一般窃盗・スリ・車上荒らし / 40歳]",
+      "recordedAt": "2026-12-22T19:30:08.748Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "アパートで自分の部屋に火をつけた現住建造物等放火の疑いなどで逮捕 トルコ国籍の43歳男性を不起訴処分",
+        "date": "2026-12-22",
+        "url": "https://news.livedoor.com/article/detail/33127852/"
+      },
+      "reason": "タイトル高類似 (100%: アパートで自分の部屋に火をつけた現住建造物等放火の疑いなどで逮捕 トルコ国籍の43歳男性を不起訴処分)",
+      "recordedAt": "2026-12-22T19:30:08.748Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ニセ警察詐欺で中国籍の男を4回目の逮捕...ATMから現金引き出し盗む共謀者を送迎した疑い 山形",
+        "date": "2026-12-22",
+        "url": "https://www.msn.com/ja-jp/news/other/%E3%83%8B%E3%82%BB%E8%AD%A6%E5%AF%9F%E8%A9%90%E6%AC%BA%E3%81%A7%E4%B8%AD%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B7%E3%82%924%E5%9B%9E%E7%9B%AE%E3%81%AE%E9%80%AE%E6%8D%95-atm%E3%81%8B%E3%82%89%E7%8F%BE%E9%87%91%E5%BC%95%E3%81%8D%E5%87%BA%E3%81%97%E7%9B%97%E3%82%80%E5%85%B1%E8%AC%80%E8%80%85%E3%82%92%E9%80%81%E8%BF%8E%E3%81%97%E3%81%9F%E7%96%91%E3%81%84-%E5%B1%B1%E5%BD%A2/ar-AA2k6MbY"
+      },
+      "reason": "タイトル高類似 (100%: ニセ警察詐欺で中国籍の男を4回目の逮捕...ATMから現金引き出し盗む共謀者を送迎した疑い 山形)",
+      "recordedAt": "2026-12-22T19:30:08.748Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "電気設備を不正改造か リフォーム会社役員 アメリカ国籍の男(35)を逮捕/兵庫県",
+        "date": "2026-12-22",
+        "url": "https://news.yahoo.co.jp/articles/4f7e9e33567a0cb8adc30cd616714e5a6220a419"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/4f7e9e33567a0cb8adc30cd616714e5a6220a419)",
+      "recordedAt": "2026-12-22T19:30:08.748Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "電気メーター不正改造疑い、兵庫 米国籍の会社役員ら逮捕 |",
+        "date": "2026-12-22",
+        "url": "https://www.kanaloco.jp/news/social/article-1331096.html"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 電気設備を不正改造か リフォーム会社役員 アメリカ国籍の男(35)を逮捕/兵庫県)",
+      "recordedAt": "2026-12-22T19:30:08.748Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "電気代節約できると持ちかけ・・・飲食店の電力量を計る設備を不正に改造し電力会社の業務を妨害した疑い アメリカ国籍の男逮捕 兵庫県警",
+        "date": "2026-12-22",
+        "url": "https://news.yahoo.co.jp/articles/19895cbf848a9e54940bf654c455ef9c70bbf714"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 電気設備を不正改造か リフォーム会社役員 アメリカ国籍の男(35)を逮捕/兵庫県)",
+      "recordedAt": "2026-12-22T19:30:08.748Z"
     }
   ]
 }
