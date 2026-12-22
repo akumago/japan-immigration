@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T04:00:35.463Z",
+  "updatedAt": "2026-12-22T11:48:03.095Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10602,6 +10602,30 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか)",
       "recordedAt": "2026-12-22T04:00:35.463Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "中国籍の40歳男を4度目の逮捕 だましとったキャッシュカードでカネ引き出す 「出し子」をATMまで送迎か...トクリュウ関与の可能性(山形)",
+        "date": "2026-12-22",
+        "url": "https://news.yahoo.co.jp/articles/3677b1505380a49b3300ebee65a3df0461caccfb"
+      },
+      "reason": "同一5W1H＋年齢一致 [山形県 / 中国籍 / 一般窃盗・スリ・車上荒らし / 40歳]",
+      "recordedAt": "2026-12-22T11:48:03.095Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "電気メーター不正改造疑い、兵庫 米国籍の会社役員ら逮捕",
+        "date": "2026-12-22",
+        "url": "https://news.livedoor.com/article/detail/33126405/"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 電気設備を不正改造か リフォーム会社役員 アメリカ国籍の男(35)を逮捕/兵庫県)",
+      "recordedAt": "2026-12-22T11:48:03.095Z"
     }
   ]
 }
