@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T23:08:33.002Z",
+  "updatedAt": "2026-12-22T04:00:35.463Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10494,6 +10494,114 @@
       },
       "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 大麻リキッド購入疑いで逮捕 早稲田大の男子学生を不起訴)",
       "recordedAt": "2026-12-21T23:08:33.002Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「好きな気持ちが多すぎた」元交際相手20代女性に「殺します」などとメッセージ送り自宅に押しかけたか ストーカー規制法違反などの疑いで韓国籍の男(27)を逮捕 警視庁",
+        "date": "2026-12-22",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3174298"
+      },
+      "reason": "同一被疑者名一致(跨県含む) [東京都 vs 東京都 / 韓国籍 / カンテウク容疑者]",
+      "recordedAt": "2026-12-22T04:00:35.463Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「助けて、彼氏と揉めています」と警察に通報 30代女性と男児に暴行か 男児は軽傷 傷害と暴行の疑いで33歳男逮捕 社会 きのう",
+        "date": "2026-12-22",
+        "url": "https://www.fnn.jp/articles/-/1175651"
+      },
+      "reason": "タイトル高類似 (95%: 「助けて、彼氏と揉めています」と警察に通報 30代女性と男児に暴行か 男児は軽傷 傷害と暴行の疑いで33歳男逮捕)",
+      "recordedAt": "2026-12-22T04:00:35.463Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大麻とみられるリキッドを譲り受けた疑いで逮捕された早稲田大の男子大学生を不起訴 東京地検",
+        "date": "2026-12-21",
+        "url": "https://www.msn.com/ja-jp/news/news/%E5%A4%A7%E9%BA%BB%E3%81%A8%E3%81%BF%E3%82%89%E3%82%8C%E3%82%8B%E3%83%AA%E3%82%AD%E3%83%83%E3%83%89%E3%82%92%E8%AD%B2%E3%82%8A%E5%8F%97%E3%81%91%E3%81%9F%E7%96%91%E3%81%84%E3%81%A7%E9%80%AE%E6%8D%95%E3%81%95%E3%82%8C%E3%81%9F%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E3%81%AE%E7%94%B7%E5%AD%90%E5%A4%A7%E5%AD%A6%E7%94%9F%E3%82%92%E4%B8%8D%E8%B5%B7%E8%A8%B4-%E6%9D%B1%E4%BA%AC%E5%9C%B0%E6%A4%9C/ar-AA2k3pwl"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+固有語類似0.50: 大麻リキッド購入疑いで逮捕 早稲田大の男子学生を不起訴)",
+      "recordedAt": "2026-12-22T04:00:35.463Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大麻リキッド購入疑いで逮捕 早稲田大の男子学生を不起訴(2026年12月21日掲載)",
+        "date": "2026-12-21",
+        "url": "https://news.yahoo.co.jp/articles/42183c672d5fd53a022670d4428b5286ec38def1"
+      },
+      "reason": "タイトル高類似 (100%: 大麻リキッド購入疑いで逮捕 早稲田大の男子学生を不起訴)",
+      "recordedAt": "2026-12-22T04:00:35.463Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大麻成分の入ったリキッドを譲り受けた疑いで逮捕の男性を不起訴処分 東京地検",
+        "date": "2026-12-21",
+        "url": "https://www.msn.com/ja-jp/news/other/%E5%A4%A7%E9%BA%BB%E6%88%90%E5%88%86%E3%81%AE%E5%85%A5%E3%81%A3%E3%81%9F%E3%83%AA%E3%82%AD%E3%83%83%E3%83%89%E3%82%92%E8%AD%B2%E3%82%8A%E5%8F%97%E3%81%91%E3%81%9F%E7%96%91%E3%81%84%E3%81%A7%E9%80%AE%E6%8D%95%E3%81%AE%E7%94%B7%E6%80%A7%E3%82%92%E4%B8%8D%E8%B5%B7%E8%A8%B4%E5%87%A6%E5%88%86-%E6%9D%B1%E4%BA%AC%E5%9C%B0%E6%A4%9C/ar-AA2k2x48"
+      },
+      "reason": "event-dedupe一致 (同日+同県+国籍+罪種（矛盾なし転載）: 大麻リキッド購入疑いで逮捕 早稲田大の男子学生を不起訴)",
+      "recordedAt": "2026-12-22T04:00:35.463Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ATMで他人名義のカード使い1000万円超を払い出しか 中国籍の男2人摘発 上位の指示役もいるとみて捜査",
+        "date": "2026-12-21",
+        "url": "https://news.yahoo.co.jp/articles/138405b3e2bd62da2876ea9743b1cb8038f061ce"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/138405b3e2bd62da2876ea9743b1cb8038f061ce)",
+      "recordedAt": "2026-12-22T04:00:35.463Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ブラジル人の男が小学生の男の子に足蹴り 交際相手の母子に暴行し逮捕 「彼氏ともめている」と110番通報 静岡・磐田市",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNRkcydTlxeXd3a0RuaV9leXV0RmFNNjVtNXpiYWIySDNhTXg3VkpVRXZQQjBQV3lHVDVOYVk0R1BSemd0Rkstd2hZSlk2azNNZ0NoR0M1MkIzMWdjRklhRUdZcnJkU1dqeVRPZU1RSGllVHpPdkxGOEFlOWpNTkk"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 「助けて、彼氏と揉めています」と警察に通報 30代女性と男児に暴行か 男児は軽傷 傷害と暴行の疑いで33歳男逮捕)",
+      "recordedAt": "2026-12-22T04:00:35.463Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "神戸・三宮のベトナム料理店で客の男性刺される 「自分の身を守るために包丁を振り回した」ベトナム国籍の男を逮捕",
+        "date": "2026-12-21",
+        "url": "https://news.yahoo.co.jp/articles/541f702eb73b1e4741118375947ec8d4ba678146"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか)",
+      "recordedAt": "2026-12-22T04:00:35.463Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "神戸・三宮の飲食店で男性が刺された事件、逃走のベトナム国籍の男を殺人未遂疑いで逮捕 容疑否認",
+        "date": "2026-12-21",
+        "url": "https://www.kobe-np.co.jp/news/jiken/202612/0021157612.shtml"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか)",
+      "recordedAt": "2026-12-22T04:00:35.463Z"
     }
   ]
 }
