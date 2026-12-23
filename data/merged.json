@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T00:35:47.209Z",
+  "updatedAt": "2026-12-23T07:24:04.667Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10782,6 +10782,90 @@
       },
       "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 仙台の中高生ら家裁送致 民家強盗で実行役―名古屋地検 (12/16 18:43))",
       "recordedAt": "2026-12-23T00:35:47.209Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大麻リキッドを譲り受けたとして逮捕された台湾籍男性、不起訴に...東京地検「関係証拠を検討した」",
+        "date": "2026-12-23",
+        "url": "https://www.msn.com/ja-jp/news/national/%E5%A4%A7%E9%BA%BB%E3%83%AA%E3%82%AD%E3%83%83%E3%83%89%E3%82%92%E8%AD%B2%E3%82%8A%E5%8F%97%E3%81%91%E3%81%9F%E3%81%A8%E3%81%97%E3%81%A6%E9%80%AE%E6%8D%95%E3%81%95%E3%82%8C%E3%81%9F%E5%8F%B0%E6%B9%BE%E7%B1%8D%E7%94%B7%E6%80%A7-%E4%B8%8D%E8%B5%B7%E8%A8%B4%E3%81%AB-%E6%9D%B1%E4%BA%AC%E5%9C%B0%E6%A4%9C-%E9%96%A2%E4%BF%82%E8%A8%BC%E6%8B%A0%E3%82%92%E6%A4%9C%E8%A8%8E%E3%81%97%E3%81%9F/ar-AA2kbjOS"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 台湾籍 / 薬物・大麻・覚醒剤・密輸]",
+      "recordedAt": "2026-12-23T07:24:04.667Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "岐阜市のアパートの自分の部屋に放火した疑いなどで逮捕されたトルコ国籍の男性を不起訴処分 岐阜地検",
+        "date": "2026-12-23",
+        "url": "https://news.yahoo.co.jp/articles/3b0a58243704fdd6996937355bc1dc5c76b40f8b"
+      },
+      "reason": "同一事件確定(自治体一致) [岐阜県岐阜市 / トルコ国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
+      "recordedAt": "2026-12-23T07:24:04.667Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【指名手配】殺人未遂容疑でベトナム国籍の24歳無職男を逮捕―同僚男性の背中を包丁で刺し殺害しようとした疑い...約1年7か月後に潜伏先の神奈川県内で逮捕<北海道倶知安町>",
+        "date": "2026-12-23",
+        "url": "https://news.yahoo.co.jp/articles/ebf3593113c77887f4a0dc0678549e94550d50cf"
+      },
+      "reason": "跨県同一事件(年齢・国籍・罪種・内容一致) [北海道 vs 神奈川県 / ベトナム国籍 / 24歳]",
+      "recordedAt": "2026-12-23T07:24:04.667Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "同居の同僚を殺害しようとした疑い ベトナム人の男逮捕",
+        "date": "2026-12-23",
+        "url": "https://topics.smt.docomo.ne.jp/article/hokkaido/region/hokkaido-1431755"
+      },
+      "reason": "URL完全一致 (https://topics.smt.docomo.ne.jp/article/hokkaido/region/hokkaido-1431755)",
+      "recordedAt": "2026-12-23T07:24:04.667Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "アパートで自分の部屋に火をつけた現住建造物等放火の疑いなどで逮捕 トルコ国籍の43歳男性を不起訴処分",
+        "date": "2026-12-22",
+        "url": "https://www.msn.com/ja-jp/news/news/%E3%82%A2%E3%83%91%E3%83%BC%E3%83%88%E3%81%A7%E8%87%AA%E5%88%86%E3%81%AE%E9%83%A8%E5%B1%8B%E3%81%AB%E7%81%AB%E3%82%92%E3%81%A4%E3%81%91%E3%81%9F%E7%8F%BE%E4%BD%8F%E5%BB%BA%E9%80%A0%E7%89%A9%E7%AD%89%E6%94%BE%E7%81%AB%E3%81%AE%E7%96%91%E3%81%84%E3%81%AA%E3%81%A9%E3%81%A7%E9%80%AE%E6%8D%95-%E3%83%88%E3%83%AB%E3%82%B3%E5%9B%BD%E7%B1%8D%E3%81%AE43%E6%AD%B3%E7%94%B7%E6%80%A7%E3%82%92%E4%B8%8D%E8%B5%B7%E8%A8%B4%E5%87%A6%E5%88%86/ar-AA2k6Pha"
+      },
+      "reason": "タイトル高類似 (100%: アパートで自分の部屋に火をつけた現住建造物等放火の疑いなどで逮捕 トルコ国籍の43歳男性を不起訴処分)",
+      "recordedAt": "2026-12-23T07:24:04.667Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "電気メーター不正改造疑い、兵庫 米国籍の会社役員ら逮捕",
+        "date": "2026-12-22",
+        "url": "https://www.daily.co.jp/society/national/2026/12/22/0021162427.shtml"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 電気設備を不正改造か リフォーム会社役員 アメリカ国籍の男(35)を逮捕/兵庫県)",
+      "recordedAt": "2026-12-23T07:24:04.667Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ブラジル人の男が小学生の男の子に足蹴り 交際相手の母子に暴行し逮捕 「彼氏ともめている」と110番通報 静岡・磐田市",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBSGdfR0tIQndkQ1hrc1VnVXo0VVFiRmdQYUZ3ZzV4ZExadi05S25ZS0Y2U09pVVVxdnYtVEtyZkRZX21CQzNHZG5aa2U1SEtyai1senZpRnhPbUFOdHhNMU1qVzh3ZmJ4YkJ6a0hn"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 「助けて、彼氏と揉めています」と警察に通報 30代女性と男児に暴行か 男児は軽傷 傷害と暴行の疑いで33歳男逮捕)",
+      "recordedAt": "2026-12-23T07:24:04.667Z"
     }
   ]
 }
