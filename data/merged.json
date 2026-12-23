@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T19:30:08.748Z",
+  "updatedAt": "2026-12-23T00:35:47.209Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10710,6 +10710,78 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 電気設備を不正改造か リフォーム会社役員 アメリカ国籍の男(35)を逮捕/兵庫県)",
       "recordedAt": "2026-12-22T19:30:08.748Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【指名手配】殺人未遂容疑でベトナム国籍の24歳無職男を逮捕―同僚男性の背中を包丁で刺し殺害しようとした疑い...約1年7か月後に潜伏先の神奈川県内で逮捕<北海道倶知安町>",
+        "date": "2026-12-23",
+        "url": "https://www.fnn.jp/articles/-/1176941"
+      },
+      "reason": "跨県同一事件(年齢・国籍・罪種・内容一致) [北海道 vs 神奈川県 / ベトナム国籍 / 24歳]",
+      "recordedAt": "2026-12-23T00:35:47.209Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "電力メーターを不正改造、米国籍の男逮捕 電気使用量を少なく偽装 兵庫県警",
+        "date": "2026-12-22",
+        "url": "https://www.kobe-np.co.jp/news/jiken/202612/0021163067.shtml"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 電気設備を不正改造か リフォーム会社役員 アメリカ国籍の男(35)を逮捕/兵庫県)",
+      "recordedAt": "2026-12-23T00:35:47.209Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "アパートで自分の部屋に火をつけた現住建造物等放火の疑いなどで逮捕 トルコ国籍の43歳男性を不起訴処分",
+        "date": "2026-12-22",
+        "url": "https://news.yahoo.co.jp/articles/46564a5b89118068e5010534b31fdf2e5346cbda"
+      },
+      "reason": "タイトル高類似 (100%: アパートで自分の部屋に火をつけた現住建造物等放火の疑いなどで逮捕 トルコ国籍の43歳男性を不起訴処分)",
+      "recordedAt": "2026-12-23T00:35:47.209Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "電気代節約できると持ちかけ・・・飲食店の電力量を計る設備を不正に改造し電力会社の業務を妨害した疑い アメリカ国籍の男逮捕 兵庫県警",
+        "date": "2026-12-22",
+        "url": "https://www.fnn.jp/articles/-/1176543"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 電気設備を不正改造か リフォーム会社役員 アメリカ国籍の男(35)を逮捕/兵庫県)",
+      "recordedAt": "2026-12-23T00:35:47.209Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "またしても...2900万円盗んだ中国籍の男を再び逮捕 不正入手したカードで400万円引き出した疑い(山形)",
+        "date": "2026-12-22",
+        "url": "https://news.yahoo.co.jp/articles/c70ba8bc06302bdb1441a821936da56f519440d8"
+      },
+      "reason": "同一5W1H＋年齢一致 [山形県 / 中国籍 / 一般窃盗・スリ・車上荒らし / 40歳]",
+      "recordedAt": "2026-12-23T00:35:47.209Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "仙台家裁、少年4人審判開始決定 愛知・小牧の強盗事件で送致",
+        "date": "2026-12-22",
+        "url": "https://www.daily.co.jp/society/national/2026/12/22/0021161656.shtml"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 仙台の中高生ら家裁送致 民家強盗で実行役―名古屋地検 (12/16 18:43))",
+      "recordedAt": "2026-12-23T00:35:47.209Z"
     }
   ]
 }
