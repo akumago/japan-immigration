@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T10:41:09.808Z",
+  "updatedAt": "2026-12-24T17:51:35.904Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11058,6 +11058,18 @@
       },
       "reason": "URL完全一致 (https://www.jomo-news.co.jp/articles/-/1093761)",
       "recordedAt": "2026-12-24T10:41:09.808Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "今治で同僚刺しケガさせた疑い 傷害は不起訴 松山地検「関係証拠や諸般事情を総合考慮」【愛媛】",
+        "date": "2026-12-24",
+        "url": "https://www.fnn.jp/articles/-/1178206"
+      },
+      "reason": "タイトル高類似 (100%: 今治で同僚刺しケガさせた疑い 傷害は不起訴 松山地検「関係証拠や諸般事情を総合考慮」【愛媛】)",
+      "recordedAt": "2026-12-24T17:51:35.904Z"
     }
   ]
 }
