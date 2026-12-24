@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T02:46:59.720Z",
+  "updatedAt": "2026-12-24T10:41:09.808Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11046,6 +11046,18 @@
       },
       "reason": "URL完全一致 (https://topics.smt.docomo.ne.jp/article/tuy/region/tuy-3175827)",
       "recordedAt": "2026-12-24T02:46:59.720Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "無免許で酒気帯び運転の疑い33歳男を逮捕 群馬県警大泉署",
+        "date": "2026-12-24",
+        "url": "https://www.jomo-news.co.jp/articles/-/1093761"
+      },
+      "reason": "URL完全一致 (https://www.jomo-news.co.jp/articles/-/1093761)",
+      "recordedAt": "2026-12-24T10:41:09.808Z"
     }
   ]
 }
