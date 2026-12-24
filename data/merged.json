@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T17:51:35.904Z",
+  "updatedAt": "2026-12-24T23:05:46.213Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11070,6 +11070,42 @@
       },
       "reason": "タイトル高類似 (100%: 今治で同僚刺しケガさせた疑い 傷害は不起訴 松山地検「関係証拠や諸般事情を総合考慮」【愛媛】)",
       "recordedAt": "2026-12-24T17:51:35.904Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "中国籍の元研究員、勤務先の研究情報をスマホで撮影し私用メールに送信か 書類送検、営業秘密と技術流出のリスク",
+        "date": "2026-12-25",
+        "url": "https://news.yahoo.co.jp/articles/ce7041ebc36f9ecad3fbf1d21ae9a47b5133b2ea"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/ce7041ebc36f9ecad3fbf1d21ae9a47b5133b2ea)",
+      "recordedAt": "2026-12-24T23:05:46.213Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "米国籍の男性を不起訴、那覇地検 ホテル放火疑い",
+        "date": "2026-12-24",
+        "url": "https://mainichi.jp/articles/20261224/kyd/00m/040/007000c"
+      },
+      "reason": "event-dedupe一致 (国籍+見出し固有語一致0.56: ホテル放火、米国籍男性不起訴=嫌疑不十分で那覇地検)",
+      "recordedAt": "2026-12-24T23:05:46.213Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "警察官などかたり300万円だまし取ろうとした疑い 広島県と中国国籍の男を逮捕 鯖江市の70代男性が“だまされたふり” 警戒中の警察官が「受け子」を現行犯逮捕",
+        "date": "2026-12-23",
+        "url": "https://www.msn.com/ja-jp/news/news/%E8%AD%A6%E5%AF%9F%E5%AE%98%E3%81%AA%E3%81%A9%E3%81%8B%E3%81%9F%E3%82%8A300%E4%B8%87%E5%86%86%E3%81%A0%E3%81%BE%E3%81%97%E5%8F%96%E3%82%8D%E3%81%86%E3%81%A8%E3%81%97%E3%81%9F%E7%96%91%E3%81%84-%E5%BA%83%E5%B3%B6%E7%9C%8C%E3%81%A8%E4%B8%AD%E5%9B%BD%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B7%E3%82%92%E9%80%AE%E6%8D%95-%E9%AF%96%E6%B1%9F%E5%B8%82%E3%81%AE70%E4%BB%A3%E7%94%B7%E6%80%A7%E3%81%8C-%E3%81%A0%E3%81%BE%E3%81%95%E3%82%8C%E3%81%9F%E3%81%B5%E3%82%8A-%E8%AD%A6%E6%88%92%E4%B8%AD%E3%81%AE%E8%AD%A6%E5%AF%9F%E5%AE%98%E3%81%8C-%E5%8F%97%E3%81%91%E5%AD%90-%E3%82%92%E7%8F%BE%E8%A1%8C%E7%8A%AF%E9%80%AE%E6%8D%95/ar-AA2kcXlh"
+      },
+      "reason": "タイトル高類似 (100%: 警察官などかたり300万円だまし取ろうとした疑い 広島県と中国国籍の男を逮捕 鯖江市の70代男性が“だまされたふり” 警戒中の警察官が「受け子」を現行犯逮捕)",
+      "recordedAt": "2026-12-24T23:05:46.213Z"
     }
   ]
 }
