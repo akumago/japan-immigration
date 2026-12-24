@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T21:25:54.538Z",
+  "updatedAt": "2026-12-24T02:46:59.720Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -10974,6 +10974,78 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 電気設備を不正改造か リフォーム会社役員 アメリカ国籍の男(35)を逮捕/兵庫県)",
       "recordedAt": "2026-12-23T21:25:54.538Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "警察官などかたり300万円だまし取ろうとした疑い 広島県と中国国籍の男を逮捕 鯖江市の70代男性が“だまされたふり” 警戒中の警察官が「受け子」を現行犯逮捕",
+        "date": "2026-12-23",
+        "url": "https://www.msn.com/ja-jp/news/news/%E8%AD%A6%E5%AF%9F%E5%AE%98%E3%81%AA%E3%81%A9%E3%81%8B%E3%81%9F%E3%82%8A300%E4%B8%87%E5%86%86%E3%81%A0%E3%81%BE%E3%81%97%E5%8F%96%E3%82%8D%E3%81%86%E3%81%A8%E3%81%97%E3%81%9F%E7%96%91%E3%81%84-%E5%BA%83%E5%B3%B6%E7%9C%8C%E3%81%A8%E4%B8%AD%E5%9B%BD%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B72%E4%BA%BA%E3%82%92%E9%80%AE%E6%8D%95-%E9%AF%96%E6%B1%9F%E5%B8%82%E3%81%AE70%E4%BB%A3%E7%94%B7%E6%80%A7%E3%81%8C-%E3%81%A0%E3%81%BE%E3%81%95%E3%82%8C%E3%81%9F%E3%81%B5%E3%82%8A-%E8%AD%A6%E6%88%92%E4%B8%AD%E3%81%AE%E8%AD%A6%E5%AF%9F%E5%AE%98%E3%81%8C-%E5%8F%97%E3%81%91%E5%AD%90-%E3%82%92%E7%8F%BE%E8%A1%8C%E7%8A%AF%E9%80%AE%E6%8D%95/ar-AA2kcXlh"
+      },
+      "reason": "タイトル高類似 (100%: 警察官などかたり300万円だまし取ろうとした疑い 広島県と中国国籍の男を逮捕 鯖江市の70代男性が“だまされたふり” 警戒中の警察官が「受け子」を現行犯逮捕)",
+      "recordedAt": "2026-12-24T02:46:59.720Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "研究情報をスマホで撮影し私用アドレスに送信か 中国籍の元研究員の男性を書類送検",
+        "date": "2026-12-23",
+        "url": "https://www.msn.com/ja-jp/news/other/%E7%A0%94%E7%A9%B6%E6%83%85%E5%A0%B1%E3%82%92%E3%82%B9%E3%83%9E%E3%83%9B%E3%81%A7%E6%92%AE%E5%BD%B1%E3%81%97%E7%A7%81%E7%94%A8%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%8B-%E4%B8%AD%E5%9B%BD%E7%B1%8D%E3%81%AE%E5%85%83%E7%A0%94%E7%A9%B6%E5%93%A1%E3%81%AE%E7%94%B7%E6%80%A7%E3%82%92%E6%9B%B8%E9%A1%9E%E9%80%81%E6%A4%9C/ar-AA2kbDkm"
+      },
+      "reason": "タイトル高類似 (100%: 研究情報をスマホで撮影し私用アドレスに送信か 中国籍の元研究員の男性を書類送検)",
+      "recordedAt": "2026-12-24T02:46:59.720Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "乳児の遺体損壊疑い、母のネパール籍学生を逮捕 自ら110番も「理由言いたくない」",
+        "date": "2026-12-23",
+        "url": "https://www.sankei.com/article/20261223-BQG4TFXMLRLRZBWIGTVU2WNOD4/"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 東京・北区の住宅で赤ちゃんの切断遺体 母親のネパール国籍の女(21)を逮捕 死体損壊の疑い 警視庁)",
+      "recordedAt": "2026-12-24T02:46:59.720Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "自分が産んだ赤ちゃんの遺体を切断か ネパール国籍の女を逮捕(2026年12月23日掲載)",
+        "date": "2026-12-23",
+        "url": "https://news.yahoo.co.jp/articles/7bd3fe93d6fbc12ede8f0a084816ca6b2c159778"
+      },
+      "reason": "タイトル高類似 (100%: 自分が産んだ赤ちゃんの遺体を切断か ネパール国籍の女を逮捕)",
+      "recordedAt": "2026-12-24T02:46:59.720Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【指名手配】殺人未遂容疑でベトナム国籍の24歳無職男を逮捕―同僚男性の背中を包丁で刺し殺害しようとした疑い...約1年7か月後に潜伏先の神奈川県内で逮捕<北海道倶知安町",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FRzU2SVFiN01wa25Ja0RHUFVpdmp6X084SjVhd1JoSzFZY3VqdzJQbkhxOGNsdWdHNWdWc1JMYTByVXotVDRySFA3TmZPQQ"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 同居の同僚を殺害しようとした疑い ベトナム人の男逮捕)",
+      "recordedAt": "2026-12-24T02:46:59.720Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "中国籍の40歳男を4度目の逮捕 だましとったキャッシュカードでカネ引き出す 「出し子」をATMまで送迎か...トクリュウ関与の可能性(山形)",
+        "date": "2026-12-22",
+        "url": "https://topics.smt.docomo.ne.jp/article/tuy/region/tuy-3175827"
+      },
+      "reason": "URL完全一致 (https://topics.smt.docomo.ne.jp/article/tuy/region/tuy-3175827)",
+      "recordedAt": "2026-12-24T02:46:59.720Z"
     }
   ]
 }
