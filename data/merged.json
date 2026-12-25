@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T03:15:38.765Z",
+  "updatedAt": "2026-12-25T10:49:30.077Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11166,6 +11166,30 @@
       },
       "reason": "跨県同一事件(年齢・国籍・罪種・内容一致) [北海道 vs 兵庫県 / ベトナム国籍 / 24歳]",
       "recordedAt": "2026-12-25T03:15:38.765Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "沖縄・北谷町のホテル火災 米国籍の男性、嫌疑不十分で不起訴に 那覇地検",
+        "date": "2026-12-25",
+        "url": "https://news.ntv.co.jp/category/society/a2b3cf91aaa94576ad78b83280fa8cad"
+      },
+      "reason": "event-dedupe一致 (国籍+見出し固有語一致0.57: ホテル放火、米国籍男性不起訴=嫌疑不十分で那覇地検)",
+      "recordedAt": "2026-12-25T10:49:30.077Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【写真・画像】米国籍の男性を不起訴、那覇地検 ホテル放火疑い |",
+        "date": "2026-12-25",
+        "url": "https://www.kanaloco.jp/news/social/article-1331641.html"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [沖縄県 / 米国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
+      "recordedAt": "2026-12-25T10:49:30.077Z"
     }
   ]
 }
