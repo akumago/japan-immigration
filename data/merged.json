@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T10:49:30.077Z",
+  "updatedAt": "2026-12-25T17:52:44.794Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11190,6 +11190,42 @@
       },
       "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [沖縄県 / 米国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
       "recordedAt": "2026-12-25T10:49:30.077Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "国の生活補助金受け取るためとうそを言ってキャッシュカードなどをだまし取ろうとしたとして逮捕された中国籍の女性(43)不起訴 東京地検",
+        "date": "2026-12-25",
+        "url": "https://news.livedoor.com/article/detail/33156662/"
+      },
+      "reason": "event-dedupe一致 (同日+同県+国籍+罪種（矛盾なし転載）: 男性から通帳など詐取未遂で逮捕の中国人女性を不起訴処分 東京地検)",
+      "recordedAt": "2026-12-25T17:52:44.794Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "暴行疑い米兵逮捕、米軍の行動指針違反か",
+        "date": "2026-12-25",
+        "url": "https://www.kanaloco.jp/news/social/article-1332079.html"
+      },
+      "reason": "タイトル高類似 (100%: 暴行疑い米兵逮捕、米軍の行動指針違反か)",
+      "recordedAt": "2026-12-25T17:52:44.794Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "北谷町のホテル火災 放火殺人未遂で送検の米国籍の男性を不起訴処分に 沖縄",
+        "date": "2026-12-25",
+        "url": "https://news.yahoo.co.jp/articles/382359483524a5652e17eb9e0233fc1b391be0a9"
+      },
+      "reason": "同一事件確定(自治体一致) [沖縄県北谷町 / 米国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
+      "recordedAt": "2026-12-25T17:52:44.794Z"
     }
   ]
 }
