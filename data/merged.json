@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T23:05:46.213Z",
+  "updatedAt": "2026-12-25T03:15:38.765Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11106,6 +11106,66 @@
       },
       "reason": "タイトル高類似 (100%: 警察官などかたり300万円だまし取ろうとした疑い 広島県と中国国籍の男を逮捕 鯖江市の70代男性が“だまされたふり” 警戒中の警察官が「受け子」を現行犯逮捕)",
       "recordedAt": "2026-12-24T23:05:46.213Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "北朝鮮に日本産たばこ、輸出疑い 中国籍の男2人を書類送検",
+        "date": "2026-12-25",
+        "url": "https://www.asahi.com/articles/ASVDB05Y7VDBUTNB01KM.html"
+      },
+      "reason": "URL完全一致 (https://www.asahi.com/articles/ASVDB05Y7VDBUTNB01KM.html)",
+      "recordedAt": "2026-12-25T03:15:38.765Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "宿泊施設に放火、殺人未遂容疑で逮捕の米国籍男性を不起訴 「嫌疑不十分」那覇地検",
+        "date": "2026-12-24",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3180663"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [沖縄県 / 米国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
+      "recordedAt": "2026-12-25T03:15:38.765Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "警察官などかたり300万円だまし取ろうとした疑い 広島県と中国国籍の男を逮捕 鯖江市の70代男性が“だまされたふり” 警戒中の警察官が「受け子」を現行犯逮捕",
+        "date": "2026-12-23",
+        "url": "https://www.msn.com/ja-jp/news/other/%E8%AD%A6%E5%AF%9F%E5%AE%98%E3%81%AA%E3%81%A9%E3%81%8B%E3%81%9F%E3%82%8A300%E4%B8%87%E5%86%86%E3%81%A0%E3%81%BE%E3%81%97%E5%8F%96%E3%82%8D%E3%81%86%E3%81%A8%E3%81%97%E3%81%9F%E7%96%91%E3%81%84-%E5%BA%83%E5%B3%B6%E7%9C%8C%E3%81%A8%E4%B8%AD%E5%9B%BD%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B72%E4%BA%BA%E3%82%92%E9%80%AE%E6%8D%95-%E9%AF%96%E6%B1%9F%E5%B8%82%E3%81%AE70%E4%BB%A3%E7%94%B7%E6%80%A7%E3%81%8C-%E3%81%A0%E3%81%BE%E3%81%95%E3%82%8C%E3%81%9F%E3%81%B5%E3%82%8A-%E8%AD%A6%E6%88%92%E4%B8%AD%E3%81%AE%E8%AD%A6%E5%AF%9F%E5%AE%98%E3%81%8C-%E5%8F%97%E3%81%91%E5%AD%90-%E3%82%92%E7%8F%BE%E8%A1%8C%E7%8A%AF%E9%80%AE%E6%8D%95/ar-AA2kcXlh"
+      },
+      "reason": "タイトル高類似 (100%: 警察官などかたり300万円だまし取ろうとした疑い 広島県と中国国籍の男を逮捕 鯖江市の70代男性が“だまされたふり” 警戒中の警察官が「受け子」を現行犯逮捕)",
+      "recordedAt": "2026-12-25T03:15:38.765Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【画像】岐阜市のアパートの自分の部屋に放火した疑いなどで逮捕されたトルコ国籍の男性を不起訴処分 岐阜地検",
+        "date": "2026-12-23",
+        "url": "https://www.nagoyatv.com/news/?id=009984%2F"
+      },
+      "reason": "同一事件確定(自治体一致) [岐阜県岐阜市 / トルコ国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
+      "recordedAt": "2026-12-25T03:15:38.765Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "同僚男性を包丁で刺した殺人未遂の疑い 同居していたベトナム国籍の24歳男を逮捕 容疑を否認 倶知安町",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JY1JGSy0tNks0WVdZanc3aHdRS0VfaDVQRDlKQk1JS1dsanRIZW5Xd29VZlN6Z1pHc0tpanZ4ZUphbmpyZjQ5NnBRU3Z5TnZMTmt2OUpoNThlSlM3UXBsTWRpUlVJcm1VTm5oaw"
+      },
+      "reason": "跨県同一事件(年齢・国籍・罪種・内容一致) [北海道 vs 兵庫県 / ベトナム国籍 / 24歳]",
+      "recordedAt": "2026-12-25T03:15:38.765Z"
     }
   ]
 }
