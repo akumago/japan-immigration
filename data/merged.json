@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T23:05:30.620Z",
+  "updatedAt": "2026-12-26T03:09:40.497Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11322,6 +11322,42 @@
       },
       "reason": "同一事件確定(自治体一致) [岐阜県岐阜市 / トルコ国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
       "recordedAt": "2026-12-25T23:05:30.620Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "北谷町のホテル放火・殺人未遂容疑、米国籍の旅行客を不起訴 那覇地検「嫌疑不十分」",
+        "date": "2026-12-26",
+        "url": "https://www.okinawatimes.co.jp/articles/-/1996354"
+      },
+      "reason": "event-dedupe一致 (国籍+見出し固有語一致0.53: ホテル放火、米国籍男性不起訴=嫌疑不十分で那覇地検)",
+      "recordedAt": "2026-12-26T03:09:40.497Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "国の生活補助金受け取るためとうそを言ってキャッシュカードなどをだまし取ろうとしたとして逮捕された中国籍の女性(43)不起訴 東京地検",
+        "date": "2026-12-25",
+        "url": "https://news.yahoo.co.jp/articles/ccbaa9e1514ba60607b505168384bd38e7489262"
+      },
+      "reason": "event-dedupe一致 (同日+同県+国籍+罪種（矛盾なし転載）: 男性から通帳など詐取未遂で逮捕の中国人女性を不起訴処分 東京地検)",
+      "recordedAt": "2026-12-26T03:09:40.497Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "米国籍の男性を不起訴、那覇地検 ホテル放火疑い",
+        "date": "2026-12-24",
+        "url": "https://topics.smt.docomo.ne.jp/article/jiji/nation/jiji-2026122400913"
+      },
+      "reason": "event-dedupe一致 (国籍+見出し固有語一致0.56: ホテル放火、米国籍男性不起訴=嫌疑不十分で那覇地検)",
+      "recordedAt": "2026-12-26T03:09:40.497Z"
     }
   ]
 }
