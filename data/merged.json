@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T10:18:45.327Z",
+  "updatedAt": "2026-12-26T16:32:58.146Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11478,6 +11478,126 @@
       },
       "reason": "タイトル高類似 (80%: 「お金稼ぎたかった」不法残留の現行犯でベトナム人の男を逮捕【愛媛】)",
       "recordedAt": "2026-12-26T10:18:45.327Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ドンキ“不正ポイント”で商品詐取か 高級ウイスキーなど購入 中国人逮捕",
+        "date": "2026-12-27",
+        "url": "https://www.fnn.jp/articles/-/1179569"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / 一般詐欺・無銭飲食]",
+      "recordedAt": "2026-12-26T16:32:58.146Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "不正取得ポイントでドンキ商品購入 容疑の中国籍男女9人逮捕 1800万円相当使用か",
+        "date": "2026-12-26",
+        "url": "https://news.yahoo.co.jp/articles/cd01339fa1926c19fd5fddacefc8cdcd48319063"
+      },
+      "reason": "同一5W1H＋年齢一致 [埼玉県 / 中国籍 / クレジットカード・電子計算機詐欺 / 32歳]",
+      "recordedAt": "2026-12-26T16:32:58.146Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "盗難防止タグで発覚 レジャー用品店で手袋2点約9000円相当を盗もうとしたか 中国籍の女逮捕=静岡中央署",
+        "date": "2026-12-26",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3186637"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 中国人の女を逮捕 衣類2点を盗んだか 商品に盗難防止用のタグがついていて店の外に持ち出そうとして発報 静岡市葵区)",
+      "recordedAt": "2026-12-26T16:32:58.146Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "米兵逮捕相次ぐ 住居侵入と暴行 2人とも容疑否認 米軍が深夜の外出や飲酒に制限設定も事件続く",
+        "date": "2026-12-26",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3186644"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 警察官が駆け付けると寝ていた... 米兵、酒に酔って住居侵入容疑で逮捕 沖縄・金武)",
+      "recordedAt": "2026-12-26T16:32:58.146Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ドンキで「majica」不正入手のポイント使い高級ウイスキーなど詐取か 中国籍の男女9人を逮捕 1800万円相当を使用か",
+        "date": "2026-12-26",
+        "url": "https://news.livedoor.com/article/detail/33161659/"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / 一般詐欺・無銭飲食]",
+      "recordedAt": "2026-12-26T16:32:58.146Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ドンキ・majica不正アクセス“買い子”か 中国籍9人逮捕 4500万円相当付与され12時間で1800万円使用 他企業被害との関連も捜査 警視庁",
+        "date": "2026-12-26",
+        "url": "https://www.msn.com/ja-jp/news/other/%E3%83%89%E3%83%B3%E3%82%AD-majica%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9-%E8%B2%B7%E3%81%84%E5%AD%90-%E3%81%8B-%E4%B8%AD%E5%9B%BD%E7%B1%8D9%E4%BA%BA%E9%80%AE%E6%8D%95-4500%E4%B8%87%E5%86%86%E7%9B%B8%E5%BD%93%E4%BB%98%E4%B8%8E%E3%81%95%E3%82%8C12%E6%99%82%E9%96%93%E3%81%A71800%E4%B8%87%E5%86%86%E4%BD%BF%E7%94%A8-%E4%BB%96%E4%BC%81%E6%A5%AD%E8%A2%AB%E5%AE%B3%E3%81%A8%E3%81%AE%E9%96%A2%E9%80%A3%E3%82%82%E6%8D%9C%E6%9F%BB-%E8%AD%A6%E8%A6%96%E5%BA%81/ar-AA2kmk4v"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / クレジットカード・電子計算機詐欺]",
+      "recordedAt": "2026-12-26T16:32:58.146Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "不正取得ポイントで詐欺か中国籍9人逮捕",
+        "date": "2026-12-26",
+        "url": "https://news.yahoo.co.jp/articles/3e01b944093c925a250dca3a7a9f0216a898a47c"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / クレジットカード・電子計算機詐欺]",
+      "recordedAt": "2026-12-26T16:32:58.146Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "不正アクセスで付与のドンキ「majica」ポイントで高級ウイスキーなど購入か 中国籍9人逮捕 1800万円相当使用 全額ポイント払いで発覚 警視庁",
+        "date": "2026-12-26",
+        "url": "https://news.yahoo.co.jp/articles/79fddff9136cc41ac61a7c967af1d4aacbcff59f"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / クレジットカード・電子計算機詐欺]",
+      "recordedAt": "2026-12-26T16:32:58.146Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【速報】中国籍の男女9人逮捕 10月の不正アクセスで付与されたドンキの電子マネー「majica」の\"不正ポイント”でウイスキー購入などの疑い 転売目的か 警視庁",
+        "date": "2026-12-26",
+        "url": "https://news.yahoo.co.jp/articles/8e9938dc1a3c9412f0a256a1eaabae4d5910404f"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / クレジットカード・電子計算機詐欺]",
+      "recordedAt": "2026-12-26T16:32:58.146Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "宿泊施設に放火、殺人未遂容疑で逮捕の米国籍男性を不起訴 「嫌疑不十分」那覇地検",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94dEhsZURaUWdCSXE3WEprV3pZeGJaUVJYd1ZMODNSTW9ELTBxbkNXclFNVV9oRU9FbE50S0kxdUVwSkg5NkdfWjZ6c3FYYlhTUl9WNjdWZTk1Zw"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [沖縄県 / 米国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
+      "recordedAt": "2026-12-26T16:32:58.146Z"
     }
   ]
 }
