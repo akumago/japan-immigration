@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T16:32:58.146Z",
+  "updatedAt": "2026-12-26T21:00:47.999Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11598,6 +11598,42 @@
       },
       "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [沖縄県 / 米国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
       "recordedAt": "2026-12-26T16:32:58.146Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "不正取得ポイントでドンキ商品購入 容疑の中国籍男女9人逮捕 1800万円相当使用か",
+        "date": "2026-12-26",
+        "url": "https://www.sankei.com/article/20261226-MM6IZOPSBFNUHEQOJJYRZMN3FY/"
+      },
+      "reason": "同一5W1H＋年齢一致 [埼玉県 / 中国籍 / クレジットカード・電子計算機詐欺 / 32歳]",
+      "recordedAt": "2026-12-26T21:00:47.999Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "盗難防止タグで発覚 レジャー用品店で手袋2点約9000円相当を盗もうとしたか 中国籍の女逮捕=静岡中央署",
+        "date": "2026-12-26",
+        "url": "https://topics.smt.docomo.ne.jp/article/sbs/region/sbs-3186637"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 中国人の女を逮捕 衣類2点を盗んだか 商品に盗難防止用のタグがついていて店の外に持ち出そうとして発報 静岡市葵区)",
+      "recordedAt": "2026-12-26T21:00:47.999Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "沖縄・北谷町のホテル火災 米国籍の男性、嫌疑不十分で不起訴に 那覇地検",
+        "date": "2026-12-26",
+        "url": "https://news.yahoo.co.jp/articles/74336814f441d5cb71b9f73d23a2a886ae8e0a73"
+      },
+      "reason": "event-dedupe一致 (国籍+見出し固有語一致0.57: ホテル放火、米国籍男性不起訴=嫌疑不十分で那覇地検)",
+      "recordedAt": "2026-12-26T21:00:47.999Z"
     }
   ]
 }
