@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T03:09:40.497Z",
+  "updatedAt": "2026-12-26T10:18:45.327Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11358,6 +11358,126 @@
       },
       "reason": "event-dedupe一致 (国籍+見出し固有語一致0.56: ホテル放火、米国籍男性不起訴=嫌疑不十分で那覇地検)",
       "recordedAt": "2026-12-26T03:09:40.497Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ドンキのポイント不正取得か 商品詐取容疑など、中国籍9人逮捕―1800万円分使用・警視庁",
+        "date": "2026-12-26",
+        "url": "https://www.jiji.com/jc/article?k=2026122600188&g=soc"
+      },
+      "reason": "同一5W1H＋年齢一致 [埼玉県 / 中国籍 / 一般窃盗・スリ・車上荒らし / 32歳]",
+      "recordedAt": "2026-12-26T10:18:45.327Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "米兵逮捕相次ぐ 住居侵入と暴行 2人とも容疑否認 米軍が深夜の外出や飲酒に制限設定も事件続く",
+        "date": "2026-12-26",
+        "url": "https://news.yahoo.co.jp/articles/4fd6bef65138a619a316321f14bc94177a807611"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [沖縄県 / 米国籍 / 暴行・傷害・脅迫]",
+      "recordedAt": "2026-12-26T10:18:45.327Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "盗難防止タグで発覚 レジャー用品店で手袋2点約9000円相当を盗もうとしたか 中国籍の女逮捕=静岡中央署",
+        "date": "2026-12-26",
+        "url": "https://news.yahoo.co.jp/articles/faba5acb1d9e5007bd019b83a0b0109871842678"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 中国人の女を逮捕 衣類2点を盗んだか 商品に盗難防止用のタグがついていて店の外に持ち出そうとして発報 静岡市葵区)",
+      "recordedAt": "2026-12-26T10:18:45.327Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "不正取得ポイントで詐欺か中国籍9人逮捕",
+        "date": "2026-12-26",
+        "url": "https://news.livedoor.com/article/detail/33161082/"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / クレジットカード・電子計算機詐欺]",
+      "recordedAt": "2026-12-26T10:18:45.327Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "不正アクセスで付与のドンキ「majica」ポイントで高級ウイスキーなど購入か 中国籍9人逮捕 1800万円相当使用 全額ポイント払いで発覚 警視庁",
+        "date": "2026-12-26",
+        "url": "https://news.livedoor.com/article/detail/33161059/"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / クレジットカード・電子計算機詐欺]",
+      "recordedAt": "2026-12-26T10:18:45.327Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ドンキからポイント4500万円不正取得か 商品詐取疑いで中国籍9人逮捕",
+        "date": "2026-12-26",
+        "url": "https://www.jiji.com/jc/article?k=2026122600188&g=soc"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+地域+近接日同段階+事件固有アンカー: 不正入手ポイントで詐欺疑い 逮捕)",
+      "recordedAt": "2026-12-26T10:18:45.327Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【速報】中国籍の男女9人逮捕 10月の不正アクセスで付与されたドンキの電子マネー「majica」の′′不正ポイント”でウイスキー購入などの疑い 転売目的か 警視庁",
+        "date": "2026-12-26",
+        "url": "https://news.livedoor.com/article/detail/33160419/"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / クレジットカード・電子計算機詐欺]",
+      "recordedAt": "2026-12-26T10:18:45.327Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "中国人の女を逮捕 衣類2点を盗んだか 商品に盗難防止用のタグがついていて店の外に持ち出そうとして発報 静岡市葵区",
+        "date": "2026-12-26",
+        "url": "https://news.yahoo.co.jp/articles/3e6fd0884e1d68f1248a75836ed5abb7366a44e6"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/3e6fd0884e1d68f1248a75836ed5abb7366a44e6)",
+      "recordedAt": "2026-12-26T10:18:45.327Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "北谷ホテル放火 米国籍の男性を不起訴 那覇地検、嫌疑不十分で 沖縄",
+        "date": "2026-12-26",
+        "url": "https://www.msn.com/ja-jp/news/other/%E5%8C%97%E8%B0%B7%E3%83%9B%E3%83%86%E3%83%AB%E6%94%BE%E7%81%AB-%E7%B1%B3%E5%9B%BD%E7%B1%8D%E3%81%AE%E7%94%B7%E6%80%A7%E3%82%92%E4%B8%8D%E8%B5%B7%E8%A8%B4-%E9%82%A3%E8%A6%87%E5%9C%B0%E6%A4%9C-%E5%AB%8C%E7%96%91%E4%B8%8D%E5%8D%81%E5%88%86%E3%81%A7-%E6%B2%96%E7%B8%84/ar-AA2kmb9Q"
+      },
+      "reason": "タイトル高類似 (71%: ホテル放火、米国籍男性不起訴=嫌疑不十分で那覇地検)",
+      "recordedAt": "2026-12-26T10:18:45.327Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「お金稼ぎたかった」不法残留の現行犯でベトナム人の男を逮捕 東温で警察が職務質問し発覚【愛媛】",
+        "date": "2026-12-23",
+        "url": "https://www.msn.com/ja-jp/news/other/%E3%81%8A%E9%87%91%E7%A8%BC%E3%81%8E%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F-%E4%B8%8D%E6%B3%95%E6%AE%8B%E7%95%99%E3%81%AE%E7%8F%BE%E8%A1%8C%E7%8A%AF%E3%81%A7%E3%83%99%E3%83%88%E3%83%8A%E3%83%A0%E4%BA%BA%E3%81%AE%E7%94%B7%E3%82%92%E9%80%AE%E6%8D%95-%E6%9D%B1%E6%B8%A9%E3%81%A7%E8%AD%A6%E5%AF%9F%E3%81%8C%E8%81%B7%E5%8B%99%E8%B3%AA%E5%95%8F%E3%81%97%E7%99%BA%E8%A6%9A-%E6%84%9B%E5%AA%9B/ar-AA2kcCEe"
+      },
+      "reason": "タイトル高類似 (80%: 「お金稼ぎたかった」不法残留の現行犯でベトナム人の男を逮捕【愛媛】)",
+      "recordedAt": "2026-12-26T10:18:45.327Z"
     }
   ]
 }
