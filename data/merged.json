@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T21:00:47.999Z",
+  "updatedAt": "2026-12-27T00:57:56.649Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11634,6 +11634,30 @@
       },
       "reason": "event-dedupe一致 (国籍+見出し固有語一致0.57: ホテル放火、米国籍男性不起訴=嫌疑不十分で那覇地検)",
       "recordedAt": "2026-12-26T21:00:47.999Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ブラジル人の男が小学生の男の子に足蹴り 交際相手の母子に暴行し逮捕 「彼氏ともめている」と110番通報 静岡・磐田市",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOal9zUGFDWnRCSUt5NHZ3ZGEtVUlwb0t2WDBwdnpsa1J1dHR3TW1kS0hvT3VObF9aSTJKRzZsLXU1Nml6bG1XMUphaHJicTFwaHkzZXpOZ29tQmhELWh3UWo1QjhZcXJNaVpYaDVxQUVCdllBLTF2aVF4cW1KOG5qT0NIYzFZVzE3X3VFWDhR"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 「助けて、彼氏と揉めています」と警察に通報 30代女性と男児に暴行か 男児は軽傷 傷害と暴行の疑いで33歳男逮捕)",
+      "recordedAt": "2026-12-27T00:57:56.649Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "酒気帯び運転疑い、米兵逮捕 外出禁止「リバティー制度」に違反か 沖縄署",
+        "date": "2026-12-20",
+        "url": "https://news.yahoo.co.jp/articles/c4649ceb0d5be1666966c3b82b7462b061adc504"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 制度に違反か 米陸軍の特技兵を酒気帯び運転容疑で逮捕)",
+      "recordedAt": "2026-12-27T00:57:56.649Z"
     }
   ]
 }
