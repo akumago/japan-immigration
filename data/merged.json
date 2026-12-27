@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T15:29:16.060Z",
+  "updatedAt": "2026-12-27T20:47:54.815Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11730,6 +11730,30 @@
       },
       "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [沖縄県 / 米国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
       "recordedAt": "2026-12-27T15:29:16.060Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "大麻リキッド密輸のハンセン所属米兵に有罪 那覇地裁 沖縄",
+        "date": "2026-12-26",
+        "url": "https://www.msn.com/ja-jp/news/other/%E5%A4%A7%E9%BA%BB%E3%83%AA%E3%82%AD%E3%83%83%E3%83%89%E5%AF%86%E8%BC%B8%E3%81%AE%E3%83%8F%E3%83%B3%E3%82%BB%E3%83%B3%E6%89%80%E5%B1%9E%E7%B1%B3%E5%85%B5%E3%81%AB%E6%9C%89%E7%BD%AA-%E9%82%A3%E8%A6%87%E5%9C%B0%E8%A3%81-%E6%B2%96%E7%B8%84/ar-AA2km2ps"
+      },
+      "reason": "URL完全一致 (https://www.msn.com/ja-jp/news/other/%E5%A4%A7%E9%BA%BB%E3%83%AA%E3%82%AD%E3%83%83%E3%83%89%E5%AF%86%E8%BC%B8%E3%81%AE%E3%83%8F%E3%83%B3%E3%82%BB%E3%83%B3%E6%89%80%E5%B1%9E%E7%B1%B3%E5%85%B5%E3%81%AB%E6%9C%89%E7%BD%AA-%E9%82%A3%E8%A6%87%E5%9C%B0%E8%A3%81-%E6%B2%96%E7%B8%84/ar-AA2km2ps)",
+      "recordedAt": "2026-12-27T20:47:54.815Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ドンキで不正ポイント使い詐取か 警視庁、中国籍の男女9人逮捕",
+        "date": "2026-12-26",
+        "url": "https://news.yahoo.co.jp/articles/a8b00bdafda36b793e418bf04a7f26c05ac109ce"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / クレジットカード・電子計算機詐欺]",
+      "recordedAt": "2026-12-27T20:47:54.815Z"
     }
   ]
 }
