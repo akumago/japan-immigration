@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:57:56.649Z",
+  "updatedAt": "2026-12-27T07:25:33.119Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11658,6 +11658,54 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 制度に違反か 米陸軍の特技兵を酒気帯び運転容疑で逮捕)",
       "recordedAt": "2026-12-27T00:57:56.649Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "盗難防止タグで発覚 レジャー用品店で手袋2点約9000円相当を盗もうとしたか 中国籍の女逮捕=静岡中央署",
+        "date": "2026-12-26",
+        "url": "https://www.at-s.com/snews/article/ats/2129100.html"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 中国人の女を逮捕 衣類2点を盗んだか 商品に盗難防止用のタグがついていて店の外に持ち出そうとして発報 静岡市葵区)",
+      "recordedAt": "2026-12-27T07:25:33.119Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "不正取得ポイントで詐欺か中国籍9人逮捕",
+        "date": "2026-12-26",
+        "url": "https://www.msn.com/ja-jp/news/other/%E4%B8%8D%E6%AD%A3%E5%8F%96%E5%BE%97%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%A7%E3%83%89%E3%83%B3%E3%82%AD%E5%95%86%E5%93%81%E8%B3%BC%E5%85%A5-%E5%AE%B9%E7%96%91%E3%81%AE%E4%B8%AD%E5%9B%BD%E7%B1%8D%E7%94%B7%E5%A5%B39%E4%BA%BA%E9%80%AE%E6%8D%95-1800%E4%B8%87%E5%86%86%E7%9B%B8%E5%BD%93%E4%BD%BF%E7%94%A8%E3%81%8B/ar-AA2kn4Hc"
+      },
+      "reason": "同一5W1H＋年齢一致 [埼玉県 / 中国籍 / クレジットカード・電子計算機詐欺 / 32歳]",
+      "recordedAt": "2026-12-27T07:25:33.119Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "自分が産んだ赤ちゃんの遺体を切断か ネパール国籍の女を逮捕(2026年12月23日掲載)",
+        "date": "2026-12-23",
+        "url": "https://news.infoseek.co.jp/article/ntv_2026122307384674/"
+      },
+      "reason": "タイトル高類似 (100%: 自分が産んだ赤ちゃんの遺体を切断か ネパール国籍の女を逮捕)",
+      "recordedAt": "2026-12-27T07:25:33.119Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "車の売買商談中に女性を引きずりけがさせた疑い 逮捕のパキスタン国籍男性を不起訴処分 浦幌町",
+        "date": "2026-12-23",
+        "url": "https://news.infoseek.co.jp/article/htb_1508382035670778854/"
+      },
+      "reason": "URL完全一致 (https://news.infoseek.co.jp/article/htb_1508382035670778854/)",
+      "recordedAt": "2026-12-27T07:25:33.119Z"
     }
   ]
 }
