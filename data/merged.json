@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:47:54.815Z",
+  "updatedAt": "2026-12-28T01:22:06.777Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11754,6 +11754,18 @@
       },
       "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / クレジットカード・電子計算機詐欺]",
       "recordedAt": "2026-12-27T20:47:54.815Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ドンキで不正ポイント使い詐取か 警視庁、中国籍の男女9人逮捕",
+        "date": "2026-12-26",
+        "url": "https://tokyonewsmedia.com/archives/32285"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / 一般詐欺・無銭飲食]",
+      "recordedAt": "2026-12-28T01:22:06.777Z"
     }
   ]
 }
