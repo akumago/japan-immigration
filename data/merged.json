@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T09:58:54.331Z",
+  "updatedAt": "2026-12-28T20:56:18.090Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11778,6 +11778,18 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 勤務先の営業秘密を不正入手疑い、中国籍の男性社員を書類送検 研究情報スマホで撮影し複製か 千葉県警)",
       "recordedAt": "2026-12-28T09:58:54.331Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "電話で「お金」詐欺」の〈受け子〉か 710万円だまし取った疑いで台湾出身の男を逮捕【熊本】",
+        "date": "2026-12-28",
+        "url": "https://www.msn.com/ja-jp/news/news/%E9%9B%BB%E8%A9%B1%E3%81%A7-%E3%81%8A%E9%87%91-%E8%A9%90%E6%AC%BA-%E3%81%AE-%E5%8F%97%E3%81%91%E5%AD%90-%E3%81%8B-%EF%BC%97%EF%BC%91%EF%BC%90%E4%B8%87%E5%86%86%E3%81%A0%E3%81%BE%E3%81%97%E5%8F%96%E3%81%A3%E3%81%9F%E7%96%91%E3%81%84%E3%81%A7%E5%8F%B0%E6%B9%BE%E5%87%BA%E8%BA%AB%E3%81%AE%E7%94%B7%E3%82%92%E9%80%AE%E6%8D%95-%E7%86%8A%E6%9C%AC/ar-AA2krTEU"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [熊本県 / 台湾籍 / 特殊詐欺・出し子・受け子]",
+      "recordedAt": "2026-12-28T20:56:18.090Z"
     }
   ]
 }
