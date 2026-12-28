@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T01:22:06.777Z",
+  "updatedAt": "2026-12-28T09:58:54.331Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11766,6 +11766,18 @@
       },
       "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [東京都 / 中国籍 / 一般詐欺・無銭飲食]",
       "recordedAt": "2026-12-28T01:22:06.777Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "先端技術企業の研究情報を不正取得か 中国籍の男性を書類送検、千葉県警",
+        "date": "2026-12-25",
+        "url": "https://tokyonewsmedia.com/archives/32163"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 勤務先の営業秘密を不正入手疑い、中国籍の男性社員を書類送検 研究情報スマホで撮影し複製か 千葉県警)",
+      "recordedAt": "2026-12-28T09:58:54.331Z"
     }
   ]
 }
