@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T20:56:18.090Z",
+  "updatedAt": "2026-12-29T03:48:24.046Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11790,6 +11790,18 @@
       },
       "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [熊本県 / 台湾籍 / 特殊詐欺・出し子・受け子]",
       "recordedAt": "2026-12-28T20:56:18.090Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "運転手役勧誘疑い、男逮捕 愛知・小牧の強盗事件",
+        "date": "2026-12-29",
+        "url": "https://news.yahoo.co.jp/articles/afde9d19d2eaa01bc0d6ca7eada9ebf7e5b26455"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+遅延同一見出し0.05: 仙台の中高生ら家裁送致 民家強盗で実行役―名古屋地検 (12/16 18:43))",
+      "recordedAt": "2026-12-29T03:48:24.046Z"
     }
   ]
 }
