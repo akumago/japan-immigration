@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:48:10.431Z",
+  "updatedAt": "2026-12-29T20:53:22.473Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11850,6 +11850,54 @@
       },
       "reason": "同一5W1H＋年齢一致 [東京都 / 中国籍 / 電波法・偽基地局・不正通信 / 31歳]",
       "recordedAt": "2026-12-29T12:48:10.431Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「運転手役を30万でやらないか」小牧強盗で運転手役を勧誘した男を逮捕・起訴",
+        "date": "2026-12-30",
+        "url": "https://news.yahoo.co.jp/articles/8819774344e7dfd8a5f3d2676e6680fc42092d8f"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+遅延同一見出し0.17: 【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致)",
+      "recordedAt": "2026-12-29T20:53:22.473Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "運転手役勧誘疑い、男逮捕 愛知・小牧の強盗事件",
+        "date": "2026-12-29",
+        "url": "https://www.daily.co.jp/society/national/2026/12/29/0021183517.shtml"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+遅延同一見出し0.05: 仙台の中高生ら家裁送致 民家強盗で実行役―名古屋地検 (12/16 18:43))",
+      "recordedAt": "2026-12-29T20:53:22.473Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "ドンキのポイント不正取得か 商品詐取容疑など、中国籍9人逮捕 1800万円分使用・警視庁",
+        "date": "2026-12-28",
+        "url": "https://news.yahoo.co.jp/articles/830f7294c121efaf92cab920d4bbb12188a70094"
+      },
+      "reason": "同一5W1H＋年齢一致 [埼玉県 / 中国籍 / クレジットカード・電子計算機詐欺 / 32歳]",
+      "recordedAt": "2026-12-29T20:53:22.473Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "「お金稼ぎたかった」不法残留の現行犯でベトナム人の男を逮捕 東温で警察が職務質問し発覚【愛媛】",
+        "date": "2026-12-23",
+        "url": "https://news.yahoo.co.jp/articles/5546b946ce61bc879541bba6414059094b3ca4cb"
+      },
+      "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/5546b946ce61bc879541bba6414059094b3ca4cb)",
+      "recordedAt": "2026-12-29T20:53:22.473Z"
     }
   ]
 }
