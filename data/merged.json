@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:53:22.473Z",
+  "updatedAt": "2026-12-30T01:58:22.520Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11898,6 +11898,30 @@
       },
       "reason": "URL完全一致 (https://news.yahoo.co.jp/articles/5546b946ce61bc879541bba6414059094b3ca4cb)",
       "recordedAt": "2026-12-29T20:53:22.473Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "米兵、クリスマスの未明に北谷で20代男性に暴行容疑 新リバティーも違反か 沖縄県警が逮捕",
+        "date": "2026-12-26",
+        "url": "https://www.msn.com/ja-jp/news/news/%E7%B1%B3%E5%85%B5-%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E6%9C%AA%E6%98%8E%E3%81%AB%E5%8C%97%E8%B0%B7%E3%81%A720%E4%BB%A3%E7%94%B7%E6%80%A7%E3%81%AB%E6%9A%B4%E8%A1%8C%E5%AE%B9%E7%96%91-%E6%96%B0%E3%83%AA%E3%83%90%E3%83%86%E3%82%A3%E3%83%BC%E3%82%82%E9%81%95%E5%8F%8D%E3%81%8B-%E6%B2%96%E7%B8%84%E7%9C%8C%E8%AD%A6%E3%81%8C%E9%80%AE%E6%8D%95/ar-AA2kmoTH"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 暴行疑い米兵逮捕、米軍の行動指針違反か)",
+      "recordedAt": "2026-12-30T01:58:22.520Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "同居の同僚を殺害しようとした疑い ベトナム人の男逮捕 倶知安署に移送",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LSDlhcFAwZGUya3YzZnRwZFJldlpVRjZOYkFWNS0tTGliRWYyckVaYUpxSG5fTW9JaFNSUm8yN1cyS1lSUFlTd3NtWG5WazkyX2dUdmJ2ZE5Tdw"
+      },
+      "reason": "タイトル高類似 (87%: 同居の同僚を殺害しようとした疑い ベトナム人の男逮捕)",
+      "recordedAt": "2026-12-30T01:58:22.520Z"
     }
   ]
 }
