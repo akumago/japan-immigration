@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T09:33:16.930Z",
+  "updatedAt": "2026-12-30T17:47:47.452Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -11946,6 +11946,66 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 旅行中に無免許で車運転 雪で滑り乗用車と衝突 オーストラリア国籍の男逮捕【新潟】)",
       "recordedAt": "2026-12-30T09:33:16.930Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【坂道でスリップ事故、無免許運転が発覚】オーストラリア籍の男を逮捕、妙高市",
+        "date": "2026-12-30",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0zRzFaX1Z1VnljVkluWFJheEdyU3RQNmVPVHg2MVVoNE9TSzNnc2hPdklicjRTc1VFZWNsTUE0eHBwLUhX"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 旅行中に無免許で車運転 雪で滑り乗用車と衝突 オーストラリア国籍の男逮捕【新潟】)",
+      "recordedAt": "2026-12-30T17:47:47.452Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "700万円をだまし取った疑いで逮捕された台湾籍の男性を不起訴処分 熊本地検",
+        "date": "2026-12-30",
+        "url": "https://news.yahoo.co.jp/articles/ae6c322b490d5ec328693292c3f1005e2d351bd9"
+      },
+      "reason": "タイトル高類似 (100%: 700万円をだまし取った疑いで逮捕された台湾籍の男性を不起訴処分 熊本地検)",
+      "recordedAt": "2026-12-30T17:47:47.452Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "旅行中に無免許で車運転 雪で滑り乗用車と衝突 オーストラリア国籍の男逮捕【新潟】",
+        "date": "2026-12-30",
+        "url": "https://news.yahoo.co.jp/articles/c353ee1b3cba67ba3a562eedb57291fddef36bff"
+      },
+      "reason": "タイトル高類似 (100%: 旅行中に無免許で車運転 雪で滑り乗用車と衝突 オーストラリア国籍の男逮捕【新潟】)",
+      "recordedAt": "2026-12-30T17:47:47.452Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "小牧“トクリュウ”強盗事件 運転手役を勧誘か 男(20)を逮捕・起訴",
+        "date": "2026-12-30",
+        "url": "https://news.yahoo.co.jp/articles/707c4139410d91efd3ca099ee8be6b443da9f8a2"
+      },
+      "reason": "event-dedupe一致 (国籍+罪種+遅延同一見出し0.15: 【小牧強盗致傷事件】ブラジル国籍の23歳の男を起訴 少年4人を家裁送致)",
+      "recordedAt": "2026-12-30T17:47:47.452Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "日本の免許も国際免許も持たず運転...旅行中のオーストラリア人の男を逮捕 雪道で車と衝突し発覚<新潟",
+        "date": "2026-12-30",
+        "url": "https://www.msn.com/ja-jp/news/other/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%85%8D%E8%A8%B1%E3%82%82%E5%9B%BD%E9%9A%9B%E5%85%8D%E8%A8%B1%E3%82%82%E6%8C%81%E3%81%9F%E3%81%9A%E9%81%8B%E8%BB%A2-%E6%97%85%E8%A1%8C%E4%B8%AD%E3%81%AE%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AA%E3%82%A2%E4%BA%BA%E3%81%AE%E7%94%B7%E3%82%92%E9%80%AE%E6%8D%95-%E9%9B%AA%E9%81%93%E3%81%A7%E8%BB%8A%E3%81%A8%E8%A1%9D%E7%AA%81%E3%81%97%E7%99%BA%E8%A6%9A-%E6%96%B0%E6%BD%9F/ar-AA2kAcYc"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 旅行中に無免許で車運転 雪で滑り乗用車と衝突 オーストラリア国籍の男逮捕【新潟】)",
+      "recordedAt": "2026-12-30T17:47:47.452Z"
     }
   ]
 }
