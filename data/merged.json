@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:47:47.452Z",
+  "updatedAt": "2026-12-30T23:47:12.800Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -12006,6 +12006,66 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 旅行中に無免許で車運転 雪で滑り乗用車と衝突 オーストラリア国籍の男逮捕【新潟】)",
       "recordedAt": "2026-12-30T17:47:47.452Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "700万円をだまし取った疑いで逮捕された台湾籍の男性を不起訴処分 熊本地検",
+        "date": "2026-12-30",
+        "url": "https://www.fnn.jp/articles/-/1181048"
+      },
+      "reason": "URL完全一致 (https://www.fnn.jp/articles/-/1181048)",
+      "recordedAt": "2026-12-30T23:47:12.800Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "旅行中に無免許で車運転 雪で滑り乗用車と衝突 オーストラリア国籍の男逮捕【新潟】",
+        "date": "2026-12-30",
+        "url": "https://news.livedoor.com/article/detail/33188131/"
+      },
+      "reason": "URL完全一致 (https://news.livedoor.com/article/detail/33188131/)",
+      "recordedAt": "2026-12-30T23:47:12.800Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "無免許運転で女を逮捕(市原警察署)",
+        "date": "2026-12-30",
+        "url": "https://www.police.pref.chiba.jp/kohoka/orders_prefecture_03872.html?incident=bf436f593755db11a375"
+      },
+      "reason": "タイトル高類似 (64%: 無免許運転で男を逮捕(山武警察署))",
+      "recordedAt": "2026-12-30T23:47:12.800Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "日本の免許も国際免許も持たず運転...旅行中のオーストラリア人の男を逮捕 雪道で車と衝突し発覚<新潟>",
+        "date": "2026-12-30",
+        "url": "https://www.fnn.jp/articles/-/1180859"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 旅行中に無免許で車運転 雪で滑り乗用車と衝突 オーストラリア国籍の男逮捕【新潟】)",
+      "recordedAt": "2026-12-30T23:47:12.800Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "在沖縄米兵、酒気帯び運転疑いで現行犯逮捕 飲酒運転相次ぐ",
+        "date": "2026-12-27",
+        "url": "https://mainichi.jp/articles/20261227/kyd/00m/040/004000c"
+      },
+      "reason": "URL完全一致 (https://mainichi.jp/articles/20261227/kyd/00m/040/004000c)",
+      "recordedAt": "2026-12-30T23:47:12.800Z"
     }
   ]
 }
