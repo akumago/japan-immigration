@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T23:47:12.800Z",
+  "updatedAt": "2026-12-31T06:48:58.914Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -12066,6 +12066,18 @@
       },
       "reason": "URL完全一致 (https://mainichi.jp/articles/20261227/kyd/00m/040/004000c)",
       "recordedAt": "2026-12-30T23:47:12.800Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "宿泊施設に放火、殺人未遂容疑で逮捕の米国籍男性を不起訴 「嫌疑不十分」那覇地検",
+        "date": "2026-12-24",
+        "url": "https://www.msn.com/ja-jp/news/news/%E5%AE%BF%E6%B3%8A%E6%96%BD%E8%A8%AD%E3%81%AB%E6%94%BE%E7%81%AB-%E6%AE%BA%E4%BA%BA%E6%9C%AA%E9%81%82%E5%AE%B9%E7%96%91%E3%81%A7%E9%80%AE%E6%8D%95%E3%81%AE%E7%B1%B3%E5%9B%BD%E7%B1%8D%E7%94%B7%E6%80%A7%E3%82%92%E4%B8%8D%E8%B5%B7%E8%A8%B4-%E5%AB%8C%E7%96%91%E4%B8%8D%E5%8D%81%E5%88%86-%E9%82%A3%E8%A6%87%E5%9C%B0%E6%A4%9C/ar-AA2keUmP"
+      },
+      "reason": "同一5W1H(同県・同国籍・同罪種・矛盾なし) [沖縄県 / 米国籍 / 建造物侵入・住居侵入・器物損壊・放火]",
+      "recordedAt": "2026-12-31T06:48:58.914Z"
     }
   ]
 }
