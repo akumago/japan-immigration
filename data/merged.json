@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T15:29:12.766Z",
+  "updatedAt": "2026-12-31T21:58:54.295Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -12210,6 +12210,66 @@
       },
       "reason": "タイトル高類似 (100%: 700万円をだまし取った疑いで逮捕された台湾籍の男性を不起訴処分 熊本地検)",
       "recordedAt": "2026-12-31T15:29:12.766Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "2歳の娘を殺害か フィリピン国籍の女を逮捕 静岡",
+        "date": "2027-01-01",
+        "url": "https://news.yahoo.co.jp/articles/678e78ad90b872dbfe10932896e51783acd71a5e"
+      },
+      "reason": "タイトル高類似 (82%: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
+      "recordedAt": "2026-12-31T21:58:54.295Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "2歳の娘を殺害か、女(42)を逮捕 静岡・菊川市",
+        "date": "2026-12-31",
+        "url": "https://news.livedoor.com/article/detail/33196622/"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
+      "recordedAt": "2026-12-31T21:58:54.295Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "フィリピン国籍の母親、2歳娘を殺害か 110番に「子どもの様子がおかしい」 菊川署が逮捕",
+        "date": "2026-12-31",
+        "url": "https://topics.smt.docomo.ne.jp/article/at_s/region/at_s-2131457"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
+      "recordedAt": "2026-12-31T21:58:54.295Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "2歳の娘を自宅で殺害した疑い フィリピン国籍の40代母親を逮捕",
+        "date": "2026-12-31",
+        "url": "https://www.msn.com/ja-jp/news/other/2%E6%AD%B3%E3%81%AE%E5%A8%98%E3%82%92%E6%AE%BA%E5%AE%B3%E3%81%8B-%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3%E5%9B%BD%E7%B1%8D%E3%81%AE%E5%A5%B3%E3%82%92%E9%80%AE%E6%8D%95-%E9%9D%99%E5%B2%A1/ar-AA2kHn2U"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
+      "recordedAt": "2026-12-31T21:58:54.295Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "【速報】自宅内で2歳の娘を殺害か 42歳の無職の女を緊急逮捕 目立った外傷なし=静岡・菊川市",
+        "date": "2026-12-31",
+        "url": "https://www.msn.com/ja-jp/news/news/%E9%80%9F%E5%A0%B1-%E8%87%AA%E5%AE%85%E5%86%85%E3%81%A72%E6%AD%B3%E3%81%AE%E5%A8%98%E3%82%92%E6%AE%BA%E5%AE%B3%E3%81%8B-42%E6%AD%B3%E3%81%AE%E7%84%A1%E8%81%B7%E3%81%AE%E5%A5%B3%E3%82%92%E7%B7%8A%E6%80%A5%E9%80%AE%E6%8D%95-%E7%9B%AE%E7%AB%8B%E3%81%A3%E3%81%9F%E5%A4%96%E5%82%B7%E3%81%AA%E3%81%97-%E9%9D%99%E5%B2%A1-%E8%8F%8A%E5%B7%9D%E5%B8%82/ar-AA2kFatA"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
+      "recordedAt": "2026-12-31T21:58:54.295Z"
     }
   ]
 }
