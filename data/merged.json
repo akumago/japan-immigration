@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T11:26:07.486Z",
+  "updatedAt": "2027-01-01T20:02:27.407Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -12330,6 +12330,54 @@
       },
       "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
       "recordedAt": "2027-01-01T11:26:07.486Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "自宅で2歳の娘を殺害したか フィリピン国籍の42歳女を逮捕・送検 娘に目立った外傷なし=静岡県警",
+        "date": "2027-01-01",
+        "url": "https://topics.smt.docomo.ne.jp/article/sbs/region/sbs-3192377"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
+      "recordedAt": "2027-01-01T20:02:27.407Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "2歳娘を殺害か フィリピン国籍の42歳母親を逮捕・送検 数日前には夫と口論 静岡・菊川市",
+        "date": "2027-01-01",
+        "url": "https://www.jiji.com/jc/article?k=2026123100501&g=soc"
+      },
+      "reason": "URL完全一致 (https://www.jiji.com/jc/article?k=2026123100501&g=soc)",
+      "recordedAt": "2027-01-01T20:02:27.407Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "またリバティー制度違反か 沖縄市で米兵逮捕 飲食店トイレのドア壊した疑い",
+        "date": "2026-12-31",
+        "url": "https://www.msn.com/ja-jp/news/other/%E3%81%BE%E3%81%9F%E3%83%AA%E3%83%90%E3%83%86%E3%82%A3%E3%83%BC%E5%88%B6%E5%BA%A6%E9%81%95%E5%8F%8D%E3%81%8B-%E6%B2%96%E7%B8%84%E5%B8%82%E3%81%A7%E7%B1%B3%E5%85%B5%E9%80%AE%E6%8D%95-%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%83%88%E3%82%A4%E3%83%AC%E3%81%AE%E3%83%89%E3%82%A2%E5%A3%8A%E3%81%97%E3%81%9F%E7%96%91%E3%81%84/ar-AA2kEplm"
+      },
+      "reason": "タイトル高類似 (100%: またリバティー制度違反か 沖縄市で米兵逮捕 飲食店トイレのドア壊した疑い)",
+      "recordedAt": "2027-01-01T20:02:27.407Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "酒気帯び運転疑いで外国籍の男を逮捕 群馬県警伊勢崎署",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rQU01WkkxVHc3a0dJY3liSnR2VmJ3Sk5Bckd4VG94eGJ6TjZwRVkzd3pDQWFIWjQ4UEVFR1F0Q3NWTGFFNk5uX210eEtKTDZEcFdTdldQcTlkUQ"
+      },
+      "reason": "タイトル高類似 (100%: 酒気帯び運転疑いで外国籍の男を逮捕 群馬県警伊勢崎署)",
+      "recordedAt": "2027-01-01T20:02:27.407Z"
     }
   ]
 }
