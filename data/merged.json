@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T21:58:54.295Z",
+  "updatedAt": "2027-01-01T02:59:34.239Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -12270,6 +12270,18 @@
       },
       "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
       "recordedAt": "2026-12-31T21:58:54.295Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "2歳の娘を殺害か フィリピン国籍の女を逮捕 静岡",
+        "date": "2027-01-01",
+        "url": "https://news.tv-asahi.co.jp/news_society/articles/000559111.html"
+      },
+      "reason": "タイトル高類似 (82%: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
+      "recordedAt": "2027-01-01T02:59:34.239Z"
     }
   ]
 }
