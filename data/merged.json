@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T02:59:34.239Z",
+  "updatedAt": "2027-01-01T11:26:07.486Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -12282,6 +12282,54 @@
       },
       "reason": "タイトル高類似 (82%: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
       "recordedAt": "2027-01-01T02:59:34.239Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "自宅で2歳の娘を殺害したか フィリピン国籍の42歳女を逮捕・送検 娘に目立った外傷なし=静岡県警",
+        "date": "2027-01-01",
+        "url": "https://news.yahoo.co.jp/articles/2aa23d893e22763b7560f7da4fd14d69e780e1ba"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
+      "recordedAt": "2027-01-01T11:26:07.486Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "2歳娘を殺害か フィリピン国籍の42歳母親を逮捕・送検 数日前には夫と口論 静岡・菊川市",
+        "date": "2027-01-01",
+        "url": "https://news.yahoo.co.jp/articles/5cab2c98e87fb7ab3143ea817a8f693542ad7a48"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
+      "recordedAt": "2027-01-01T11:26:07.486Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "2歳の娘殺害容疑、母親を緊急逮捕...親族「子どもの様子がおかしい」と110番し発覚",
+        "date": "2026-12-31",
+        "url": "https://news.yahoo.co.jp/articles/6c915b539419d346f3b7baf852de1c47ea70c2b0"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
+      "recordedAt": "2027-01-01T11:26:07.486Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "2歳娘を殺害疑いで母逮捕、静岡",
+        "date": "2026-12-31",
+        "url": "https://www.nikkei.com/article/DGXZQOUD311BA0R31C26A2000000/"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
+      "recordedAt": "2027-01-01T11:26:07.486Z"
     }
   ]
 }
