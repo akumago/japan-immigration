@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T20:02:27.407Z",
+  "updatedAt": "2027-01-02T01:19:02.625Z",
   "items": [
     {
       "kind": "automatic_merge",
@@ -12378,6 +12378,42 @@
       },
       "reason": "タイトル高類似 (100%: 酒気帯び運転疑いで外国籍の男を逮捕 群馬県警伊勢崎署)",
       "recordedAt": "2027-01-01T20:02:27.407Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "元日未明の”ひき逃げ”容疑者逮捕 初詣に向かう家族3人重軽傷 三重・四日市市",
+        "date": "2027-01-02",
+        "url": "https://news.ntv.co.jp/n/ctv/category/society/ct1e75d0f694a543678f798a843f90bc71"
+      },
+      "reason": "event-dedupe一致 (国籍+場所+罪種: 車同士がぶつかる事故で親子3人が重軽傷 ひき逃げ疑いでブラジル国籍の男(23)を逮捕 親子は初詣に向かう途中 50代の両親が背骨を折るなどの重傷・娘(18)は軽傷 三重・四日市市)",
+      "recordedAt": "2027-01-02T01:19:02.625Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "初詣へ向かう家族3人が重軽傷のひき逃げ事件 ブラジル国籍の23歳男を逮捕 ドラレコ映像などから特定",
+        "date": "2027-01-02",
+        "url": "https://news.livedoor.com/article/detail/33203571/"
+      },
+      "reason": "event-dedupe一致 (国籍+年齢+場所/罪種: 車同士がぶつかる事故で親子3人が重軽傷 ひき逃げ疑いでブラジル国籍の男(23)を逮捕 親子は初詣に向かう途中 50代の両親が背骨を折るなどの重傷・娘(18)は軽傷 三重・四日市市)",
+      "recordedAt": "2027-01-02T01:19:02.625Z"
+    },
+    {
+      "kind": "automatic_merge",
+      "removed": {
+        "id": null,
+        "sourceRecordId": null,
+        "title": "2歳娘を殺害か、静岡でフィリピン人の母を逮捕 親族「子の様子がおかしい」 (2026年12月31日掲載)",
+        "date": "2027-01-01",
+        "url": "https://news.livedoor.com/topics/detail/33195578/"
+      },
+      "reason": "event-dedupe一致 (本文の容疑者氏名+罪種+同日+地域整合: 2歳の娘を殺害か フィリピン国籍の母親逮捕―静岡県警)",
+      "recordedAt": "2027-01-02T01:19:02.625Z"
     }
   ]
 }
